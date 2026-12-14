@@ -1,0 +1,149 @@
+% PrepMem system figure: (a) pipeline, (b) Memory Agent decision (double-column figure).
+% Preamble needs: \usepackage{tikz}
+% \usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\begin{figure*}[t]
+\centering
+\definecolor{pmBlue}{RGB}{31,94,168}
+\definecolor{pmBlueFill}{RGB}{222,235,250}
+\definecolor{pmGray}{RGB}{105,105,105}
+\definecolor{pmGrayFill}{RGB}{238,238,238}
+\definecolor{pmRed}{RGB}{176,48,48}
+\definecolor{pmRedFill}{RGB}{250,228,228}
+\definecolor{pmGreen}{RGB}{40,120,60}
+\definecolor{pmGreenFill}{RGB}{224,243,226}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=1.5mm]},
+  % ---- panel (a) styles
+  base/.style={draw, rounded corners=2pt, align=center, inner sep=2pt, minimum height=6mm},
+  old/.style={base, draw=pmGray, fill=pmGrayFill},
+  new/.style={base, draw=pmBlue, fill=pmBlueFill, line width=0.8pt},
+  io/.style={base, draw=black!60, fill=white},
+  arr/.style={->, draw=black!70, line width=0.6pt},
+  narr/.style={->, draw=pmBlue, line width=0.9pt},
+  lbl/.style={font=\scriptsize\itshape, align=center, inner sep=1pt},
+  % ---- panel (b) styles
+  dec/.style={draw=black!70, fill=white, align=center, inner sep=2pt, minimum height=6mm,
+              text width=#1},
+  dec/.default=20mm,
+  judge/.style={dec=#1, draw=pmBlue, fill=pmBlueFill, rounded corners=4pt},
+  judge/.default=22mm,
+  term/.style={draw, rounded corners=5pt, align=center, inner sep=2pt, minimum height=4.5mm,
+               font=\scriptsize\bfseries, line width=0.7pt},
+  build/.style={term, draw=pmGray, fill=pmGrayFill},
+  reuse/.style={term, draw=pmGreen, fill=pmGreenFill},
+  rebuild/.style={term, draw=pmRed, fill=pmRedFill},
+  darr/.style={->, draw=black!75, line width=0.55pt},
+  lab/.style={font=\scriptsize\itshape, inner sep=1pt},
+  panel/.style={font=\small\bfseries, inner sep=0pt},
+]
+% =====================================================================
+% (a) pipeline
+% =====================================================================
+\node[io, text width=14mm] (q) at (0.75,0.5) {Question $q$};
+\node[io, text width=14mm] (t) at (0.75,-0.55) {Original\\ table $T$\\ (fresh per $q$)};
+
+\node[old, text width=25mm, anchor=west] (plan) at (2.05,0)
+  {\textbf{Planner}\\ Chain-of-Clauses:\\ SQL-like sketch $\rightarrow$ ops\\
+   \textsf{Derive} / \textsf{Normalize} /\\ \textsf{Filter}};
+
+\node[new, text width=29mm, anchor=west] (ma) at (6.55,0)
+  {\textbf{Memory Agent}\\ finds a stored step for the op,\\ checks it for conflicts\\ (details in (b))};
+
+\node[new, text width=25mm, anchor=west] (reuse) at (11.2,1.05)
+  {\textbf{Reuse stored step}\\ (no Programmer or\\ Executor call)};
+\node[old, text width=25mm, anchor=west] (prog) at (11.2,-0.3)
+  {\textbf{Programmer}\\ (function + args\\ from function pool)};
+\node[old, text width=25mm, below=2.5mm of prog] (exec) {\textbf{Executor}\\ (run; fix once on error)};
+
+\node[io, text width=17mm, anchor=west] (prep) at (15.4,1.05) {Prepared\\ table $T'$};
+\node[old, text width=17mm, below=4.5mm of prep] (an) {\textbf{Analyzer}\\ NL2SQL on SQLite};
+\node[io, text width=17mm, below=4mm of an] (ans) {Answer};
+
+\node[new, text width=27mm, below=5mm of ma.south, anchor=north] (mem)
+  {\textbf{Table Memory}\\ one store per table\\ (reset between tables)};
+
+\node[draw=pmBlue, dashed, rounded corners=2pt, fill=white, align=left,
+      inner sep=3.5pt, anchor=east] (rec) at ($(mem.west)+(-4mm,-0.05)$)
+  {\textbf{Table Memory record}\\[1pt]
+   \begin{tabular}{@{}l@{\hspace{1.6mm}}l@{\hspace{1.6mm}}l@{}}
+   $\bullet$ table id         & $\bullet$ intent          & $\bullet$ raw$\rightarrow$out value map \\
+   $\bullet$ op type          & $\bullet$ function + args & $\bullet$ input signature \\
+   $\bullet$ source columns & $\bullet$ output values   & $\bullet$ question id \\
+   \end{tabular}};
+\draw[pmBlue, dashed] (rec.east) -- (rec.east -| mem.west);
+
+% arrows (a)
+\draw[arr] (q.east) -- ++(1.5mm,0) |- (plan.west);
+\draw[arr] (t.east) -- ++(1.5mm,0) |- (plan.west);
+\draw[arr] (plan.east) -- node[lbl, below, text width=14mm] {each\\ \textsf{Derive} /\\ \textsf{Normalize}} (ma.west);
+\draw[narr] (ma.north) |- node[lbl, pos=0.72, above] {match, no conflict} (reuse.west);
+\draw[arr]  (ma.east |- prog.west) -- node[lbl, above] {build} (prog.west);
+\draw[arr] (prog) -- (exec);
+\draw[narr, <->] (ma.south) -- node[lbl, right] {lookup} (mem.north);
+\draw[narr] (exec.south) |- node[lbl, pos=0.75, below=1.5pt] {store new step} (mem.east);
+\draw[narr] (reuse.east) -- (prep.west);
+\draw[arr] (exec.east) -- ++(3mm,0) |- ($(prep.west)+(0,-0.2)$);
+\draw[arr] (prep) -- (an);
+\draw[arr] (an) -- (ans);
+\coordinate (top) at ($(reuse.north)+(0,3mm)$);
+\draw[arr] (plan.north) |- node[lbl, pos=0.75, above] {\textsf{Filter} op: always built fresh (never reused)}
+  (top -| prep.north) -- (prep.north);
+
+\node[panel, anchor=north west] at (-0.1,2.1) {(a)};
+
+% =====================================================================
+% (b) Memory Agent decision for one op
+% =====================================================================
+\begin{scope}[yshift=-3.95cm]
+% ---- row 1: matching
+\node[draw=black!70, rounded corners=5pt, fill=white, inner sep=2pt, minimum height=6mm,
+      align=center] (st) at (0.75,0) {Planned\\ op $o$};
+\node[dec=11mm] (filt) at (2.65,0) {Filter\\ op?};
+\node[dec=38mm] (exact) at (6.25,0)
+  {Exact key match? same table,\\ op type, source columns,\\ normalized intent, input values};
+\node[dec=17mm] (cos) at (10.25,0) {cosine $s$ of\\ the two intents};
+\node[judge=19mm] (j1) at (13.75,0) {Match judge\\ (LLM): same op?};
+\node[build] (b1) at (2.65,0.95) {BUILD};
+\node[build] (b2) at (12.0,0.95) {BUILD};
+
+\draw[darr] (st) -- (filt);
+\draw[darr] (filt) -- node[lab, above] {no} (exact);
+\draw[darr] (filt) -- node[lab, right=1pt] {yes} (b1);
+\draw[darr] (exact) -- node[lab, above] {no} (cos);
+\draw[darr] (cos) -- node[lab, above] {$0.75$--$0.90$} (j1);
+\draw[darr] (cos.north) |- node[lab, pos=0.25, left] {$s<0.75$} (b2.west);
+\draw[darr] (j1.north) |- node[lab, pos=0.25, right] {no} (b2.east);
+
+% ---- match bus
+\coordinate (bus) at (0,-0.85);
+\draw[line width=0.55pt, draw=black!75] (exact.south) -- node[lab, right] {yes} (exact.south |- bus);
+\draw[line width=0.55pt, draw=black!75] (cos.south) -- node[lab, right] {$s\ge0.90$} (cos.south |- bus);
+\draw[line width=0.55pt, draw=black!75] (j1.south) -- node[lab, right] {yes} (j1.south |- bus);
+\fill[black!75] (exact.south |- bus) circle (1pt) (cos.south |- bus) circle (1pt);
+
+% ---- row 2: safety
+\node[dec=28mm] (cc) at (2.4,-1.75) {Stored mapping merged\\ ${\ge}\,2$ raw values?};
+\node[dec=33mm] (ra) at (6.7,-1.75) {Rule (a): a merged value or\\ removed word appears in $q$?};
+\node[judge=31mm] (j2) at (11.35,-1.75) {Conflict judge (LLM): does\\ $q$ need them kept apart?};
+\node[reuse] (r2) at (15.6,-1.75) {REUSE};
+\node[reuse] (r1) at (2.4,-2.75) {REUSE};
+\node[rebuild] (cr) at (9.0,-2.75) {CONFLICT-REBUILD};
+
+\draw[darr] (j1.south |- bus) -- node[lab, above, pos=0.5] {match} (cc.north |- bus) -- (cc.north);
+\draw[darr] (cc) -- node[lab, above] {yes} (ra);
+\draw[darr] (cc) -- node[lab, right] {no} (r1);
+\draw[darr] (ra) -- node[lab, above] {no} (j2);
+\draw[darr] (ra.south) |- node[lab, pos=0.25, left] {yes} (cr.west);
+\draw[darr] (j2.south) |- node[lab, pos=0.25, right] {yes} (cr.east);
+\draw[darr] (j2) -- node[lab, above] {no} (r2);
+
+\node[panel, anchor=north west] at (-0.1,1.25) {(b)};
+\end{scope}
+\end{tikzpicture}
+\caption{(a) \autoprep's agents are gray, the parts \sys{} adds are blue, and every question starts from
+the original table. A reused \textsf{Derive}/\textsf{Normalize} step needs no Programmer or Executor call
+(deciding may cost judge calls), while \textsf{Filter} ops are always built fresh. (b) In the Memory
+Agent decision for one op, a conflict means the stored step merged raw values that the question needs
+kept apart, so the op is rebuilt with a ``do not merge'' hint.}
+\label{fig:system}
+\end{figure*}

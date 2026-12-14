@@ -1,186 +1,75 @@
 % ===========================================================================
-\section{PrepMem: A Memory Agent for Question-Aware Data Prep}
+\section{PrepMem}
 \label{sec:method}
 % ===========================================================================
 
-\input{figures/fig_architecture}
+\input{figures/fig_system}
 
-\subsection{Overview}
-Figure~\ref{fig:architecture} shows \sys. We keep the four \autoprep agents
-and add two new parts: a \textbf{Table Memory} that stores the data-prep steps
-built for earlier questions on the same table, and a \textbf{Memory Agent}
-that sits between the Planner and the Programmers.
+\textbf{Overview.} \sys keeps the \autoprep agents and the Analyzer, and adds a
+\emph{Table Memory}, which stores the data-prep steps built for earlier
+questions on the same table, and a \emph{Memory Agent} between the Planner and
+the Programmer (Fig.~\ref{fig:system}(a)). The Planner always runs, because
+the memory decisions need to know which operations a question requires. For
+each Derive or Normalize operation, the Memory Agent either reuses a stored
+step, which costs no Programmer or Executor call, or sends the operation to
+the Programmer and Executor as usual and stores the new step. The Analyzer
+then answers the question with NL2SQL. \sys thus changes \emph{how} a step is
+obtained, but never \emph{which} steps are planned.
 
-For each new question, \sys works as follows.
-\begin{enumerate}
-  \item The Planner produces the logical plan exactly as in \autoprep. We
-  always run the Planner, because the memory decisions need to know which
-  operations this question requires.
-  \item For each Derive or Normalize operation in the plan, the Memory Agent
-  searches the Table Memory. If it finds a stored step that does the same job
-  and is safe for this question, the stored result is reused, and
-  \emph{no Programmer or Executor call is made}. Otherwise, the operation is
-  sent to the Programmer and Executor as usual, and the new step is saved in
-  the memory for later questions.
-  \item The Filter operation is always built fresh (see
-  Section~\ref{sec:safety}).
-  \item The Analyzer answers the question over the prepared table with NL2SQL.
-\end{enumerate}
-In short, \sys changes \emph{how} a step is obtained (reused or built), but
-never \emph{which} steps are planned or how the answer is computed. This keeps
-the comparison with \autoprep clean: when both conditions receive the same
-plans, any difference in accuracy or cost comes from the memory
-(Section~\ref{sec:rq1} discusses two runs where the plans were not always the
-same).
+\textbf{What is stored.} The memory is kept per table and emptied when a new
+table starts. For each successful Derive or Normalize step, we store the
+operation type, the source column(s), the Planner's short description of the
+step (its \emph{intent}, e.g., ``convert string to integer''), the chosen
+function and arguments, the output values, a \emph{value mapping} from each
+raw cell value to its output, and an \emph{input signature} (a hash of the
+source column values). Failed steps and Filter steps are not stored.
 
-\subsection{What the Table Memory Stores}
-The memory is kept \emph{per table}. Each time a Derive or Normalize step is
-built and runs successfully, we store one \emph{record} with:
-\begin{itemize}
-  \item the table id, the operation type, and the source column(s);
-  \item the \emph{intent}, i.e., the short description the Planner wrote
-  (e.g., ``convert string to integer''), plus a normalized form of it;
-  \item the chosen pool function and its arguments
-  (e.g., \texttt{to\_numerical(column="Rank", mode="first\_number")});
-  \item the produced output values (one per row);
-  \item a \emph{value mapping} from each distinct raw cell value to its output
-  value (e.g., \texttt{"2*"}$\rightarrow$\texttt{"2"});
-  \item an \emph{input signature}: a hash of the source column values the step
-  was built on; and
-  \item the id of the question that created it.
-\end{itemize}
-Steps that fail are never stored. Filter operations are never stored.
-The normalized intent is the intent in lower case, without punctuation, with a
-few common synonyms folded together (e.g., ``cast'', ``turn'' and
-``transform'' all become ``convert''; ``numeric'' and ``integer'' become
-``number'') and with filler words such as ``the'' and ``column'' removed.
+\textbf{Finding a match.} For a planned operation, the Memory Agent only
+considers stored steps on the same table, with the same operation type and
+source columns, whose input signature matches the current column values. It
+then tries three levels, from cheapest to most expensive
+(Fig.~\ref{fig:system}(b)): (1) an \emph{exact match} of the normalized
+intents (lower case, no punctuation, simple synonyms such as ``cast'' and
+``convert'' folded); (2) a \emph{semantic match}: the cosine similarity $s$ of
+the two intents' embeddings is at least $\tau_{\text{high}}=0.90$; and (3) if
+$\tau_{\text{low}}=0.75 \leq s < 0.90$, a \emph{match judge}: one short LLM call that asks
+whether the stored step produces exactly the column the new operation needs.
+Otherwise, the step is built fresh.
 
-\subsection{Finding a Matching Step}
-\label{sec:matching}
-When the Planner asks for an operation $o$, the Memory Agent decides whether
-to reuse a stored step or to build a new one (Figure~\ref{fig:decision}
-shows the full decision). It first looks for a
-stored record $r$ on the same table, with the same operation type and the same
-source column(s), and whose input signature equals the current values of
-those columns. Among such candidates, it tries three levels of matching, from
-cheapest to most expensive:
-\begin{enumerate}
-  \item \textbf{Exact match.} The normalized intents are identical. No LLM call
-  is needed.
-  \item \textbf{Semantic match.} The intents are written differently but mean
-  the same thing (e.g., ``convert to integer'' and ``extract number''). We
-  embed both intents with \texttt{nomic-embed-text}~\cite{nussbaum2024nomic}
-  and compute the cosine similarity $s$. If $s \geq \tau_{\text{high}} = 0.90$,
-  the record is accepted as a match.
-  \item \textbf{Match judge.} If $\tau_{\text{low}} = 0.75 \leq s < 0.90$,
-  the match is unsure. We then ask the LLM one short question (we call this
-  call the \emph{match judge}): ``Would the stored
-  operation produce exactly the column the new operation needs?'' If the
-  answer is yes, the record is accepted. If $s < 0.75$, the step is built
-  fresh.
-\end{enumerate}
+\textbf{Safety rules.} A match is necessary but not sufficient.
+(1) \emph{Every question starts from the original table}; reused steps
+simply write their stored outputs into it, so one question can never change
+the table seen by another. (2) \emph{Filter is never reused}: it depends
+strongly on the question and needs no Programmer call anyway. (3) \emph{Same
+inputs}: the input signature must match, so a step is not reused on a column
+that another step has already changed. (4) \emph{The conflict check}: using
+the value mapping, the Memory Agent finds \emph{merged groups}, i.e., two or
+more raw values mapped to one output. Without merged groups, the step lost no
+information and is reused. Otherwise, a text rule, \emph{rule (a)}, blocks the reuse if the
+question contains a merged raw value or a word that the step removed; if
+rule (a) does not fire, a \emph{conflict judge} asks the LLM whether the
+question needs the merged values kept apart. A conflict leads to a
+\emph{conflict rebuild}: the step is built again with a ``do not merge''
+hint and stored as a newer version. This is what protects the
+\texttt{"hard"}/\texttt{"hard (i)"} example of Section~\ref{sec:intro}.
 
-\input{figures/fig_decision}
-
-\subsection{Safety Rules: When Not to Reuse}
-\label{sec:safety}
-A match is necessary but not sufficient. Before any reuse, \sys applies the
-following safety rules (Figure~\ref{fig:decision}).
-
-\textbf{Rule 1: Every question starts from the original table.} \sys never
-answers a question on a table that was modified for another question. It
-starts from the raw table and re-applies only the steps it reuses. A
-reused step simply writes the stored output values into the right column, so
-it takes no LLM call.
-
-\textbf{Rule 2: Never reuse Filter.} The Filter step decides which columns
-the final SQL can see. It depends strongly on the question, and a wrong filter
-silently removes a column that the next question needs. It is also cheap,
-because it needs no Programmer call. We therefore always build it fresh.
-
-\textbf{Rule 3: Same input values.} A stored step is only reused if its
-source columns have exactly the same values as when it was built (checked with
-the input signature). This matters when a Derive step reads a column that an
-earlier step of the same question has already changed.
-
-\textbf{Rule 4: The conflict check.} A normalization can \emph{merge}
-different raw values into one output. Merging is often what we want
-(\texttt{"2*"} and \texttt{"2"} should both become \texttt{2}), but it can
-also destroy information that a later question needs, as in the
-\texttt{"hard"}/\texttt{"hard (i)"} example of Section~\ref{sec:gap}. Using the
-stored value mapping, the Memory Agent first finds all \emph{merged groups},
-i.e., groups of two or more different raw values that were mapped to the same
-output. If there are none, the step cannot have lost information and is
-reused. Otherwise, two checks run:
-\begin{itemize}
-  \item \emph{Rule (a), a cheap text check.} If the question contains one of
-  the merged raw values, or a word that the step removed from a raw value, the
-  question is probably about the difference. The step is then \emph{not}
-  reused.
-  \item \emph{Rule (b), the conflict judge.} Otherwise, we show the LLM the
-  question and the merged groups and ask: ``Does answering this question require
-  distinguishing these raw values?'' If the answer is yes, or the answer
-  cannot be parsed, the step is not reused.
-\end{itemize}
-When the check finds a conflict, \sys builds the step again from the original
-column (a \emph{conflict rebuild}). The Programmer is told not to merge values
-that the question needs to keep apart, and the new version is stored next to
-the old one. Later lookups try the newest versions first.
-
-\subsection{A Simple Cost Model}
-\label{sec:costmodel}
-It helps to look at where the LLM calls of one question go. Let $P$ be the
-number of \emph{prep-stage calls}, i.e., Programmer calls plus Executor fix
-calls, and $A$ the number of Analyzer calls. Without memory, one question costs
+\textbf{Cost model.} Let $P$ be the \emph{prep-stage calls} of a question
+(Programmer plus Executor fix calls) and $A$ its Analyzer calls. Without
+memory a question costs $1+P+A$ calls (one Planner call). With memory it costs
 \begin{equation}
-  C_{\text{none}} = \underbrace{1}_{\text{Planner}} + P + A .
-  \label{eq:cost-none}
+  C_{\text{mem}} = 1 + (P - P_{\text{saved}}) + A + J,
+  \label{eq:cost}
 \end{equation}
-With memory, reused steps remove some prep-stage calls, but the Memory Agent
-may add $J$ judge calls (match judge and conflict judge):
-\begin{equation}
-  C_{\text{mem}} = 1 + (P - P_{\text{saved}}) + A + J .
-  \label{eq:cost-mem}
-\end{equation}
-Two facts follow directly. First, the memory can at most remove the
-prep-stage share $P/(1+P+A)$ of all calls; the Planner and the Analyzer are a
-fixed cost that it cannot touch. Second, the memory only pays off when it
-saves more prep-stage calls than it spends on judge calls
-($P_{\text{saved}} > J$). We return to both points in
-Section~\ref{sec:results}.
+where $J$ counts match and conflict judge calls. Two facts follow: the memory
+can save at most the prep-stage share $P/(1+P+A)$ of all calls, and it pays off
+only when $P_{\text{saved}} > J$.
 
-\subsection{Implementation}
-\label{sec:impl}
-We re-implemented \autoprep and \sys in Python, because our goal was a fair,
-controlled comparison with free models (Section~\ref{sec:setup}).
-The main parts are:
-\begin{itemize}
-  \item \textbf{Planner} with Chain-of-Clauses: one LLM call (plus one retry
-  if the reply is not valid JSON) that returns the SQL-like sketch and the list
-  of operations. The prompt shows the column names with up to five sample
-  values each and includes two short worked examples (three for TabFact). A validation step drops operations on unknown columns and
-  makes sure there is exactly one Filter, placed last.
-  \item \textbf{Function pool} with nine deterministic functions:
-  \texttt{extract} (regular expressions), \texttt{calculate} (arithmetic over
-  columns), \texttt{map\_to\_boolean}, \texttt{concatenate},
-  \texttt{to\_numerical} (robust number parsing, e.g.,
-  \texttt{"1-1/8"}$\rightarrow$\texttt{1.125}), \texttt{format\_datetime},
-  \texttt{clean\_string} (value replacement), a restricted
-  \texttt{custom\_code} (a one-line expression checked by a safe interpreter,
-  never Python's \texttt{eval}), and \texttt{filter\_columns}.
-  \item \textbf{Programmer and Executor}: the Programmer returns JSON with a
-  function name and arguments; the Executor runs it and, if it fails or leaves
-  more than half of the outputs empty, sends the error back for one retry.
-  \item \textbf{Analyzer}: one NL2SQL call over an in-memory SQLite copy of the
-  prepared table, with one retry if the SQL fails. For TabFact, the Analyzer
-  writes a query that returns 1 if the statement is supported and 0 otherwise.
-  \item \textbf{Fair accounting.} Every LLM reply is saved in a disk cache, so
-  that runs can be resumed after a free GPU session ends. Since the Planner
-  prompt is identical in both conditions, both conditions normally get the
-  same plan. We count \emph{logical} LLM calls: a call counts even if its
-  reply came from the cache, so cached replies do not make one condition look
-  cheaper than the other.
-\end{itemize}
-The code has 338 automated tests, which use a scripted mock LLM, so the whole
-pipeline can be checked without a GPU. The section ``Artifacts and Reproducibility'' at the end of this report explains
-how to run it.
+\textbf{Implementation.} We re-implemented \autoprep and \sys in Python. The
+function pool has nine functions, the Executor allows one fix,
+and the Analyzer writes one SQLite query, with one retry on error. For
+TabFact, the Analyzer's query returns 1 if the statement is supported and 0
+otherwise. All LLM replies are cached on disk, so runs can resume after a free
+GPU session ends. Since the Planner prompt is identical in both conditions,
+both normally get the same plan. We count \emph{logical} calls: a call counts
+even when its reply came from the cache, so caching never makes one condition
+look cheaper.

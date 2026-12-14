@@ -1,82 +1,36 @@
 % ===========================================================================
-\section{Discussion}
+\section{Discussion and Limitations}
 \label{sec:discussion}
 % ===========================================================================
 
-\subsection{When Does a Data-Prep Memory Pay Off?}
-Our results and the cost model of Section~\ref{sec:costmodel} point to three
-conditions that decide whether a memory for question-aware data prep pays
-off end to end.
-\begin{enumerate}
-  \item \textbf{Tables must be asked many questions.} Reuse grows with the
-  number of earlier questions on the same table (Figure~\ref{fig:position}).
-  Reuse was common on WikiTQ and TabFact and rare on TableBench, where most
-  tables have one question (Section~\ref{sec:rq2}). We expect real systems that
-  serve a company's tables to many users to be closer to the first case.
-  \item \textbf{Data prep must be a large part of the work.} The memory can
-  only save prep-stage calls. With our small models, these were less than a
-  third of all calls, because the Planner asked for few data-prep steps
-  (Section~\ref{sec:rq3}). Larger models, or messier tables, may lead to more
-  data-prep steps per question; if so, the same reuse rate would save a larger
-  share of the total cost.
-  \item \textbf{Checks must be cheaper than what they save.} Our match judge
-  and conflict judge are cautious, and they use the same LLM as the agents.
-  Together they used up most of the savings (Section~\ref{sec:rq3}). A check
-  that answers most cases with simple rules, and asks the LLM only when it
-  really matters, would keep the safety and most of the savings.
-\end{enumerate}
+\textbf{When does a data-prep memory pay off?} Our results and
+Eq.~\eqref{eq:cost} point to three conditions. (1) \emph{Tables must be asked
+many questions}: reuse was common on WikiTQ and TabFact and rare on
+TableBench, and it grew as a table got more questions. (2)
+\emph{Data prep must be a large part of the work}: with our small models, the
+prep stage was less than a third of all calls. Larger models, or messier
+tables, may plan more data-prep steps; then the same reuse rate would save
+more. (3) \emph{Checks must cost less than they save}: our match and conflict
+judges use the same LLM as the agents and used up most of the savings. Still,
+we think caution is the right default, because the main risk of reuse is a
+wrong answer that looks correct, and no changed answer in our runs came from a
+reused step (one came from a conflict rebuild).
 
-\textbf{Safety first was the right default.} Even with these costs, we think
-the cautious design is the right starting point. The main risk of reuse is a
-wrong answer that looks correct. In our 1,784 question pairs, no changed
-answer came from a reused step; the only answer that the memory itself harmed
-came from an over-cautious conflict rebuild (Case~4 in
-Section~\ref{sec:cases}). A memory that saves a few more calls but sometimes
-changes answers would be much harder to trust.
+\textbf{Threats to validity.} Our \autoprep is a re-implementation with our
+own prompts and function pool, so its absolute accuracy is not directly
+comparable with the paper's; the comparison between \none and \prepmem is
+fair, because both use the same code. With 200 questions, the absolute
+accuracies of WikiTQ and TabFact have 95\% CIs of about $\pm$5--7 points. 
 
-\textbf{The memory adds structure, not only savings.} A side effect of the
-memory is that it records which preparation each table needed, and for which
-questions. Over time, this record shows which columns of a table are
-``dirty'' and how they were fixed. It could be shown to a data owner, or be
-used to clean the table once offline. In this sense, \sys connects the
-online, question-aware data prep of \autoprep with classic offline data
-preparation.
-
-\subsection{Threats to Validity}
-\begin{itemize}
-  \item \textbf{Sample size.} We used 200 questions each for WikiTQ and
-  TabFact. This is enough to detect large accuracy changes (the paired
-  differences are at most one point, with 95\% CIs within $\pm$3 points),
-  but not to rule out small ones. The absolute accuracies have 95\%
-  confidence intervals of about $\pm$5--7 points.
-  \item \textbf{Run-to-run variation.} In two runs, the two conditions did not
-  share the reply cache, and the LLM produced some different plans. We marked
-  these runs and verified that none of their changed answers involved a reused
-  step.
-  \item \textbf{Re-implementation.} Our \autoprep is a re-implementation based
-  on the paper, with our own prompts and function pool, and not the authors'
-  code. Its absolute accuracy is therefore not directly comparable with the
-  paper's numbers. The comparison between \none and \prepmem is fair, because
-  both use exactly the same code.
-  \item \textbf{Time measurements.} The runs used free, shared Colab GPUs over
-  several sessions, so we base our cost claims on LLM calls and tokens, which
-  do not depend on the hardware, and not on response time.
-\end{itemize}
-
-\subsection{Limitations}
-\label{sec:limits}
-The main limitation of this project is computing power. The \autoprep paper
-evaluates large models such as DeepSeek-V2.5, GPT-3.5, Llama-3.1-70B and
-Qwen2.5-72B. Running the same models for our experiments would need either
-paid API access or GPUs with far more memory than we have, and we did not have
-the money to pay for either. This is why we chose free, open-source, smaller
-models (\qwen and \gemma) that run on a single free Colab GPU. The same limit
-explains our other restrictions. Free GPU sessions end after a few hours, so
-we used samples of 200 questions for WikiTQ and TabFact instead of the full
-test sets. We also could not run the three ablation conditions that our code
-already supports. Because of this, we cannot say how many answers the conflict
-check actually protected; we only show that reuse \emph{with} the check did
-not change accuracy. We did not use the paper's TransTQ dataset, because it
-is only distributed through Baidu Netdisk, which we could not access.
-Finally, our memory lives only for the questions of one table within one
-run.
+\textbf{Limitations.} The main limitation of this project is computing power.
+The \autoprep paper uses large models such as DeepSeek-V2.5, GPT-3.5,
+Llama-3.1-70B and Qwen2.5-72B. Running them would need paid API access or
+GPUs with far more memory than we have, and we did not have the money for
+either. This is why we used free small open models that run on a
+single free Colab GPU. The same limit explains our other restrictions: we used
+samples instead of the full WikiTQ and TabFact test sets, and we could not
+run the three ablation conditions that our code already supports (reusing the
+whole previous table, exact-only reuse, and no conflict check). We therefore
+show that reuse \emph{with} our safety rules kept accuracy, but not how much
+each rule protected. Finally, our memory lives only for the questions of one
+table within one run.

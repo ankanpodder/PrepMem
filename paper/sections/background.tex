@@ -1,81 +1,29 @@
 % ===========================================================================
-\section{Background: How AutoPrep Prepares a Table}
+\section{Background and Problem}
 \label{sec:background}
 % ===========================================================================
 
-\subsection{Tabular Question Answering and Data Preparation}
-In tabular question answering (TQA), a user asks a natural-language (NL)
-question $q$ about a table $T$, and the system returns an answer $a$.
-A popular way to do this with large language models (LLMs) is
-NL2SQL~\cite{rajkumar2022nl2sql}: the LLM writes an SQL query over $T$, and
-a database engine runs it. NL2SQL works well when the table is clean. Real
-web tables, however, are often messy. A ``Medal'' column may contain values
-such as \texttt{1}, \texttt{"2*"} and \texttt{3}; a ``Date'' column may mix
-\texttt{02-11} and \texttt{Feb 18}; and the information a question needs may
-be hidden inside another value, such as the country code in
-\texttt{Alejandro Valverde (ESP)}. An SQL query written over such a table
-easily returns a wrong answer. Fixing these problems \emph{before} the query
-is run is the job of \emph{data preparation} (data prep).
+\textbf{AutoPrep.} Web tables often contain values such as \texttt{"2*"}
+in a ``Medal'' column, dates written as both \texttt{02-11} and \texttt{Feb
+18}, or a country code hidden in \texttt{Alejandro Valverde (ESP)}.
+\autoprep~\cite{fan2025autoprep} fixes such problems per question with LLM
+agents. The \textbf{Planner} reads the question and a small
+view of the table and, with \emph{Chain-of-Clauses} reasoning, writes an
+SQL-like sketch of the answer and turns it into logical operations (ops):
+\textbf{Derive} (create a new column, e.g., extract the country code),
+\textbf{Normalize} (convert a column to one format or type, e.g.,
+\texttt{"2*"}$\rightarrow$\texttt{2}) and \textbf{Filter} (keep only the
+columns the query needs). For each operation, a \textbf{Programmer} picks a
+function from a predefined pool (e.g., \texttt{to\_numerical},
+\texttt{format\_datetime}) and fills in its arguments, and an
+\textbf{Executor} runs it and, if it fails, asks the LLM for one fix. Finally,
+an \textbf{Analyzer} (a standard question-answering method; \autoprep's main
+comparison uses NL2SQL) answers the question over the prepared table.
 
-The \autoprep paper~\cite{fan2025autoprep} points out that, for TQA, data prep
-must be \emph{question-aware}: what needs to be fixed depends on the question.
-The same ``Date'' column needs no change for ``who won the first race?'' but
-must be normalized for ``how many races were held in February?'' \autoprep
-therefore prepares the table \emph{online}, once per question, instead of
-cleaning it once offline for all future questions.
-
-\subsection{The AutoPrep Multi-Agent Framework}
-\autoprep uses several LLM agents, each with a clear role:
-\begin{itemize}
-  \item \textbf{Planner.} The Planner reads the question and a small view of
-  the table (column names and a few sample values). Using
-  \emph{Chain-of-Clauses} (CoC) reasoning, it first writes an SQL-like
-  \emph{analysis sketch} for answering the question, and then turns the clauses
-  of the sketch into a list of \emph{logical operations}. There are three
-  operation types: \textbf{Derive} (create a new column from existing ones,
-  e.g., extract a country code), \textbf{Normalize} (convert one column to a
-  consistent format or type, e.g., \texttt{"2*"}$\rightarrow$\texttt{2}), and
-  \textbf{Filter} (keep only the columns the final query needs).
-  \item \textbf{Programmers.} For each logical operation, a Programmer agent
-  produces the low-level code. In the tool-augmented design of \autoprep,
-  the Programmer does not write free-form code; it picks a function from a
-  predefined \emph{function pool} (e.g., \texttt{extract},
-  \texttt{to\_numerical}, \texttt{format\_datetime}) and fills in its
-  arguments.
-  \item \textbf{Executor.} The Executor runs the code on the table. If the
-  code fails, it sends the error back to the Programmer and asks for a fix.
-  \item \textbf{Analyzer.} After the table is prepared, an off-the-shelf TQA
-  method answers the question. The \autoprep paper tries several TQA methods
-  as analyzers; its main comparison with other systems uses NL2SQL, which gives
-  the best or close to the best results among them.
-\end{itemize}
-\autoprep reports large gains over strong TQA baselines on WikiTQ and TabFact
-with four LLM backbones (DeepSeek-V2.5, GPT-3.5, Llama-3.1-70B and
-Qwen2.5-72B)~\cite{fan2025autoprep}.
-
-\subsection{The Missing Piece: No Memory Across Questions}
-\label{sec:gap}
-As noted in Section~\ref{sec:intro}, tables are usually asked many questions.
-In the WikiTQ test set, there are about ten questions per table on average,
-and 99.9\% of the questions share their table with at least one other
-question (Table~\ref{tab:datasets}). \autoprep does not use this fact. Each
-question is prepared from scratch: the Programmer is asked again to write
-the same \texttt{to\_numerical} call, the Executor runs it again, and the
-result is thrown away after the answer is produced. Nothing is shared between
-questions.
-
-Reuse also has a risk. As the tennis example in Section~\ref{sec:intro} shows,
-a step built for one question can be wrong for another: once
-\texttt{"hard"} and \texttt{"hard (i)"} are merged, the table can no longer
-answer a question about indoor courts. A useful memory must therefore know
-both \emph{when} it can reuse a step and \emph{when it must not}.
-
-\subsection{Problem Statement}
-\label{sec:problem}
-We are given a table $T$ and a sequence of questions $q_1, \dots, q_n$ over
-$T$, answered one after another. For each $q_i$, the system must prepare $T$
-and answer $q_i$. Our goal is that (1) each answer is as accurate as with
-per-question preparation (as in \autoprep), and (2) the total number of LLM
-calls over all $n$ questions is as small as possible. To reach this goal, the
+\textbf{Problem statement.} We are given a table $T$ and questions
+$q_1, \dots, q_n$ over $T$, answered one after another. For each $q_i$, the
+system must prepare $T$ and answer $q_i$. Our goal is that (1) each answer is
+as accurate as with per-question preparation, as in \autoprep, and (2) the
+total number of LLM calls over all $n$ questions is as small as possible. The
 data-prep steps built for $q_1, \dots, q_{i-1}$ may be reused for $q_i$, but
 only when this does not change the answer to $q_i$.

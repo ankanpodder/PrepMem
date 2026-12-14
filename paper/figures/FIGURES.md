@@ -130,3 +130,50 @@ Grouped horizontal bars showing the relative change (%) of PrepMem versus none, 
 | TableBench/Gemma† | +0.7 | 0.0 | +1.1 | +6.9 |
 
 The main message is that large prep-stage reductions shrink to −4.5…+0.7% in total calls and −9.7…+1.1% in prompt tokens. This is because planner, analyzer and judge calls are not reduced. Completion tokens can rise by about 7%. This is plausibly judge output, but that has not been verified per role.
+
+---
+
+# Merged figures for the 7-page IEEE version (new)
+
+The script builds these three figures in addition to the old ones. Run `python3 make_figures.py --only new` to build just these three; the default (`--only all`) builds all 11 PDFs. They are drawn at their final print size, with no tight-bbox cropping, so they should be included at `width=\textwidth` / `\columnwidth` without scaling. All text is at least 7 pt, including the † marks, which are inline characters at label size. For grayscale printing, judge segments are hatched (////) and conflict-rebuild segments are back-hatched. In the legends, "none" is renamed **"no memory"** and PrepMem is renamed **"with memory"**. Their numbers are stored in `figure_numbers.json` under `fig_reuse`, `fig_cost` and `fig_acc`. Each is computed from the raw JSONL by the same helpers as the old figures, and every one matches the old keys (`qpt`, `reuse_decisions`, `position`, `calls_breakdown`, `prep_savings`, `tokens`, `accuracy`). `plans_differing` holds the counts behind the † marks.
+
+## fig_reuse.pdf (figure*, 7.16 × 2.3 in)
+- **(a) Questions per table:** the question-weighted CDF from fig_qpt over the full evaluation sets. The x-axis runs from 0 to 21 (ticks at 1, 5, 10, 15, 20), so every curve reaches 100%: WikiTQ at k=17 and TabFact at k=20. The datasets use neutral styles so they do not clash with the reuse and judge colors: WikiTQ is solid black with circles, TabFact dashed dark gray with squares, and TableBench dotted gray with triangles. Its legend sits at the top left, outside the axes, and reads "WikiTQ (10.3 q/table)", "TabFact (6.8)" and "TableBench (1.3)". The annotation "59% alone" marks that 59.1% of TableBench questions are the only question on their table.
+- **(b) Memory decision per step:** 100% stacked horizontal bars, one per run, for the Derive/Normalize decisions. The colors are as in fig_reuse_decisions. Segments are labelled only when they are at least 10%, and n is printed at the right. The 6-category legend is in the top row. Total reuse is 16.9 (WikiTQ/Qwen), 27.6 (WikiTQ/Gemma†), 28.9 (TabFact/Qwen), 24.8 (TabFact/Gemma), 3.6 (TableBench/Qwen) and 3.8% (TableBench/Gemma†). On TableBench, 90.7 and 91.6% of decisions are "no candidate".
+- **(c) By question position:** pooled over the 4 WikiTQ and TabFact runs, which gives 100 questions per position.
+  - The top sub-panel shows prep-stage calls for no memory (gray) and with memory (blue), with the judge stacked in orange. Labels give the prep change: +5%†, −25, −12, −18, −36, −33, −39 and −34%.
+  - The bottom sub-panel shows the share of steps reused: 0, 22, 14, 16, 40, 33, 42 and 39%.
+  - The legend (no memory, with memory, judge, reused) is at the top right.
+  - Caption must say that the position-1 +5%† comes from WikiTQ/Gemma† run-to-run variation.
+
+## fig_cost.pdf (figure*, 7.16 × 2.3 in)
+- **(a) LLM calls per question by role:** stacked bars for planner, analyzer, prep stage (programmer + executor_fix) and memory judge. Each run has a no-memory and a with-memory bar, marked "no" and "with" inside the bar base. The dashed line marks the fixed cost of 2 calls (planner + analyzer), and totals are printed on top: 2.55→2.56, 2.89→2.76, 2.90→2.83, 2.59→2.60, 2.60→2.60 and 2.79→2.81. Under each pair are two labels: the bold prep-stage change, and in gray the net change including judge calls, computed as (prep_mem + judge − prep_none)/prep_none. Values per run:
+
+| Run | prep | net |
+|---|---|---|
+| WikiTQ/Qwen | −15% | +1% |
+| WikiTQ/Gemma† | −26% | −15% |
+| TabFact/Qwen | −27% | −8% |
+| TabFact/Gemma | −23% | +3% |
+| TableBench/Qwen | −3% | 0% (+0.4) |
+| TableBench/Gemma† | 0% | +2% |
+
+  Labels are rounded from the unrounded ratios, so WikiTQ/Qwen −15.46% shows as −15, not −16.
+- **(b) End-to-end change (%):** horizontal grouped bars for the change with memory versus without, from run totals. The metrics are total calls (dark gray), prompt tokens (light blue) and completion tokens (amber). The prep bar is dropped. A zero line is drawn. The values are printed as a 3-column table to the right of the bars, because 7-pt labels next to 18 thin bars would overlap. Values (calls / prompt / compl.):
+  - WikiTQ/Qwen: +0.2 / −3.3 / −0.2
+  - WikiTQ/Gemma†: −4.5 / −9.7 / −5.1
+  - TabFact/Qwen: −2.2 / −6.3 / +7.0
+  - TabFact/Gemma: +0.6 / −4.6 / −4.5
+  - TableBench/Qwen: 0.0 / −0.8 / −0.2
+  - TableBench/Gemma†: +0.7 / +1.1 / +6.9
+
+## fig_acc.pdf (single column, 3.5 × 2.1 in)
+Grouped bars of accuracy (%) per dataset, in the order Qwen no memory, Qwen with memory, Gemma no memory, Gemma with memory. Gray means no memory and blue means with memory. Gemma bars are hatched (////). Values are printed rotated in white inside the top of each bar, on a solid patch so that hatching does not cross the digits. This keeps them clear of the reference bands. The y-axis runs from 0 to 100.
+
+| Dataset | Qwen (no → with) | Gemma (no → with) |
+|---|---|---|
+| WikiTQ | 38.5 → 38.5 | 55.5 → 56.5 |
+| TabFact | 65.5 → 65.0 | 80.5 → 80.5 |
+| TableBench | 51.6 → 51.8 | 64.4 → 64.6 |
+
+A light-gray band behind each dataset group shows the range the AutoPrep paper reports for large models with NL2SQL + AutoPrep: WikiTQ 63.72–68.72 and TabFact 84.19–87.85. TableBench has a single value, 50.10, so it is drawn as a thin gray line behind the bars, visible at both ends of the group and in the gaps. The bands are also drawn behind the bars. The legend labels this once as "AutoPrep paper (large models)". These reference values are constants in `AUTOPREP_RANGE` in the script and are not computed from our data. Read against the bands, Gemma with memory is 3.7–7.3 points below the band on TabFact and 7.2–12.2 points below it on WikiTQ. On TableBench, both models are above the 50.10 line.

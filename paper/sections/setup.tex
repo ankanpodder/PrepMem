@@ -3,120 +3,64 @@
 \label{sec:setup}
 % ===========================================================================
 
-Our experiments answer four research questions:
-\begin{itemize}
-  \item \textbf{RQ1 (Safety).} Does reusing data-prep steps change answer
-  accuracy?
-  \item \textbf{RQ2 (Reuse).} How often can steps be reused, and how many LLM
-  calls of the data-prep stage does the memory save?
-  \item \textbf{RQ3 (Cost).} How do these savings translate into total LLM
-  calls and tokens, once the memory's own judge calls are counted?
-  \item \textbf{RQ4 (Small models).} How well do free, small open models run
-  question-aware data prep compared with the large models used in
-  \autoprep?
-\end{itemize}
-
-\subsection{Datasets}
-We use the three public datasets of the \autoprep paper
-(Table~\ref{tab:datasets}). The paper's fourth dataset, TransTQ, is only
-distributed through a Baidu Netdisk link in the \autoprep
-repository,\footnote{\url{https://github.com/ruc-datalab/AutoPrep}} which we
-could not access, so we did not use it.
-\begin{itemize}
-  \item \textbf{WikiTQ}~\cite{pasupat2015wtq}: questions over Wikipedia tables
-  with short answers. We use the official test split, whose tables do not
-  appear in the training data, and the official evaluator, which compares
-  answer values (e.g., \texttt{"2"} and \texttt{"2.0"} match, and a trailing
-  note in parentheses is ignored).
-  \item \textbf{TabFact}~\cite{chen2020tabfact}: statements that are either
-  supported or refuted by a table. Following \autoprep, we use the small test
-  set of 2,024 statements over 298 tables. The answer is true or false, and
-  the metric is label accuracy.
-  \item \textbf{TableBench}~\cite{wu2025tablebench}: like \autoprep, we keep
-  the fact-checking (FC) and numerical-reasoning (NR) questions. The metric is exact
-  match after normalization (numbers are compared as numbers, a relative
-  difference of up to 1\% is accepted when the gold answer has decimals, a
-  trailing percent sign is ignored, and list answers are compared item by
-  item).
-\end{itemize}
+We ask four research questions. \textbf{RQ1:} Does reuse change accuracy?
+\textbf{RQ2:} How often can steps be reused, and how many prep-stage calls
+does this save? \textbf{RQ3:} What is the effect on total LLM calls and
+tokens? \textbf{RQ4:} How well do small open models run the pipeline compared
+with the large models used by \autoprep?
 
 \begin{table}[t]
 \centering
-\caption{Datasets. ``Shared'' is the share of questions whose table is also
-used by at least one other question in the full evaluation set. FC+NR:
-fact-checking and numerical-reasoning questions.}
+\caption{Datasets. Q/table: questions per table. Reuse bound: share of
+questions that have an earlier question on the same table, an upper bound for
+reuse across questions.}
 \label{tab:datasets}
-\setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{lrrrrr}
+\footnotesize
+\setlength{\tabcolsep}{2.1pt}
+\begin{tabular}{lrrrrrr}
 \toprule
- & \multicolumn{3}{c}{Full evaluation set} & \multicolumn{2}{c}{Our sample} \\
-\cmidrule(lr){2-4}\cmidrule(lr){5-6}
-Dataset & Quest. & Tables & Shared & Tables & Quest. \\
+ & \multicolumn{4}{c}{Full evaluation set} & \multicolumn{2}{c}{Our sample} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Dataset & Quest. & Tables & Q/table & Reuse bound & Tables & Quest. \\
 \midrule
-WikiTQ (test)          & 4,344 & 421 & 99.9\% & 25  & 200 \\
-TabFact (small test)   & 2,024 & 298 & 99.4\% & 25  & 200 \\
-TableBench (FC+NR)     &   492 & 379 & 40.9\% & 379 & 492 \\
+WikiTQ (test)        & 4,344 & 421 & 10.3 & 90.3\% & 25  & 200 \\
+TabFact (small test) & 2,024 & 298 &  6.8 & 85.3\% & 25  & 200 \\
+TableBench (FC+NR)   &   492 & 379 &  1.3 & 23.0\% & 379 & 492 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Sampling.} Free GPU time was our main limit (Section~\ref{sec:limits}).
-For WikiTQ and TabFact we sample, with a fixed seed, 25 tables that have at
-least eight questions and take eight questions from each (200 questions per
-dataset). Questions on the same table are processed one after another, in a
-fixed order, because this is the situation in which a memory can help. For
-TableBench we use all 492 questions. Note that 291 of the 379 TableBench
-tables have only one question, so TableBench is a natural ``low-repetition''
-test case for the memory.
+\textbf{Datasets.} We use the three public datasets of the \autoprep paper
+(Table~\ref{tab:datasets}). \textbf{WikiTQ}~\cite{pasupat2015wtq} has short
+answers; we use its test split and official evaluator.
+\textbf{TabFact}~\cite{chen2020tabfact} has statements that are true or false;
+like \autoprep, we use its small test set and label accuracy.
+\textbf{TableBench}~\cite{wu2025tablebench} mixes question types; like
+\autoprep, we keep the fact-checking (FC) and numerical-reasoning (NR) questions, and use exact match
+after normalization (numbers compared as numbers, with a 1\% tolerance for
+decimals). \autoprep's fourth dataset, TransTQ, is only shared through Baidu
+Netdisk, which we could not access. Because free GPU time was limited, we
+sample 25 tables with at least eight questions from WikiTQ and TabFact (seed
+0) and take eight questions from each; for TableBench we use all 492
+questions. Questions on a table are processed one after another, in a fixed
+order.
 
-\subsection{Models and Hardware}
-We use two recent, small open-weight models that run on a single free GPU:
-\textbf{\qwen}~\cite{qwen35} (8.95B parameters, Ollama tag
-\texttt{qwen3.5:9b}) and \textbf{\gemma}~\cite{gemma4,gemmareleases,ollamagemma412b}
-(11.91B parameters, tag \texttt{gemma4:12b}, released in June 2026). Both are
-served with Ollama~\cite{ollama} (version 0.40.22) in 4-bit (Q4\_K\_M)
-quantization, as recorded in the Ollama server log, on a free Google Colab
-NVIDIA Tesla T4 GPU with 15\,GB of memory. All agents of a run use the same model. We use temperature 0, a fixed
-seed, a context window of 8,192 tokens, at most 2,048 output tokens, and we turn
-the models' ``thinking'' mode off, so that they answer directly in JSON. Intent
-embeddings use \texttt{nomic-embed-text} v1.5~\cite{nussbaum2024nomic}.
+\textbf{Models.} We use \qwen\footnote{\url{https://qwen.ai/blog?id=qwen3.5}}
+and \gemma\footnote{\url{https://ai.google.dev/gemma/docs/releases}}, served
+in 4-bit quantization by Ollama\footnote{\url{https://ollama.com}} on a free
+Google Colab NVIDIA T4 GPU (16\,GB). All agents of a run use the same model,
+with temperature 0, a fixed seed, an 8,192-token context and ``thinking''
+turned off. Intents are embedded with
+\texttt{nomic-embed-text}.\footnote{\url{https://arxiv.org/abs/2402.01613}}
 The whole study cost \$0.
 
-\subsection{Compared Conditions}
-For every (model, dataset) pair we run two conditions on exactly the same
-questions in exactly the same order:
-\begin{itemize}
-  \item \textbf{\none (no memory)}: our \autoprep re-implementation. Every
-  question is prepared from scratch.
-  \item \textbf{\prepmem (with memory)}: the same pipeline with the Memory
-  Agent and the Table Memory of Section~\ref{sec:method}. The memory is
-  emptied when a new table starts.
-\end{itemize}
-We write \sys for the system and \prepmem for the experimental condition
-that uses it (in the figures, ``PrepMem'' also means this condition).
-This gives $2 \times 3 \times 2 = 12$ runs and 1,784 answered questions per
-condition (3,568 in total). The code also contains three ablation conditions
-(reuse the whole previous table, exact-match-only reuse, and \sys without the
-conflict check). We did not have the GPU time to run them; we discuss this in
-Section~\ref{sec:limits}.
-
-\subsection{Metrics}
-\begin{itemize}
-  \item \textbf{Accuracy} as defined per dataset above.
-  \item \textbf{LLM calls per question}, split by role: Planner, prep-stage
-  calls (Programmer plus Executor fix calls, Section~\ref{sec:costmodel}),
-  Analyzer, and the memory's judge calls (match judge and conflict judge). As explained in
-  Section~\ref{sec:impl}, a call counts even when its reply came from the
-  cache.
-  \item \textbf{Tokens}: prompt and completion tokens per question.
-  \item \textbf{Reuse rate}: the share of planned Derive/Normalize operations
-  that were served from memory.
-  \item \textbf{Harm and help}: for each question, we compare the two
-  conditions. \emph{Harm} means correct without memory but wrong with memory;
-  \emph{help} is the reverse. We test whether accuracy differs with the exact
-  McNemar test~\cite{mcnemar1947} and report a paired bootstrap 95\%
-  confidence interval (CI) of the accuracy difference.
-\end{itemize}
-We also logged the response time of each call, but the runs were spread over
-several Colab sessions on shared hardware, so we treat time only as a rough
-indicator and base our cost claims on calls and tokens.
+\textbf{Conditions and metrics.} For each (model, dataset) pair, we run the
+same questions in the same order under two conditions: \none, our \autoprep
+re-implementation without memory, and \prepmem, the same pipeline with the
+memory. This gives 12 runs and 3,568 answered questions. We report accuracy,
+LLM calls per question by role, prompt and completion tokens, and the
+\emph{reuse rate} (share of Derive/Normalize steps served from memory). For
+each question we also record \emph{harm} (correct only without memory) and
+\emph{help} (correct only with memory), and we test the accuracy difference
+with the exact McNemar test and a paired bootstrap 95\% confidence interval.
+We do not compare response times, because the runs used shared Colab GPUs.

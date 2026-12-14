@@ -2,7 +2,8 @@
 
 Course project for **COMPSCI 9866 (Topics in Data Management), Western University**, by **Ankan Podder** (2026).
 
-**Report:** [`paper/PrepMem_report.pdf`](paper/PrepMem_report.pdf) (IEEE conference format; LaTeX source in [`paper/`](paper/)).
+**Report:** [`paper/PrepMem_report.pdf`](paper/PrepMem_report.pdf) (6 pages, IEEE conference format; LaTeX source in [`paper/`](paper/)).
+A longer 13-page version with more figures and case studies is kept in [`docs/extended_report/`](docs/extended_report/).
 
 ## What this is
 
@@ -22,7 +23,7 @@ free Google Colab T4 GPU.
   (model, dataset) pairs, no difference is statistically significant (paired McNemar test), and no
   changed answer came from a reused step.
 - **Memory does get reused on WikiTQ and TabFact:** 17-29% of data-preparation steps are reused, and the
-  prep-stage LLM calls (programmer + fix calls, the part memory can save) drop by 15% to 27%.
+  prep-stage LLM calls (programmer + fix calls, the part memory can save) drop by 16% to 27%.
 - **End-to-end savings are small:** total LLM calls per question change by between -4.5% and +0.7%,
   because the planner and analyzer calls (about 2 per question) are fixed costs that memory cannot remove,
   and the memory adds a few judge calls of its own.
@@ -61,7 +62,8 @@ PrepMem/
 │   ├── recompute_numbers.py     independent re-computation of every number in the report (CIs, McNemar, judge calls, ...)
 │   └── outputs/                 numbers.md / numbers.json (its output) and examples.md (case-study examples)
 ├── docs/design/            SPEC.md and SPEC2.md: the design specifications the code was built from
-└── paper/                  the report: PrepMem_report.pdf, main.tex, sections/, refs.bib, figures/ (+ make_figures.py)
+├── docs/extended_report/   the earlier, longer 13-page version of the report (PDF + LaTeX), for reference
+└── paper/                  the report (6 pages): PrepMem_report.pdf, main.tex, sections/, refs.bib, figures/ (+ make_figures.py)
 ```
 
 ## How to run
@@ -149,7 +151,8 @@ first uncached prompt.) For other runs, copy the sample and model flags from tha
 ### 4. Rebuild the report's figures, numbers and PDF
 
 ```bash
-python3 paper/figures/make_figures.py          # all result figures (PDF) from results/, plus figure_numbers.json
+python3 paper/figures/make_figures.py          # the report's result figures (fig_acc, fig_reuse, fig_cost) from results/
+python3 paper/figures/make_figures.py --only all --out /tmp/allfigs   # also the separate figures of the extended report
 python3 analysis/recompute_numbers.py          # every number of the report -> analysis/outputs/numbers.md
 cd paper && latexmk -pdf main.tex              # or upload the paper/ folder to Overleaf (pdfLaTeX + BibTeX)
 ```

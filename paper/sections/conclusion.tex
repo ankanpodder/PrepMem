@@ -1,74 +1,37 @@
 % ===========================================================================
+\section{Related Work}
+\label{sec:related}
+% ===========================================================================
+
+LLM methods for table question answering, from plain NL2SQL
+prompting~\cite{rajkumar2022nl2sql} to multi-step agents, answer one question
+at a time. \autoprep~\cite{fan2025autoprep} showed that a separate,
+question-aware data-prep stage in front of the answering step improves
+accuracy. At the other end, QuIeTT~\cite{najpande2026quiett} transforms a
+table once, independently of any question, so that later questions can use
+it. \sys sits between the two: it prepares the table online for each question,
+like \autoprep, but remembers the work, so that the preparation of a table is shared by all its questions. Semantic caches such as
+GPTCache~\cite{bang2023gptcache} reuse stored \emph{answers} for similar
+\emph{prompts}. \sys reuses \emph{data-prep steps} instead, which questions with
+different answers can share; hence the conflict check.
+
+% ===========================================================================
 \section{Conclusion and Future Work}
 \label{sec:conclusion}
 % ===========================================================================
 
-We started from a simple observation about \autoprep: when several questions
-are asked about the same table, it prepares the table again from scratch for
-each question and keeps no memory of its earlier work. We built \sys, which
-adds a Memory Agent and a per-table memory of data-prep steps, with
-three-level matching and safety rules that decide when a stored step must not
-be reused. We evaluated it at zero cost with two small open models on three
-datasets.
+\autoprep prepares a table from scratch for every question. We built \sys, a
+Memory Agent with a per-table memory of data-prep steps and safety rules, and
+evaluated it at zero cost with two small open models on three datasets. Reuse did not hurt
+accuracy (within one point everywhere) and real (17--29\% of the steps reused
+when tables repeat), but with small models it gave only a small end-to-end
+saving, because data prep is a modest part of the cost and the checks
+themselves cost LLM calls.
 
-The results give a clear and honest picture. Reuse is \emph{safe} in our
-runs: accuracy stayed within one point of the no-memory baseline in all six
-model--dataset pairs, no difference was significant, and no changed answer
-came from a reused step. Reuse is \emph{real}: on datasets where tables are
-asked many questions, 17--29\% of the data-prep steps came from memory, and
-the data-prep stage needed up to 27\% fewer LLM calls. But reuse alone is
-\emph{not yet a large end-to-end saving}: with small models, data prep is
-only a modest part of the total cost, and the memory's own judge calls take
-back much of what it saves. Finally, small open models can run the whole
-multi-agent pipeline, and \gemma in particular gets close to the large models
-reported by \autoprep on TabFact.
-
-\textbf{Future work.} Our next step is to run \sys with the same large models
-that \autoprep uses (DeepSeek-V2.5, GPT-3.5, Llama-3.1-70B and Qwen2.5-72B)
-on the full test sets. Larger models may plan more data-prep steps per
-question; if so, the data-prep stage would be a larger part of the cost and
-the memory would save more end to end. This would also give a direct,
-same-code comparison with the numbers reported in the \autoprep paper.
-Beyond that, our results suggest five concrete improvements:
-\begin{itemize}
-  \item \textbf{Cheaper checks.} Most judge calls (77 of 113) come from the
-  match judge. Better intent normalization, or a tuned $\tau_{\text{low}}$,
-  could remove many of them. Merges that only remove formatting (such as
-  \texttt{"1,000"} and \texttt{"1000"}) could skip the conflict judge, and a
-  small dedicated classifier could replace some LLM calls.
-  \item \textbf{Repairing, not only detecting, conflicts.} When the conflict
-  check fires, the rebuilt step should be checked again, so that the values
-  the question needs are really kept apart (Case~3 in
-  Section~\ref{sec:cases}). Rule (a) should also ignore unit words such as
-  ``episodes''.
-  \item \textbf{Remembering plans, not only steps.} The Planner and the
-  Analyzer make most of the calls. Similar questions on the same table could
-  reuse parts of earlier plans or SQL patterns, with the same kind of safety
-  checks.
-  \item \textbf{Longer-lived memory.} Our memory is emptied when a new table
-  starts, i.e., after at most eight questions. In a real system, a table may
-  receive hundreds of questions over days, and the memory could even be
-  shared between users, which should raise the reuse rate.
-  \item \textbf{Running the ablations.} The code already contains three
-  ablation conditions (reusing the whole previous table, exact-only reuse, and
-  no conflict check). Running them would measure how much each safety rule
-  protects accuracy.
-\end{itemize}
-We hope that these findings, together with our open code and its 338
-automated tests, help others build question-aware data-prep systems that
-learn from the questions they have already answered.
-
-% ===========================================================================
-\section*{Artifacts and Reproducibility}
-% ===========================================================================
-
-All materials of this project are in one repository:
-\url{https://github.com/ankanpodder/PrepMem}. It contains the Python code of
-our \autoprep re-implementation and of \sys, with 338 automated tests; the
-Colab/Kaggle notebook we used for the runs, including its executed version;
-the TabFact data bundle and download scripts for WikiTQ and TableBench; the
-raw per-question results of all 12 runs and the LLM reply cache; the analysis
-and figure scripts; and the \LaTeX{} source of this report. The README
-explains how the repository is organized and how to (1) run the tests without
-a GPU, (2) repeat the full experiment on a free Colab or Kaggle GPU, and (3)
-re-create every table and figure of this report from the included results.
+In future work, we will run \sys with the same large models that \autoprep
+uses (DeepSeek-V2.5, GPT-3.5, Llama-3.1-70B and Qwen2.5-72B) on the full test
+sets, which also gives a direct comparison with the paper's numbers. We also
+plan cheaper checks (better intent matching and simple rules for harmless
+merges), the ablation runs, and a memory that lasts across sessions and users.
+All code, data, results and the notebook we used are available at
+\url{https://github.com/ankanpodder/PrepMem}.

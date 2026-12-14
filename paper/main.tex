@@ -4,6 +4,7 @@
 % PrepMem -- COMPSCI 9866 final project report (IEEE conference format).
 % Compiles on Overleaf (pdfLaTeX + BibTeX). All figures are in figures/.
 % ---------------------------------------------------------------------------
+\usepackage[T1]{fontenc}
 \usepackage{cite}
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{graphicx}
@@ -18,7 +19,6 @@
 \usepackage[hidelinks]{hyperref}
 \usepackage{url}
 \usepackage{xspace}
-\usepackage{balance}
 
 \newcommand{\sys}{\textup{\textsc{PrepMem}}\xspace}
 \newcommand{\autoprep}{\textup{\textsc{AutoPrep}}\xspace}
@@ -47,10 +47,8 @@ apodder2@uwo.ca}
 \input{sections/setup}
 \input{sections/results}
 \input{sections/discussion}
-\input{sections/related}
 \input{sections/conclusion}
 
-\balance
 \bibliographystyle{IEEEtran}
 \bibliography{refs}
 

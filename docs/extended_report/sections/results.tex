@@ -1,0 +1,343 @@
+% ===========================================================================
+\section{Results}
+\label{sec:results}
+% ===========================================================================
+
+Table~\ref{tab:main} summarizes all six (model, dataset) pairs. In short:
+reuse did not measurably change accuracy (RQ1); on tables with several
+questions, 17--29\% of the data-prep steps were reused (RQ2); but the
+end-to-end saving was small (RQ3); and \gemma is the stronger small model
+(RQ4). We now discuss each research question.
+
+\begin{table*}[t]
+\centering
+\caption{Main results: no memory (\none) vs.\ with memory (\prepmem) on the
+same questions. Accuracy in \%. $\Delta$: \prepmem minus \none in
+percentage points, with a paired bootstrap 95\% CI. H/H: harm/help (questions
+that only \none or only \prepmem answers correctly). $p$: exact McNemar test.
+Calls/q: mean LLM calls per question, including judge calls. Prep-stage
+calls: total Programmer and Executor fix calls in the run. Judge: total match
+and conflict judge calls. Reuse: share of Derive/Normalize steps served from
+memory. $^\dagger$: some plans differ between conditions
+(Section~\ref{sec:rq1}).}
+\label{tab:main}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr cc c c c c c c c}
+\toprule
+ & & & \multicolumn{5}{c}{Accuracy and safety (RQ1)} & \multicolumn{4}{c}{Reuse and cost (RQ2, RQ3)} \\
+\cmidrule(lr){4-8}\cmidrule(lr){9-12}
+Dataset & Model & $n$ & \none & \prepmem & $\Delta$ [95\% CI] & H/H & $p$ &
+Calls/q & Prep-stage calls & Judge & Reuse \\
+\midrule
+\multirow{2}{*}{WikiTQ}     & \qwen  & 200 & 38.5 & 38.5 & $+0.0$ [0.0, 0.0]   & 0/0 & 1.00 & 2.55$\rightarrow$2.56 &  97$\rightarrow$82 ($-15.5\%$) & 16 & 16.9\% \\
+                            & \gemma{}$^\dagger$ & 200 & 55.5 & 56.5 & $+1.0$ [$-1.0$, 3.0] & 1/3 & 0.63 & 2.89$\rightarrow$2.76 & 170$\rightarrow$125 ($-26.5\%$) & 20 & 27.6\% \\
+\midrule
+\multirow{2}{*}{TabFact}    & \qwen  & 200 & 65.5 & 65.0 & $-0.5$ [$-1.5$, 0.0] & 1/0 & 1.00 & 2.90$\rightarrow$2.83 & 158$\rightarrow$115 ($-27.2\%$) & 30 & 28.9\% \\
+                            & \gemma & 200 & 80.5 & 80.5 & $+0.0$ [0.0, 0.0]   & 0/0 & 1.00 & 2.59$\rightarrow$2.61 & 107$\rightarrow$82 ($-23.4\%$) & 28 & 24.8\% \\
+\midrule
+\multirow{2}{*}{TableBench} & \qwen  & 492 & 51.6 & 51.8 & $+0.2$ [0.0, 0.6]   & 0/1 & 1.00 & 2.60$\rightarrow$2.60 & 266$\rightarrow$257 ($-3.4\%$) & 10 & 3.6\% \\
+                            & \gemma{}$^\dagger$ & 492 & 64.4 & 64.6 & $+0.2$ [$-1.0$, 1.6] & 5/6 & 1.00 & 2.79$\rightarrow$2.81 & 375$\rightarrow$375 (0.0\%) &  9 & 3.8\% \\
+\midrule
+\multicolumn{2}{l}{All six runs (pooled)} & 1,784 & 58.9 & 59.1 & $+0.2$ & 7/10 & 0.63 & 2.71$\rightarrow$2.70 & 1,173$\rightarrow$1,036 ($-11.7\%$) & 113 & 13.2\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% ---------------------------------------------------------------------------
+\subsection{RQ1: Does Reuse Change Accuracy?}
+\label{sec:rq1}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_accuracy.pdf}
+\caption{Accuracy without memory (gray) and with memory (blue). The memory
+changes accuracy by at most one percentage point in every model--dataset pair.}
+\label{fig:accuracy}
+\end{figure}
+
+\textbf{Accuracy stays within one point.} Figure~\ref{fig:accuracy} and the left half
+of Table~\ref{tab:main} show that accuracy with memory is within one
+percentage point of accuracy without memory in all six pairs. The largest
+change is $+1.0$ point (WikiTQ, \gemma) and the only drop is $-0.5$ points
+(TabFact, \qwen), i.e., one question out of 200. None of the differences is
+statistically significant (all McNemar $p > 0.6$). Pooled over all 1,784
+question pairs, \none answers 1,051 questions correctly and \prepmem 1,054,
+with 7 harmed and 10 helped questions.
+
+\textbf{No changed answer came from a reused step.} We inspected every one of
+the 17 questions whose correctness changed. In none of them was a stored step
+reused. The differences have two other sources:
+\begin{itemize}
+  \item \emph{Run-to-run variation of the LLM.} In two runs (marked
+  $^\dagger$), the \none and \prepmem conditions were run in different Colab
+  sessions and did not share the reply cache. Even at temperature 0, the model
+  then sometimes produced a different plan or SQL query for the same prompt, a
+  known effect of LLM inference on GPUs~\cite{atil2025nondeterminism}. All 15
+  changed questions in these two runs have a different plan or a different
+  SQL query in the two conditions.
+  \item \emph{Conflict rebuilds.} In the four runs that shared the cache, only
+  two questions changed, one harmed (TabFact, \qwen) and one helped
+  (TableBench, \qwen). In both, the conflict check rejected a stored step, the
+  step was rebuilt with the ``do not merge'' hint, and the rebuilt code
+  differed from the code written without memory.
+\end{itemize}
+In these four runs, the memory left the answers almost untouched: 200/200,
+199/200, 200/200 and 490/492 predictions are identical between \none and
+\prepmem.
+\emph{Answer to RQ1: reusing data-prep steps did not measurably change
+accuracy, and no changed answer came from a reused step. Because we could not
+run the ablations, we cannot yet say how much of this is due to the safety
+rules.}
+
+% ---------------------------------------------------------------------------
+\subsection{RQ2: How Much Can Be Reused?}
+\label{sec:rq2}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_reuse_decisions.pdf}
+\caption{What the Memory Agent decided for every planned Derive/Normalize
+step. Green: reused (exact match, semantic match, or confirmed by the match
+judge). Purple: a match was found, but the conflict check required a rebuild.
+Gray: built, because there was no earlier step (dark), or because the
+candidate was not similar enough or was rejected by the match judge (light).
+$^\dagger$: see Section~\ref{sec:rq1}.}
+\label{fig:decisions}
+\end{figure}
+
+\textbf{Reuse is common when tables repeat.} Figure~\ref{fig:decisions} shows
+the decision for every planned Derive or Normalize step. On WikiTQ and TabFact,
+where each sampled table has eight questions, 17--29\% of the steps were
+served from memory. Most reuses (104 of 145) are exact matches, because the
+Planner tends to describe the same operation with the same words; semantic
+matches (21) and the match judge (20) add the rest. Almost all reused steps
+(134 of 145) are Normalize steps, mostly number and date clean-ups. The most
+reused intents are ``remove commas and convert to integer'' (24 reuses) and
+``extract number from string'' (12), applied to columns such as game scores,
+dates, crowd sizes and viewer numbers. The most reused functions are
+\texttt{to\_numerical} (83 times) and \texttt{format\_datetime} (23). Derive
+steps are more specific to each question and were reused only 11 times. The
+memory also triggered 30 conflict rebuilds: 10 by the text rule (a) and 20 by
+the conflict judge (rule (b)).\footnote{Four of the 145 reuses (on TableBench)
+reuse a step built earlier for the same question, because its plan contained
+the same or a very similar operation twice.}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_qpt.pdf}
+\caption{How many questions share a table. Each curve shows the share of
+questions whose table has at most $k$ questions. In TableBench, 59\% of the
+questions are the only question on their table, so there is little to reuse.}
+\label{fig:qpt}
+\end{figure}
+
+\textbf{Reuse needs repeated tables.} On TableBench, only 3.6--3.8\% of the
+steps were reused. Figure~\ref{fig:qpt} explains why: 59\% of TableBench
+questions are the only question on their table, and most of the other tables
+have only two or three questions. On TableBench tables with at least two
+questions, the reuse rate rises to 5.3\% (\qwen) and 9.2\% (\gemma). The same
+memory therefore helps a lot or very little, depending on how the questions
+are spread over the tables.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_position.pdf}
+\caption{Prep-stage calls by the position of a question within its table,
+pooled over the four WikiTQ and TabFact runs (100 questions per position).
+Top: prep-stage calls without memory (gray) and with memory (blue), with the
+judge calls stacked in orange. Bottom: share of steps reused. From the fifth
+question on, the prep stage needs 33--39\% fewer calls. The small difference
+at position 1 comes from the WikiTQ/\gemma{}$^\dagger$ run, whose plans differ.}
+\label{fig:position}
+\end{figure}
+
+\textbf{The memory pays off more as a table receives more questions.}
+Figure~\ref{fig:position} pools the four WikiTQ and TabFact runs by the
+position of the question within its table. The first question has nothing to
+reuse. From the second question on, the memory starts to serve steps. From the
+fifth question on, 33--42\% of the steps are reused, and there are 33--39\%
+fewer prep-stage calls than without memory. The judge calls also grow
+with the position, which we discuss in Section~\ref{sec:rq3}. This trend
+matters for real use, where a table may receive far more than eight
+questions.
+
+\textbf{Prep-stage savings.} As a result, on WikiTQ and TabFact the memory
+removes 15.5--27.2\% of the prep-stage calls (Table~\ref{tab:main}). On
+TableBench, the saving is 3.4\% for \qwen and zero for \gemma. In the latter
+run$^\dagger$, the \prepmem plans contained more data-prep steps (371 vs.\
+364) and needed five more Executor fix calls, which cancelled the 14 reused
+steps.
+\emph{Answer to RQ2: when a table is asked several questions, 17--29\% of the
+data-prep steps can be reused without changing the answers, and the data-prep
+stage needs up to 27\% fewer LLM calls.}
+
+% ---------------------------------------------------------------------------
+\subsection{RQ3: What Does This Mean for the Total Cost?}
+\label{sec:rq3}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_calls_breakdown.pdf}
+\caption{Where the LLM calls go. Mean calls per question by role, without
+memory (\none) and with memory (\prepmem). The Planner and the Analyzer cost
+about two calls per question in every condition (dashed line). The memory can
+only reduce the blue prep-stage part, and it adds its own judge calls
+(orange).}
+\label{fig:calls}
+\end{figure*}
+
+\textbf{Planner and Analyzer make most of the calls.} Figure~\ref{fig:calls}
+breaks the calls of each question down by role. Every question needs one
+Planner call and about one Analyzer call (1.03--1.10 on average, including SQL
+retries). These two calls are the same with and without memory. The prep
+stage, which is the only part the memory can reduce, costs only 0.49--0.85
+calls per question, i.e., 19--30\% of all calls. The reason is that our small
+models plan few data-prep steps: on average 0.42--0.75 Derive/Normalize steps
+per question, and 38--75\% of the questions get no Derive or Normalize step at
+all. By the cost model of Section~\ref{sec:costmodel}, even a perfect memory
+could therefore save at most 19--30\% of all calls in our setting.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_prep_savings.pdf}
+\caption{Prep-stage calls per run without memory (gray) and with memory
+(blue), with the memory's judge calls stacked on top (orange). Bold: change of
+prep-stage calls. In parentheses: change once judge calls are counted.}
+\label{fig:prepsavings}
+\end{figure}
+
+\textbf{Judge calls take back much of the saving.} Figure~\ref{fig:prepsavings}
+adds the memory's own cost. Over all six runs, the memory saved 137
+prep-stage calls but spent 113 judge calls, so the net saving is only 24
+calls. Most judge calls (77) come from the match judge, which checks unsure
+semantic matches; the other 36 come from the conflict judge.\footnote{Two of
+the 36 are repeated calls after a reply that was not valid JSON.} The match
+judge is often not useful: in 49 of its 77 calls it said that the candidate
+was \emph{not} the same operation, and the step was built anyway. In 25 of
+these 49 cases, the step that was then built was identical to a step already
+stored for the same column. The conflict judge also fires for harmless
+merges: for example, a number normalization that maps both \texttt{"1,000"}
+and \texttt{"1000"} to \texttt{1000} has a merged group, so its reuse needs a
+conflict judge call, although no question needs the two spellings apart.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_tokens.pdf}
+\caption{Relative change with memory vs.\ without memory in total LLM calls,
+prep-stage calls, prompt tokens and completion tokens. Negative values are
+savings. $^\dagger$: some plans differ between conditions
+(Section~\ref{sec:rq1}).}
+\label{fig:tokens}
+\end{figure}
+
+\textbf{End-to-end effect.} Figure~\ref{fig:tokens} shows the end-to-end
+change. Total LLM calls change between $-4.5\%$ and $+0.7\%$ (pooled:
+$-0.5\%$). The largest drop is on WikiTQ with \gemma{}$^\dagger$ (4.5\% fewer
+calls and 9.7\% fewer prompt tokens), but 30 of its 200 plans differ between
+the two conditions for reasons unrelated to the memory. Among the four runs
+with identical plans, the best case is TabFact with \qwen ($-2.2\%$ calls,
+$-6.3\%$ prompt tokens). Prompt tokens drop more than calls, because a
+Programmer prompt (with the whole function pool and sample values) is much
+longer than a judge prompt. For example, on the TV-episode table of
+Case~1 (Section~\ref{sec:cases}), one later question used a match judge call
+instead of a Programmer call, and its prompt tokens fell from 2,593 to
+1,548. In three runs (TabFact with
+\gemma, WikiTQ with \qwen and TableBench with \gemma), total calls rise
+slightly ($+0.2$ to $+0.7\%$), because the judge calls outweigh the savings.
+\emph{Answer to RQ3: with small models, the step-level savings of the memory
+become small end-to-end savings, because the data-prep stage is a minor part
+of the cost and the memory's checks themselves cost LLM calls.}
+
+% ---------------------------------------------------------------------------
+\subsection{RQ4: How Good Are Small Open Models?}
+\label{sec:rq4}
+
+\begin{table}[t]
+\centering
+\caption{Accuracy (\%) of our small models next to the numbers reported in
+the \autoprep paper~\cite{fan2025autoprep} for large models (NL2SQL as the
+analyzer). The paper's numbers use its full evaluation sets (for TabFact, the
+same 2,024-statement small test set) and the original code; ours use our
+re-implementation on the samples of Table~\ref{tab:datasets}. The comparison
+is therefore only a rough guide. --: not reported.}
+\label{tab:paper}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lccc}
+\toprule
+Model (method) & WikiTQ & TabFact & TableBench \\
+\midrule
+\multicolumn{4}{l}{\emph{Reported in \autoprep~\cite{fan2025autoprep}}} \\
+DeepSeek-V2.5, NL2SQL only           & 52.83 & 70.21 & -- \\
+DeepSeek-V2.5, \autoprep             & 66.09 & 87.85 & 50.10 \\
+GPT-3.5, \autoprep                   & 64.75 & 84.19 & -- \\
+Llama-3.1-70B, \autoprep             & 63.72 & 85.72 & -- \\
+Qwen2.5-72B, \autoprep               & 68.72 & 85.33 & -- \\
+\midrule
+\multicolumn{4}{l}{\emph{This work (free T4 GPU)}} \\
+\qwen, \none                        & 38.5 & 65.5 & 51.6 \\
+\qwen, \prepmem                     & 38.5 & 65.0 & 51.8 \\
+\gemma, \none                       & 55.5 & 80.5 & 64.4 \\
+\gemma, \prepmem                    & 56.5 & 80.5 & 64.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{\gemma is clearly the stronger small model.} It beats \qwen by 17
+points on WikiTQ, 15 points on TabFact and 13 points on TableBench
+(Table~\ref{tab:paper}). Part of the gap comes from the Analyzer step: \qwen
+more often writes SQL that fails or returns no rows (35 empty answers out of
+200 on WikiTQ, against 22 for \gemma).
+
+\textbf{Small models come within reach of large ones on some tasks.}
+Table~\ref{tab:paper} places our numbers next to those reported by \autoprep.
+The comparison is only a rough guide, because the code, the samples and the
+exact TableBench subset and metric differ. Still, the trend is clear. On
+TabFact, \gemma (80.5\%) is about 4--7 points below the four large models with
+\autoprep (84.19--87.85\%). On WikiTQ, \gemma (55.5\% without memory, 56.5\%
+with memory) is about 7--13 points below them, but it is above DeepSeek-V2.5
+with NL2SQL alone (52.83\%). On TableBench, both small models score above the
+50.10\% reported by \autoprep. We do not read this as a real advantage: our
+TableBench metric is lenient (numeric tolerance, percent and list handling),
+and the subsets may differ. \qwen is far behind on WikiTQ, which shows that
+the choice of the small model matters much more than the choice between
+memory and no memory.
+
+\begin{table}[t]
+\centering
+\caption{Error types in 30 random wrong WikiTQ answers per model (no memory),
+labeled by hand.}
+\label{tab:errors}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcc}
+\toprule
+Error type & \qwen & \gemma \\
+\midrule
+Wrong SQL logic / misread question     & 16 & 13 \\
+Wrong column or literal value          &  6 &  7 \\
+Missing, failed or lossy data prep     &  8 &  5 \\
+SQL execution error                    &  0 &  2 \\
+Right content, wrong answer format     &  0 &  3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Where do the small models fail?} To understand the gap, we labeled 30
+randomly chosen wrong WikiTQ answers per model by hand
+(Table~\ref{tab:errors}). Most errors are wrong SQL logic, such as counting
+rows when the question asks for a duration, or reading ``top five'' as
+``first five in alphabetical order''. Wrong literal values come next, for
+example comparing a cell that holds several lines with \texttt{=}. Missing or
+wrong data prep, the problem that \autoprep targets, causes 5--8 of the 30
+errors. On TabFact, both models lean towards ``false'': many true statements
+are judged false (43 of the 69 errors of \qwen and 25 of the 39 errors of
+\gemma), likely because the check query returns 0 whenever one literal does
+not match the table exactly. On TableBench, many errors are answers in the
+wrong form, such as an unrounded fraction where the gold answer is a
+percentage.
+\emph{Answer to RQ4: a free 12B model can run the whole \autoprep pipeline
+with reasonable accuracy, but a clear gap to the large models remains,
+especially on WikiTQ.}
+
+% ---------------------------------------------------------------------------
+\input{sections/casestudy}

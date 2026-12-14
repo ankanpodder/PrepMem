@@ -1,0 +1,27 @@
+\begin{abstract}
+Questions over messy web tables often get wrong answers. \autoprep fixes this
+with question-aware data preparation: LLM agents plan, write and run cleaning
+steps for each question before an NL2SQL step answers it. But \autoprep has
+no memory. A table is usually asked many questions, yet \autoprep prepares it
+from scratch every time, even for steps it just built. We present \sys, which adds a Memory Agent and a per-table
+Table Memory to \autoprep. For each planned step, the Memory Agent looks for
+an equivalent stored step by exact match, by embedding similarity, or by
+asking the LLM when unsure. Before it reuses a step, a conflict check makes
+sure that the step did not merge values that the new question needs to keep
+apart. Because we had no budget for paid APIs, we run
+everything at \$0 with two small open models, \qwen and \gemma, on a free GPU,
+over WikiTQ, TabFact and TableBench. Reuse is safe: accuracy stays within one
+point of the no-memory baseline in all six model--dataset pairs. Reuse is
+real: when tables are asked several questions, 17--29\% of the steps come
+from memory, and the data-prep stage needs 15--27\% fewer LLM calls. The
+end-to-end saving is small (at most 4.5\% of all calls; 2.2\% in the runs
+with identical plans), because the Planner
+and the Analyzer make most of the calls and the memory's own judge calls use
+up much of the saving. \gemma comes within 4--7 points of the large models
+reported by \autoprep on TabFact. Code, data and results are public.
+\end{abstract}
+
+\begin{IEEEkeywords}
+table question answering, data preparation, large language models,
+multi-agent systems, memory, reuse, small language models
+\end{IEEEkeywords}

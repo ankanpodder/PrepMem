@@ -1,0 +1,57 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% ---------------------------------------------------------------------------
+% PrepMem -- COMPSCI 9866 final project report (IEEE conference format).
+% Compiles on Overleaf (pdfLaTeX + BibTeX). All figures are in figures/.
+% ---------------------------------------------------------------------------
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{xspace}
+\usepackage{balance}
+
+\newcommand{\sys}{\textup{\textsc{PrepMem}}\xspace}
+\newcommand{\autoprep}{\textup{\textsc{AutoPrep}}\xspace}
+\newcommand{\none}{\texttt{none}\xspace}
+\newcommand{\prepmem}{\texttt{prepmem}\xspace}
+\newcommand{\qwen}{Qwen3.5-9B\xspace}
+\newcommand{\gemma}{Gemma-4-12B\xspace}
+
+\begin{document}
+
+\title{PrepMem: A Memory for Question-Aware Data Preparation with Small Open LLMs}
+
+\author{\IEEEauthorblockN{Ankan Podder}
+\IEEEauthorblockA{\textit{Department of Computer Science} \\
+\textit{Western University}\\
+London, Ontario, Canada \\
+apodder2@uwo.ca}
+}
+
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/background}
+\input{sections/method}
+\input{sections/setup}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/related}
+\input{sections/conclusion}
+
+\balance
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
