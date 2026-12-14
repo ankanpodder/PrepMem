@@ -1,0 +1,54 @@
+% ===========================================================================
+\section{Related Work}
+\label{sec:related}
+% ===========================================================================
+
+\textbf{LLM-based table question answering.}
+Many methods use LLMs to answer questions over tables (see the survey by Fang et~al.~\cite{fang2024tablesurvey}). NL2SQL asks the LLM to
+write an SQL query~\cite{rajkumar2022nl2sql}. Binder~\cite{cheng2023binder}
+lets the model write programs that mix SQL or Python with LLM calls.
+Dater~\cite{ye2023dater} decomposes large tables and complex questions into
+smaller parts. Chain-of-Table~\cite{wang2024chainoftable} lets the LLM
+transform the table step by step during reasoning.
+ReAcTable~\cite{zhang2024reactable} follows the ReAct style and alternates
+between reasoning and executing code, and AutoTQA~\cite{zhu2024autotqa} uses
+several LLM agents for the whole question-answering process. Chain-of-thought
+prompting~\cite{wei2022cot} is often used inside these methods. All of these
+methods work one question at a time and focus on answering; \autoprep
+showed that adding a separate, question-aware data-prep stage in front of
+them improves accuracy~\cite{fan2025autoprep}. \sys builds directly on
+\autoprep and adds what none of these methods has: a memory that shares
+prepared steps across questions on the same table.
+
+\textbf{Data preparation with LLMs.}
+Before LLM agents, data preparation was usually done offline, once per
+dataset, with tools such as Pandas or dedicated cleaning systems.
+Narayan et~al.~\cite{narayan2022foundation} showed that foundation models
+can perform data wrangling tasks such as entity matching, error detection and
+data imputation through prompting. \autoprep~\cite{fan2025autoprep} moved
+data prep \emph{online} and made it question-aware. In the opposite direction,
+QuIeTT~\cite{najpande2026quiett} transforms a table once, independently of
+any particular question, so that many later questions can use it. \sys sits between the two
+worlds: it prepares the table online for each question, like \autoprep, but
+it remembers the work, so that a table that is asked many questions is
+gradually prepared once for all of them.
+
+\textbf{Caching and reuse for LLM applications.}
+Caching LLM work is a common way to cut cost. Semantic caches such as
+GPTCache~\cite{bang2023gptcache} return a stored \emph{answer} when a new
+\emph{prompt} is similar to an old one, and work such as
+Zhu et~al.~\cite{zhu2023optimal} studies which queries are worth caching and
+which model should serve them. \sys caches at a different level: it
+stores intermediate \emph{data-prep steps}, not final answers, so two
+different questions can share a step even when their answers differ. This
+also makes the safety question different: an answer cache must decide whether
+two prompts are the same, while \sys must decide whether a stored
+transformation is still correct for a new question, which is why we add the
+conflict check.
+
+\textbf{Small open models.}
+Many recent TQA and data-prep systems, including \autoprep and the baselines
+it compares with, are evaluated with large models behind paid APIs or with
+open models of 70B parameters or more~\cite{fan2025autoprep}. We instead study two recent models
+with 9B and 12B parameters that run on one free GPU, and report how well they
+follow the multi-agent \autoprep pipeline.

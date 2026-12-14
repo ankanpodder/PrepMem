@@ -121,11 +121,12 @@ Analysis needs no LLM calls (`--embed-backend ollama` only affects the RQ1 seman
 | paired comparison vs `none` (bootstrap CI, McNemar) | `results/<run>/report/summary.md` |
 | RQ1 reuse potential | `results/<run>/report/summary.md` |
 | figures (accuracy vs calls, reuse by op type, harm/help) | `results/<run>/report/*.png` |
-| ablation (RQ3: naive / exact / no conflict check) | `results/wtq__qwen3.5-9b/report/summary.md` |
+| ablation (naive / exact / no conflict check) | not run in this study (implemented; see notebook section 12) |
 
 ## 6. What to submit
 
-- The code (this repository, without `data/` and without `results/llm_cache.sqlite` unless asked).
+- This whole repository (code, `results/` including `llm_cache.sqlite`, `paper/`, notebooks). `data/` is
+  not included: WikiTQ and TableBench are downloaded by `scripts/download_data.py`.
 - For every run folder: `run_config.json`, `sample.json`, all `*__order*.jsonl` files and `report/`.
 - `results/summary_all.md`, `results/summary_all.csv` and the filled `paper_reference.csv`.
 - The run logs (`logs/` in the notebook's work folder), useful but optional.

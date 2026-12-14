@@ -1,0 +1,58 @@
+% ---------------------------------------------------------------------------
+\subsection{Case Studies}
+\label{sec:cases}
+
+We now look at real examples from our runs to show how the memory behaves.
+All texts, values and decisions below are copied from the logs.
+
+\textbf{Case 1: a clean reuse.} A WikiTQ table lists the episodes of a TV
+show, with air dates such as \texttt{"September 14, 1997"}. The first question,
+``how many episodes aired before 1998?'', makes the Planner ask for a
+Normalize step on ``Original Air Date'' (intent: ``convert date string to
+YYYY-MM-DD format''). \gemma builds
+\texttt{format\_datetime(column="Original Air Date", out\_format="\%Y-\%m-\%d")},
+and the memory stores it. Six questions later, ``how many episodes aired
+before the one on november 9, 1997?'' needs the same step. The Memory Agent
+finds an exact match, the mapping has no merged values, and the stored dates
+are reused. The Analyzer then writes
+\texttt{SELECT COUNT(*) FROM t WHERE original\_air\_date < '1997-11-09'}
+and answers correctly with one fewer LLM call. (This table is from the
+WikiTQ/\gemma{}$^\dagger$ run; since 2 of its 8 plans differ between the two
+conditions, we do not report a whole-table total.)
+
+\textbf{Case 2: the same step described in different words.} On a table of
+football kit sponsors, one question's plan says ``convert range to start year
+integer'' and a later one says ``convert range to start year'' for the
+``Year'' column (values like \texttt{"1982\textendash1985"}). The cosine similarity of
+the two intents is 0.967, above $\tau_{\text{high}}$, so the stored
+\texttt{to\_numerical} step is reused without asking the LLM. In another
+case, ``convert string to float'' and ``convert string to numeric'' become the
+same normalized intent (``convert string to number'') and match exactly
+thanks to synonym folding.
+
+\textbf{Case 3: a conflict that was caught, but not repaired.} A TabFact
+table about a golf tournament has a ``to par'' column with values such as
+\texttt{"- 1"} and \texttt{"+ 1"}. For the first statement, the Programmer
+used \texttt{to\_numerical(mode="first\_number")}, which drops the sign: both
+\texttt{"+ 1"} and \texttt{"- 1"} become \texttt{1}. A later statement says
+that two players ``tied for second place with - 1 to par''. Rule (a) of the
+conflict check fires, because the merged raw value \texttt{"- 1"} appears in
+the statement, and the stored step is \emph{not} reused. This is exactly the
+behavior we designed. However, when the step was rebuilt, the Programmer chose
+the same function again, which still drops the sign, despite the hint not to
+merge such values. The
+conflict check thus protects the memory from spreading a bad step, but it
+cannot fix a bad step by itself.
+
+\textbf{Case 4: false alarms cost calls, and once accuracy.} The safety
+checks are sometimes too cautious. On a filmography table, a number
+normalization of the ``Notes'' column turned \texttt{"3 episodes"} into
+\texttt{3}. Rule (a) then blocked its reuse for two later questions that contained
+``episodes'', although the unit word does not change their answers; each
+block cost a new Programmer call. The conflict judge can also be wrong.
+On TabFact, a stored step extracted the total from scores such as
+\texttt{"71 + 64 + 73 + 70 = 278"}. The judge decided that a statement about
+an average score needed the merged totals kept apart, the step was rebuilt,
+and the rebuilt code took the first-round score instead of the total. This is
+the only harmed question in the four runs that shared the cache, and it came
+from a rebuild, not from a reuse.

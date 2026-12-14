@@ -1,0 +1,76 @@
+% Memory Agent decision for one planned op (single-column figure).
+% Preamble needs: \usepackage{tikz}
+% \usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\begin{figure}[t]
+\centering
+\definecolor{pmBlue}{RGB}{31,94,168}
+\definecolor{pmBlueFill}{RGB}{222,235,250}
+\definecolor{pmGray}{RGB}{105,105,105}
+\definecolor{pmGrayFill}{RGB}{238,238,238}
+\definecolor{pmRed}{RGB}{176,48,48}
+\definecolor{pmRedFill}{RGB}{250,228,228}
+\definecolor{pmGreenFill}{RGB}{224,243,226}
+\definecolor{pmGreen}{RGB}{40,120,60}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=1.5mm]},
+  dec/.style={draw=black!70, fill=white, align=center, inner sep=2pt, minimum height=6mm,
+              text width=#1},
+  dec/.default=30mm,
+  judge/.style={dec=#1, draw=pmBlue, fill=pmBlueFill, rounded corners=4pt},
+  judge/.default=28mm,
+  term/.style={draw, rounded corners=6pt, align=center, inner sep=2pt, minimum height=5mm,
+               font=\scriptsize\bfseries, line width=0.7pt},
+  build/.style={term, draw=pmGray, fill=pmGrayFill},
+  reuse/.style={term, draw=pmGreen, fill=pmGreenFill},
+  rebuild/.style={term, draw=pmRed, fill=pmRedFill},
+  arr/.style={->, draw=black!75, line width=0.55pt},
+  lab/.style={font=\scriptsize\itshape, inner sep=1pt},
+]
+% ---------- left column (main path)
+\node[draw=black!70, rounded corners=6pt, fill=white, inner sep=2pt, minimum height=5mm]
+  (start) at (0,0) {Planned op $o$ for question $q$};
+\node[dec] (filt) at (0,-1.0) {Filter op?};
+\node[dec=31mm] (exact) at (0,-2.35)
+  {Exact key match?\\ {\tiny same table, op type, source cols,}\\[-1pt]
+   {\tiny normalized intent, input values}};
+\node[dec=31mm] (cc) at (0,-5.5) {Conflict check: stored mapping\\ merged ${\ge}\,2$ raw values\\ into one output?};
+\node[dec=31mm] (ra) at (0,-6.95) {Rule (a): a merged raw value\\ or its distinguishing token\\ appears in $q$?};
+\node[judge=31mm] (j2) at (0,-8.45) {Conflict judge: does $q$ need\\ these values distinguished?};
+\node[reuse, minimum width=20mm] (reuse) at (0,-9.75) {REUSE stored step};
+
+% ---------- right column (semantic path)
+\node[build, minimum width=16mm] (b1) at (4.2,-1.0) {BUILD};
+\node[dec=30mm] (sem) at (4.2,-2.35) {Best semantic candidate:\\ cosine $s$ of intents};
+\node[judge=14mm] (j1) at (4.2,-3.95) {Match judge:\\ same op?};
+\node[build, minimum width=16mm] (b2) at (4.2,-5.2) {BUILD};
+\node[rebuild, text width=20mm] (cr) at (4.2,-7.7) {CONFLICT-\\REBUILD};
+\coordinate (join) at (0,-3.95);
+\coordinate (sj) at (2.75,-3.95);
+
+% ---------- arrows
+\draw[arr] (start) -- (filt);
+\draw[arr] (filt) -- node[lab, above] {yes} (b1);
+\draw[arr] (filt) -- node[lab, right] {no} (exact);
+\draw[arr] (exact) -- node[lab, above] {no} (sem);
+\draw[arr] (exact) -- node[lab, right, pos=0.3] {yes} (cc);
+% semantic outcomes
+\draw[line width=0.55pt, draw=black!75] (sem.south -| sj) -- node[lab, left, pos=0.4] {$s\ge0.90$} (sj) -- (join);
+\draw[arr] (sem.south) -- node[lab, right, pos=0.45] {$0.75$--$0.90$} (j1);
+\draw[arr] ($(sem.south)+(1.3,0)$) |- node[lab, right, pos=0.35] {$s<0.75$} (b2.east);
+\draw[line width=0.55pt, draw=black!75] (j1.west) -- node[lab, above, pos=0.5] {yes} (sj);
+\draw[arr] (j1) -- node[lab, right] {no} (b2);
+\fill[black!75] (join) circle (1pt) (sj) circle (1pt);
+% conflict check
+\draw[arr] (cc.west) -- ++(-3mm,0) |- node[lab, pos=0.2, left] {no} (reuse.west);
+\draw[arr] (cc) -- node[lab, right] {yes} (ra);
+\draw[arr] (ra.east) -| node[lab, pos=0.25, above] {yes} (cr.north);
+\draw[arr] (ra) -- node[lab, right] {no} (j2);
+\draw[arr] (j2.east) -| node[lab, pos=0.25, below] {yes} (cr.south);
+\draw[arr] (j2) -- node[lab, right] {no} (reuse);
+\end{tikzpicture}
+\caption{Memory Agent decision for one planned op. A stored step is reused only if it matches the op
+(exact key, high cosine, or the match judge) and passes the conflict check. A conflict means the stored
+step merged raw values that the question needs to tell apart; the op is then rebuilt by the
+Programmer with a ``do not merge'' hint.}
+\label{fig:decision}
+\end{figure}

@@ -1,0 +1,100 @@
+% ===========================================================================
+\section{Introduction}
+\label{sec:intro}
+% ===========================================================================
+
+Tables are one of the most common ways to store information, and asking
+questions about them in plain language is a natural way to use them.
+Large language models (LLMs) have made such \emph{tabular question answering}
+(TQA) much easier: an LLM can read a question, write an SQL query, and let a
+database engine compute the answer~\cite{rajkumar2022nl2sql}. However, many
+real tables come from the web and are messy. Numbers carry footnote marks,
+dates are written in different formats, and the piece of information a
+question needs is often hidden inside a longer value. A query written over
+such a table may run without errors and still return the wrong answer.
+
+The \autoprep framework~\cite{fan2025autoprep} addresses this with
+\emph{question-aware data preparation}. Before a question is answered,
+a team of LLM agents prepares the table for that question: a Planner decides
+which operations are needed (derive a new column, normalize a column, filter
+columns), Programmers write the code for each operation, and an Executor runs
+it. Only then does an Analyzer answer the question over the cleaned table.
+This works well: \autoprep improves NL2SQL accuracy on WikiTQ and TabFact by
+large margins with several large LLMs~\cite{fan2025autoprep}.
+
+\textbf{Motivation.}
+We studied the \autoprep paper for a course presentation. While reading it,
+we asked a simple question: \emph{what happens when a second question arrives
+for the same table?} In practice, a table is rarely asked only one question.
+In the WikiTQ test set, 4,344 questions are asked over only 421 tables. Many
+of these questions need the same preparation. For example, every question
+that compares the riders' positions in a race needs the ``Rank'' column turned
+into numbers. Yet \autoprep has no memory of its earlier work: every question
+starts from scratch, and the same cleaning code is planned, written, run and
+thrown away again and again. This gave us the idea for this project:
+\emph{what if the agents could remember the data-prep steps they built for
+earlier questions, and reuse them when a new question needs the same step?}
+
+Reuse is not automatically safe, however. A step that was right for one
+question can be wrong for another. Consider a table of tennis matches whose
+``Surface'' column contains \texttt{"hard"} and \texttt{"hard (i)"}, where
+\texttt{(i)} means an indoor hard court. A normalization that turns both
+values into \texttt{"hard"} is fine for ``how many matches were played on hard
+courts?'' but breaks ``how many matches were played indoors?'' A memory for
+data prep must therefore answer two questions: \emph{can} this stored step be
+reused, and \emph{should} it be reused for this question?
+
+We also had a practical limit. \autoprep was evaluated with large models
+(DeepSeek-V2.5, GPT-3.5, Llama-3.1-70B and Qwen2.5-72B). Running them needs
+paid APIs or large GPUs, and we had neither. Recent small open models with
+around ten billion parameters can run on a single free GPU. So we also wanted
+to know whether such models are good enough to drive the \autoprep agents.
+
+\textbf{Our approach.}
+We present \sys (\emph{Prep}aration \emph{Mem}ory), an extension of
+\autoprep with a \emph{Memory Agent} and a per-table \emph{Table Memory}.
+After the Planner has decided which operations a question needs, the Memory
+Agent checks, for each Derive or Normalize operation, whether an equivalent
+step was already built for an earlier question on the same table. It looks for
+an exact match first, then for a match by meaning (embedding similarity), and
+asks the LLM only when it is unsure. Before reusing a step, it runs a
+\emph{conflict check}: if the stored step merged different raw values that the
+new question may need to keep apart, the step is rebuilt instead. Filter
+steps are never reused, and every question starts from the original table, so
+one question can never damage the table seen by another.
+
+\textbf{Contributions.} In this project, we make the following contributions.
+\begin{itemize}
+  \item We identify a missing piece of question-aware data prep: the lack of
+  memory across questions on the same table, and the risk that comes with
+  naive reuse. We state the resulting problem in Section~\ref{sec:problem}.
+  \item We design \sys, a Memory Agent with three-level matching (exact,
+  semantic, match judge) and safety rules that decide when a stored step must
+  not be reused (Section~\ref{sec:method}).
+  \item We re-implement \autoprep and \sys as an open Python pipeline with
+  338 automated tests. It runs end to end at zero cost on a free Colab GPU,
+  with resumable runs and fair call accounting.
+  \item We evaluate both conditions with two recent small open models,
+  \qwen and \gemma, on WikiTQ, TabFact and TableBench, in 12 runs and 3,568
+  answered questions, and analyze accuracy, reuse, LLM calls, tokens and
+  harm (Sections~\ref{sec:setup}--\ref{sec:discussion}).
+\end{itemize}
+
+\textbf{Main findings.} (1) The memory is \emph{safe}: in all six
+(model, dataset) pairs, accuracy with memory stays within one percentage point
+of accuracy without memory, and no difference is statistically significant.
+(2) The memory is \emph{used}: on WikiTQ and TabFact, where tables are asked
+many questions, 17--29\% of the planned data-prep steps are served from
+memory, and the data-prep stage needs 15--27\% fewer LLM calls. From the fifth
+question on a table, the data-prep stage needs about a third fewer calls.
+(3) The \emph{end-to-end} savings are small (at most 4.5\% of all LLM calls,
+and at most 2.2\% in the four runs with identical plans).
+There are two reasons. Small models plan few data-prep steps, so the
+data-prep stage is only 19--30\% of all calls. And the memory's own judge
+calls use up much of what it saves. On TableBench, where most tables have a
+single question, there is little to reuse. (4) Among the small models, \gemma
+is clearly stronger than \qwen, and on TabFact it comes within 4--7 points of
+the accuracy that \autoprep reports for much larger models. These results show
+that a memory for question-aware data prep is safe and useful at the step
+level, and they show what is needed to turn step savings into large
+end-to-end savings.

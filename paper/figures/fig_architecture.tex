@@ -1,0 +1,99 @@
+% PrepMem pipeline (double-column figure).
+% Preamble needs: \usepackage{tikz}
+% \usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\begin{figure*}[t]
+\centering
+\definecolor{pmBlue}{RGB}{31,94,168}
+\definecolor{pmBlueFill}{RGB}{222,235,250}
+\definecolor{pmGray}{RGB}{105,105,105}
+\definecolor{pmGrayFill}{RGB}{238,238,238}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=1.6mm]}, node distance=4mm,
+  base/.style={draw, rounded corners=2pt, align=center, inner sep=2.5pt, minimum height=7mm},
+  old/.style={base, draw=pmGray, fill=pmGrayFill},
+  new/.style={base, draw=pmBlue, fill=pmBlueFill, line width=0.8pt},
+  io/.style={base, draw=black!60, fill=white},
+  arr/.style={->, draw=black!70, line width=0.6pt},
+  narr/.style={->, draw=pmBlue, line width=0.9pt},
+  lbl/.style={font=\scriptsize\itshape, align=center, inner sep=1pt},
+]
+% ---------------- inputs
+\node[io, text width=15mm] (q) at (0,0.75) {Question $q$};
+\node[io, text width=15mm] (t) at (0,-0.75) {Original\\ table $T$\\ (fresh copy\\ for each $q$)};
+
+% ---------------- planner
+\node[old, text width=24mm, anchor=west] (plan) at (1.35,0)
+  {\textbf{Planner}\\[1pt] Chain-of-Clauses:\\ SQL-like sketch $\rightarrow$\\ logical ops\\[1pt]
+   {\tiny\textsf{Derive} / \textsf{Normalize} / \textsf{Filter}}};
+
+% ---------------- memory agent
+\node[new, text width=37mm, anchor=west, align=left] (ma) at (5.3,0)
+  {\centering\textbf{Memory Agent}\par\smallskip
+   \raggedright lookup in Table Memory:\\
+   1.\ exact key match\\
+   2.\ semantic: cosine $\ge 0.90$\\
+   3.\ match judge: cosine $0.75$--$0.90$\\
+   4.\ conflict check (merged values)};
+
+% ---------------- reuse / build branches
+\node[new, text width=26mm, anchor=west] (reuse) at (10.0,1.75)
+  {\textbf{Reuse stored step}\\ (no Programmer call)};
+\node[old, text width=26mm, anchor=west] (prog) at (10.0,-0.35)
+  {\textbf{Programmer}\\ (picks function + args\\ from function pool)};
+\node[old, text width=26mm, below=3mm of prog] (exec) {\textbf{Executor}\\ (run; fix once on error)};
+
+% ---------------- prepared table / analyzer / answer
+\node[io, text width=18mm, anchor=west] (prep) at (13.6,1.75) {Prepared table $T'$};
+\node[old, text width=18mm, below=7mm of prep] (an) {\textbf{Analyzer}\\ NL2SQL on SQLite};
+\node[io, text width=18mm, below=6mm of an] (ans) {Answer};
+
+% ---------------- table memory
+\node[new, text width=30mm, below=12mm of ma.south, anchor=north] (mem)
+  {\textbf{Table Memory}\\ one store per table\\ (reset between tables)};
+
+% ---------------- record box
+\node[draw=pmBlue, dashed, rounded corners=2pt, fill=white, align=left, text width=52mm,
+      inner sep=3pt, anchor=east] (rec) at ($(mem.west)+(-8mm,0)$)
+  {\textbf{Table Memory record}\\[1pt]
+   \begin{tabular}{@{}l@{\hspace{3mm}}l@{}}
+   $\bullet$ table id          & $\bullet$ output values \\
+   $\bullet$ op type           & $\bullet$ value mapping (raw$\rightarrow$out) \\
+   $\bullet$ source column(s)  & $\bullet$ input signature \\
+   $\bullet$ intent            & $\bullet$ question id \\
+   $\bullet$ function + args   & \\
+   \end{tabular}};
+\draw[pmBlue, dashed] (rec.east) -- (mem.west);
+
+% ---------------- arrows: main flow
+\draw[arr] (q.east) -- ++(1.5mm,0) |- (plan.west);
+\draw[arr] (t.east) -- ++(1.5mm,0) |- (plan.west);
+\draw[arr] (plan.east) -- node[lbl, below, text width=14.5mm] {each\\ \textsf{Derive} /\\ \textsf{Normalize}\\ op} (ma.west);
+\draw[narr] (ma.north) |- node[lbl, pos=0.7, above] {match and no conflict} (reuse.west);
+\draw[arr]  (ma.east |- prog.west) -- node[lbl, above] {build} (prog.west);
+\draw[arr] (prog) -- (exec);
+\draw[narr, <->] (ma.south) -- node[lbl, right] {lookup} (mem.north);
+\draw[narr] (exec.south) |- node[lbl, pos=0.75, below] {store new step} (mem.east);
+\draw[narr] (reuse.east) -- (prep.west);
+\draw[arr] (exec.east) -- ++(4mm,0) |- ($(prep.west)+(0,-0.2)$);
+\draw[arr] (prep) -- (an);
+\draw[arr] (an) -- (ans);
+
+% filter path (over the top)
+\coordinate (top) at ($(reuse.north)+(0,4.5mm)$);
+\draw[arr] (plan.north) |- node[lbl, pos=0.75, above] {\textsf{Filter} op: always built fresh (never reused)}
+  (top -| prep.north) -- (prep.north);
+
+% ---------------- legend
+\node[old, minimum height=3.5mm, minimum width=6mm, inner sep=0pt] (lg1) at ($(ans.south)+(-1.2,-0.75)$) {};
+\node[right=1mm of lg1, anchor=west, inner sep=0pt] (lg1t) {AutoPrep};
+\node[new, minimum height=3.5mm, minimum width=6mm, inner sep=0pt, below=1.5mm of lg1] (lg2) {};
+\node[right=1mm of lg2, anchor=west, inner sep=0pt] {new in PrepMem};
+\end{tikzpicture}
+\caption{PrepMem pipeline. AutoPrep's agents (gray) plan, build, and analyze each question. The parts we
+add (blue) are a Memory Agent and a per-table Table Memory. For each planned Derive or Normalize op,
+the Memory Agent looks for a stored step on the same table. If one matches and passes the conflict
+check, it is reused without any Programmer or Executor call (deciding may cost one judge call);
+otherwise the op is built and stored. Filter ops are always
+built fresh, and every question starts from the original table.}
+\label{fig:architecture}
+\end{figure*}

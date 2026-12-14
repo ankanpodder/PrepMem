@@ -2,6 +2,8 @@
 
 Course project for **COMPSCI 9866 (Topics in Data Management), Western University**, by **Ankan Podder** (2026).
 
+**Report:** [`paper/PrepMem_report.pdf`](paper/PrepMem_report.pdf) (IEEE conference format; LaTeX source in [`paper/`](paper/)).
+
 ## What this is
 
 [AutoPrep](https://arxiv.org/abs/2412.10422) (Fan et al., PVLDB 2025) answers a natural-language question
@@ -16,8 +18,9 @@ free Google Colab T4 GPU.
 
 **Key findings** (all numbers are in [`results/summary_all.md`](results/summary_all.md)):
 
-- **Accuracy is unchanged.** With vs without memory, accuracy is within 1 point on all 6
-  (model, dataset) pairs, and no difference is statistically significant (paired McNemar test).
+- **Accuracy stays within 1 point.** With vs without memory, accuracy is within 1 point on all 6
+  (model, dataset) pairs, no difference is statistically significant (paired McNemar test), and no
+  changed answer came from a reused step.
 - **Memory does get reused on WikiTQ and TabFact:** 17-29% of data-preparation steps are reused, and the
   prep-stage LLM calls (programmer + fix calls, the part memory can save) drop by 15% to 27%.
 - **End-to-end savings are small:** total LLM calls per question change by between -4.5% and +0.7%,
@@ -53,10 +56,12 @@ PrepMem/
 │   ├── llm_cache.sqlite          every LLM reply of the study (lets you replay runs without a GPU, see below)
 │   └── logs/                     run logs from Colab (matrix_*.log, ollama.log, smoke.log)
 ├── analysis/
-│   ├── analyze_all.py      extra analysis for the report (calls by role, prep-stage calls, reuse by position)
-│   └── findings.json       its output on results/
+│   ├── analyze_all.py           extra analysis for the report (calls by role, prep-stage calls, reuse by position)
+│   ├── findings.json            its output on results/
+│   ├── recompute_numbers.py     independent re-computation of every number in the report (CIs, McNemar, judge calls, ...)
+│   └── outputs/                 numbers.md / numbers.json (its output) and examples.md (case-study examples)
 ├── docs/design/            SPEC.md and SPEC2.md: the design specifications the code was built from
-└── paper/                  LaTeX source and PDF of the report
+└── paper/                  the report: PrepMem_report.pdf, main.tex, sections/, refs.bib, figures/ (+ make_figures.py)
 ```
 
 ## How to run
@@ -141,6 +146,17 @@ come from the cache (not tested here: CPU and GPU embeddings can differ slightly
 borderline memory decision and cause a cache miss). (With the offline hashing embedder instead, memory decisions change and the replay stops at the
 first uncached prompt.) For other runs, copy the sample and model flags from that run's `results/<run>/run_config.json`.
 
+### 4. Rebuild the report's figures, numbers and PDF
+
+```bash
+python3 paper/figures/make_figures.py          # all result figures (PDF) from results/, plus figure_numbers.json
+python3 analysis/recompute_numbers.py          # every number of the report -> analysis/outputs/numbers.md
+cd paper && latexmk -pdf main.tex              # or upload the paper/ folder to Overleaf (pdfLaTeX + BibTeX)
+```
+
+On Overleaf: zip the `paper/` folder, choose *New Project -> Upload Project*, and compile with pdfLaTeX.
+`main.tex` uses the standard `IEEEtran` conference class (the Overleaf IEEE template).
+
 ## Data sources and licences
 
 | dataset | source | licence |
@@ -155,7 +171,7 @@ questions and answers from these datasets and keep their licences.
 ## Hardware and cost
 
 Everything ran on **free** Google Colab (one NVIDIA Tesla T4, 15 GB) with open models served by Ollama:
-**$0**. The study took about a dozen hours of LLM time spread over several free sessions (the runs are
+**$0**. The logged running time was about 7-8 GPU hours, spread over several free sessions (the runs are
 resumable). No paid API was used.
 
 ## Citation

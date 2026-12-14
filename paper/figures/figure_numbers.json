@@ -1,0 +1,483 @@
+{
+ "accuracy": {
+  "wtq/qwen3.5-9b/none": 38.5,
+  "wtq/qwen3.5-9b/prepmem": 38.5,
+  "wtq/gemma4-12b/none": 55.5,
+  "wtq/gemma4-12b/prepmem": 56.5,
+  "tabfact/qwen3.5-9b/none": 65.5,
+  "tabfact/qwen3.5-9b/prepmem": 65.0,
+  "tabfact/gemma4-12b/none": 80.5,
+  "tabfact/gemma4-12b/prepmem": 80.5,
+  "tablebench/qwen3.5-9b/none": 51.6,
+  "tablebench/qwen3.5-9b/prepmem": 51.8,
+  "tablebench/gemma4-12b/none": 64.4,
+  "tablebench/gemma4-12b/prepmem": 64.6
+ },
+ "calls_breakdown": {
+  "wtq/qwen3.5-9b/none": {
+   "planner": 1.0,
+   "analyzer": 1.065,
+   "prep": 0.485,
+   "judge": 0.0,
+   "total": 2.55
+  },
+  "wtq/qwen3.5-9b/prepmem": {
+   "planner": 1.0,
+   "analyzer": 1.065,
+   "prep": 0.41,
+   "judge": 0.08,
+   "total": 2.555
+  },
+  "wtq/gemma4-12b/none": {
+   "planner": 1.0,
+   "analyzer": 1.035,
+   "prep": 0.85,
+   "judge": 0.0,
+   "total": 2.885
+  },
+  "wtq/gemma4-12b/prepmem": {
+   "planner": 1.0,
+   "analyzer": 1.03,
+   "prep": 0.625,
+   "judge": 0.1,
+   "total": 2.755
+  },
+  "tabfact/qwen3.5-9b/none": {
+   "planner": 1.005,
+   "analyzer": 1.1,
+   "prep": 0.79,
+   "judge": 0.0,
+   "total": 2.895
+  },
+  "tabfact/qwen3.5-9b/prepmem": {
+   "planner": 1.005,
+   "analyzer": 1.1,
+   "prep": 0.575,
+   "judge": 0.15,
+   "total": 2.83
+  },
+  "tabfact/gemma4-12b/none": {
+   "planner": 1.0,
+   "analyzer": 1.055,
+   "prep": 0.535,
+   "judge": 0.0,
+   "total": 2.59
+  },
+  "tabfact/gemma4-12b/prepmem": {
+   "planner": 1.0,
+   "analyzer": 1.055,
+   "prep": 0.41,
+   "judge": 0.14,
+   "total": 2.605
+  },
+  "tablebench/qwen3.5-9b/none": {
+   "planner": 1.0,
+   "analyzer": 1.063,
+   "prep": 0.541,
+   "judge": 0.0,
+   "total": 2.604
+  },
+  "tablebench/qwen3.5-9b/prepmem": {
+   "planner": 1.0,
+   "analyzer": 1.061,
+   "prep": 0.522,
+   "judge": 0.02,
+   "total": 2.604
+  },
+  "tablebench/gemma4-12b/none": {
+   "planner": 1.0,
+   "analyzer": 1.03,
+   "prep": 0.762,
+   "judge": 0.0,
+   "total": 2.793
+  },
+  "tablebench/gemma4-12b/prepmem": {
+   "planner": 1.0,
+   "analyzer": 1.03,
+   "prep": 0.762,
+   "judge": 0.018,
+   "total": 2.811
+  }
+ },
+ "prep_savings": {
+  "wtq/qwen3.5-9b": {
+   "none": 97,
+   "prepmem": 82,
+   "judge": 16,
+   "prep_change_pct": -15.5,
+   "net_with_judge_pct": 1.0
+  },
+  "wtq/gemma4-12b": {
+   "none": 170,
+   "prepmem": 125,
+   "judge": 20,
+   "prep_change_pct": -26.5,
+   "net_with_judge_pct": -14.7
+  },
+  "tabfact/qwen3.5-9b": {
+   "none": 158,
+   "prepmem": 115,
+   "judge": 30,
+   "prep_change_pct": -27.2,
+   "net_with_judge_pct": -8.2
+  },
+  "tabfact/gemma4-12b": {
+   "none": 107,
+   "prepmem": 82,
+   "judge": 28,
+   "prep_change_pct": -23.4,
+   "net_with_judge_pct": 2.8
+  },
+  "tablebench/qwen3.5-9b": {
+   "none": 266,
+   "prepmem": 257,
+   "judge": 10,
+   "prep_change_pct": -3.4,
+   "net_with_judge_pct": 0.4
+  },
+  "tablebench/gemma4-12b": {
+   "none": 375,
+   "prepmem": 375,
+   "judge": 9,
+   "prep_change_pct": 0.0,
+   "net_with_judge_pct": 2.4
+  }
+ },
+ "position": {
+  "none_prep": [
+   63,
+   55,
+   75,
+   74,
+   69,
+   66,
+   69,
+   61
+  ],
+  "prepmem_prep": [
+   66,
+   41,
+   66,
+   61,
+   44,
+   44,
+   42,
+   40
+  ],
+  "judge": [
+   0,
+   6,
+   11,
+   9,
+   11,
+   17,
+   17,
+   23
+  ],
+  "reused_steps": [
+   0,
+   11,
+   9,
+   10,
+   25,
+   20,
+   25,
+   22
+  ],
+  "derive_normalize_steps": [
+   62,
+   50,
+   63,
+   62,
+   63,
+   61,
+   60,
+   57
+  ],
+  "questions": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "reuse_pct": [
+   0.0,
+   22.0,
+   14.3,
+   16.1,
+   39.7,
+   32.8,
+   41.7,
+   38.6
+  ],
+  "prep_change_pct": [
+   4.8,
+   -25.5,
+   -12.0,
+   -17.6,
+   -36.2,
+   -33.3,
+   -39.1,
+   -34.4
+  ],
+  "net_change_pct": [
+   4.8,
+   -14.5,
+   2.7,
+   -5.4,
+   -20.3,
+   -7.6,
+   -14.5,
+   3.3
+  ]
+ },
+ "position_by_run": {
+  "wtq/qwen3.5-9b/none": [
+   0.36,
+   0.16,
+   0.64,
+   0.92,
+   0.48,
+   0.4,
+   0.52,
+   0.4
+  ],
+  "wtq/qwen3.5-9b/prepmem": [
+   0.36,
+   0.16,
+   0.64,
+   0.8,
+   0.16,
+   0.4,
+   0.48,
+   0.28
+  ],
+  "wtq/qwen3.5-9b/reuse_pct": [
+   0.0,
+   0.0,
+   0.0,
+   11.8,
+   72.7,
+   0.0,
+   10.0,
+   30.0
+  ],
+  "wtq/gemma4-12b/none": [
+   0.72,
+   0.68,
+   1.0,
+   0.88,
+   0.84,
+   1.08,
+   0.88,
+   0.72
+  ],
+  "wtq/gemma4-12b/prepmem": [
+   0.84,
+   0.48,
+   0.96,
+   0.6,
+   0.48,
+   0.68,
+   0.4,
+   0.56
+  ],
+  "wtq/gemma4-12b/reuse_pct": [
+   0.0,
+   16.7,
+   9.1,
+   29.4,
+   47.4,
+   34.8,
+   55.6,
+   26.7
+  ],
+  "tabfact/qwen3.5-9b/none": [
+   0.68,
+   0.64,
+   0.8,
+   0.92,
+   0.84,
+   0.76,
+   0.88,
+   0.8
+  ],
+  "tabfact/qwen3.5-9b/prepmem": [
+   0.68,
+   0.48,
+   0.6,
+   0.84,
+   0.6,
+   0.48,
+   0.52,
+   0.4
+  ],
+  "tabfact/qwen3.5-9b/reuse_pct": [
+   0.0,
+   25.0,
+   23.5,
+   9.1,
+   31.6,
+   38.9,
+   45.0,
+   55.0
+  ],
+  "tabfact/gemma4-12b/none": [
+   0.76,
+   0.72,
+   0.56,
+   0.24,
+   0.6,
+   0.4,
+   0.48,
+   0.52
+  ],
+  "tabfact/gemma4-12b/prepmem": [
+   0.76,
+   0.52,
+   0.44,
+   0.2,
+   0.52,
+   0.2,
+   0.28,
+   0.36
+  ],
+  "tabfact/gemma4-12b/reuse_pct": [
+   0.0,
+   27.8,
+   27.3,
+   16.7,
+   14.3,
+   50.0,
+   41.7,
+   33.3
+  ]
+ },
+ "reuse_decisions": {
+  "tablebench/gemma4-12b": {
+   "reuse (exact)": 11,
+   "reuse (semantic)": 2,
+   "reuse (judge-confirmed)": 1,
+   "conflict rebuild": 1,
+   "build (no candidate)": 340,
+   "build (judge rejected / below $\\tau_{low}$)": 16,
+   "n": 371,
+   "reuse_pct": 3.8
+  },
+  "tablebench/qwen3.5-9b": {
+   "reuse (exact)": 5,
+   "reuse (semantic)": 2,
+   "reuse (judge-confirmed)": 2,
+   "conflict rebuild": 2,
+   "build (no candidate)": 224,
+   "build (judge rejected / below $\\tau_{low}$)": 12,
+   "n": 247,
+   "reuse_pct": 3.6
+  },
+  "tabfact/gemma4-12b": {
+   "reuse (exact)": 21,
+   "reuse (semantic)": 0,
+   "reuse (judge-confirmed)": 4,
+   "conflict rebuild": 10,
+   "build (no candidate)": 52,
+   "build (judge rejected / below $\\tau_{low}$)": 14,
+   "n": 101,
+   "reuse_pct": 24.8
+  },
+  "tabfact/qwen3.5-9b": {
+   "reuse (exact)": 30,
+   "reuse (semantic)": 7,
+   "reuse (judge-confirmed)": 6,
+   "conflict rebuild": 10,
+   "build (no candidate)": 70,
+   "build (judge rejected / below $\\tau_{low}$)": 26,
+   "n": 149,
+   "reuse_pct": 28.9
+  },
+  "wtq/gemma4-12b": {
+   "reuse (exact)": 33,
+   "reuse (semantic)": 2,
+   "reuse (judge-confirmed)": 5,
+   "conflict rebuild": 6,
+   "build (no candidate)": 74,
+   "build (judge rejected / below $\\tau_{low}$)": 25,
+   "n": 145,
+   "reuse_pct": 27.6
+  },
+  "wtq/qwen3.5-9b": {
+   "reuse (exact)": 4,
+   "reuse (semantic)": 8,
+   "reuse (judge-confirmed)": 2,
+   "conflict rebuild": 1,
+   "build (no candidate)": 44,
+   "build (judge rejected / below $\\tau_{low}$)": 24,
+   "n": 83,
+   "reuse_pct": 16.9
+  }
+ },
+ "qpt": {
+  "WikiTQ": {
+   "questions": 4344,
+   "tables": 421,
+   "q_per_table": 10.32,
+   "pct_q_on_single_q_tables": 0.1,
+   "pct_q_with_earlier_same_table": 90.3
+  },
+  "TabFact": {
+   "questions": 2024,
+   "tables": 298,
+   "q_per_table": 6.79,
+   "pct_q_on_single_q_tables": 0.6,
+   "pct_q_with_earlier_same_table": 85.3
+  },
+  "TableBench": {
+   "questions": 492,
+   "tables": 379,
+   "q_per_table": 1.3,
+   "pct_q_on_single_q_tables": 59.1,
+   "pct_q_with_earlier_same_table": 23.0
+  }
+ },
+ "tokens": {
+  "tablebench/gemma4-12b": {
+   "Total LLM calls": 0.7,
+   "Prep-stage calls": 0.0,
+   "Prompt tokens": 1.1,
+   "Completion tokens": 6.9
+  },
+  "tablebench/qwen3.5-9b": {
+   "Total LLM calls": 0.0,
+   "Prep-stage calls": -3.4,
+   "Prompt tokens": -0.8,
+   "Completion tokens": -0.2
+  },
+  "tabfact/gemma4-12b": {
+   "Total LLM calls": 0.6,
+   "Prep-stage calls": -23.4,
+   "Prompt tokens": -4.6,
+   "Completion tokens": -4.5
+  },
+  "tabfact/qwen3.5-9b": {
+   "Total LLM calls": -2.2,
+   "Prep-stage calls": -27.2,
+   "Prompt tokens": -6.3,
+   "Completion tokens": 7.0
+  },
+  "wtq/gemma4-12b": {
+   "Total LLM calls": -4.5,
+   "Prep-stage calls": -26.5,
+   "Prompt tokens": -9.7,
+   "Completion tokens": -5.1
+  },
+  "wtq/qwen3.5-9b": {
+   "Total LLM calls": 0.2,
+   "Prep-stage calls": -15.5,
+   "Prompt tokens": -3.3,
+   "Completion tokens": -0.2
+  }
+ }
+}
