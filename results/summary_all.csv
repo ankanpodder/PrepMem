@@ -1,0 +1,22 @@
+model,dataset,condition,run_dir,n,accuracy,mean_llm_calls,mean_llm_latency_s,reuse_rate,conflicts_flagged,errors,calls_saved_vs_none,n_paired,harm,help,net_delta,mcnemar_p,source
+gemma4:12b,tabfact,none,results/tabfact__gemma4-12b,200,0.805,2.59,15.728554999999998,0.0,0,3,,,,,,,this study
+gemma4:12b,tabfact,prepmem,results/tabfact__gemma4-12b,200,0.805,2.605,15.08686,0.24752475247524752,10,3,-0.005791505791505891,200,0,0,0.0,1.0,this study
+qwen3.5:9b,tabfact,none,results/tabfact__qwen3.5-9b,200,0.655,2.895,14.488990000000001,0.0,0,8,,,,,,,this study
+qwen3.5:9b,tabfact,prepmem,results/tabfact__qwen3.5-9b,200,0.65,2.83,15.308444999999999,0.28859060402684567,10,8,0.022452504317789224,200,1,0,-0.005,1.0,this study
+gemma4:12b,tablebench,none,results/tablebench__gemma4-12b,492,0.6443089430894309,2.792682926829268,12.070020325203252,0.0,0,10,,,,,,,this study
+gemma4:12b,tablebench,prepmem,results/tablebench__gemma4-12b,492,0.6463414634146342,2.8109756097560976,15.295815040650407,0.03773584905660377,1,10,-0.0065502183406114245,492,5,6,0.0020325203252032522,1.0,this study
+qwen3.5:9b,tablebench,none,results/tablebench__qwen3.5-9b,492,0.516260162601626,2.6036585365853657,9.802392276422765,0.0,0,14,,,,,,,this study
+qwen3.5:9b,tablebench,prepmem,results/tablebench__qwen3.5-9b,492,0.5182926829268293,2.6036585365853657,9.777750000000001,0.03643724696356275,2,14,0.0,492,0,1,0.0020325203252032522,1.0,this study
+gemma4:12b,wtq,none,results/wtq__gemma4-12b,200,0.555,2.885,17.708545,0.0,0,3,,,,,,,this study
+gemma4:12b,wtq,prepmem,results/wtq__gemma4-12b,200,0.565,2.755,15.355879999999999,0.27586206896551724,6,2,0.045060658578856105,200,1,3,0.01,0.625,this study
+qwen3.5:9b,wtq,none,results/wtq__qwen3.5-9b,200,0.385,2.55,10.180925,0.0,0,4,,,,,,,this study
+qwen3.5:9b,wtq,prepmem,results/wtq__qwen3.5-9b,200,0.385,2.555,10.158175,0.1686746987951807,1,4,-0.0019607843137257053,200,0,0,0.0,1.0,this study
+DeepSeek-V2.5,wtq,paper_reported,,,0.6609,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+DeepSeek-V2.5,tabfact,paper_reported,,,0.8785,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+GPT-3.5,wtq,paper_reported,,,0.6475,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+GPT-3.5,tabfact,paper_reported,,,0.8419,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Llama-3.1-70B,wtq,paper_reported,,,0.6372,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Llama-3.1-70B,tabfact,paper_reported,,,0.8572,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Qwen2.5-72B,wtq,paper_reported,,,0.6872,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Qwen2.5-72B,tabfact,paper_reported,,,0.8533,,,,,,,,,,,,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+DeepSeek-V2.5,tablebench,paper_reported,,,0.501,,,,,,,,,,,,"AutoPrep paper, Table 5"

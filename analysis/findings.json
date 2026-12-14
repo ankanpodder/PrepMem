@@ -1,0 +1,1568 @@
+{
+ "tabfact__gemma4-12b": {
+  "model": "gemma4:12b",
+  "dataset": "tabfact",
+  "n_tables": 25,
+  "res": {
+   "none": {
+    "n": 200,
+    "acc": 0.805,
+    "calls": 2.59,
+    "roles": {
+     "planner": 1.0,
+     "programmer": 0.51,
+     "analyzer": 1.055,
+     "executor_fix": 0.025
+    },
+    "ptok": 2404.125,
+    "ctok": 386.825,
+    "lat": 15.728554999999998,
+    "lat_total_h": 0.8738086111111111,
+    "errors": 3,
+    "empty_pred": 3,
+    "q_with_prep": 0.405,
+    "prep_ops_per_q": 0.505,
+    "ops": {
+     "normalize": 85,
+     "derive": 16
+    },
+    "reused": {},
+    "actions": {},
+    "match_kind": {},
+    "failed_steps": 4,
+    "steps_tot": 101,
+    "funcs": {
+     "extract": 33,
+     "to_numerical": 30,
+     "custom_code": 16,
+     "format_datetime": 15,
+     "clean_string": 4,
+     "concatenate": 1,
+     "map_to_boolean": 1,
+     "": 1
+    }
+   },
+   "prepmem": {
+    "n": 200,
+    "acc": 0.805,
+    "calls": 2.605,
+    "roles": {
+     "planner": 1.0,
+     "programmer": 0.385,
+     "analyzer": 1.055,
+     "memory_judge": 0.14,
+     "executor_fix": 0.025
+    },
+    "ptok": 2293.15,
+    "ctok": 369.455,
+    "lat": 15.08686,
+    "lat_total_h": 0.8381588888888889,
+    "errors": 3,
+    "empty_pred": 3,
+    "q_with_prep": 0.405,
+    "prep_ops_per_q": 0.505,
+    "ops": {
+     "normalize": 85,
+     "derive": 16
+    },
+    "reused": {
+     "normalize": 25
+    },
+    "actions": {
+     "build": 66,
+     "conflict_rebuild": 10,
+     "reuse": 25
+    },
+    "match_kind": {
+     "None": 66,
+     "judge": 7,
+     "exact": 28
+    },
+    "failed_steps": 4,
+    "steps_tot": 101,
+    "funcs": {
+     "extract": 33,
+     "to_numerical": 31,
+     "custom_code": 15,
+     "format_datetime": 15,
+     "clean_string": 4,
+     "concatenate": 1,
+     "map_to_boolean": 1,
+     "": 1
+    }
+   }
+  },
+  "paired": {
+   "n": 200,
+   "harm": 0,
+   "help": 0,
+   "same_pred": 200,
+   "same_sql": 200
+  },
+  "prep_calls": {
+   "none": 107,
+   "prepmem": 82
+  },
+  "pos_prepcalls": {
+   "0": [
+    0.76,
+    0.76,
+    25
+   ],
+   "1": [
+    0.72,
+    0.52,
+    25
+   ],
+   "2": [
+    0.56,
+    0.44,
+    25
+   ],
+   "3": [
+    0.24,
+    0.2,
+    25
+   ],
+   "4": [
+    0.6,
+    0.52,
+    25
+   ],
+   "5": [
+    0.4,
+    0.2,
+    25
+   ],
+   "6": [
+    0.48,
+    0.28,
+    25
+   ],
+   "7": [
+    0.52,
+    0.36,
+    25
+   ]
+  },
+  "pos_reuse": {
+   "0": [
+    0,
+    18
+   ],
+   "1": [
+    5,
+    18
+   ],
+   "2": [
+    3,
+    11
+   ],
+   "3": [
+    1,
+    6
+   ],
+   "4": [
+    2,
+    14
+   ],
+   "5": [
+    5,
+    10
+   ],
+   "6": [
+    5,
+    12
+   ],
+   "7": [
+    4,
+    12
+   ]
+  },
+  "details": []
+ },
+ "tabfact__qwen3.5-9b": {
+  "model": "qwen3.5:9b",
+  "dataset": "tabfact",
+  "n_tables": 25,
+  "res": {
+   "none": {
+    "n": 200,
+    "acc": 0.655,
+    "calls": 2.895,
+    "roles": {
+     "planner": 1.005,
+     "programmer": 0.745,
+     "analyzer": 1.1,
+     "executor_fix": 0.045
+    },
+    "ptok": 2638.055,
+    "ctok": 299.915,
+    "lat": 14.488990000000001,
+    "lat_total_h": 0.8049438888888889,
+    "errors": 8,
+    "empty_pred": 8,
+    "q_with_prep": 0.615,
+    "prep_ops_per_q": 0.745,
+    "ops": {
+     "normalize": 147,
+     "derive": 2
+    },
+    "reused": {},
+    "actions": {},
+    "match_kind": {},
+    "failed_steps": 6,
+    "steps_tot": 149,
+    "funcs": {
+     "custom_code": 72,
+     "to_numerical": 52,
+     "format_datetime": 19,
+     "": 3,
+     "clean_string": 3
+    }
+   },
+   "prepmem": {
+    "n": 200,
+    "acc": 0.65,
+    "calls": 2.83,
+    "roles": {
+     "planner": 1.005,
+     "programmer": 0.53,
+     "analyzer": 1.1,
+     "memory_judge": 0.15,
+     "executor_fix": 0.045
+    },
+    "ptok": 2472.105,
+    "ctok": 320.925,
+    "lat": 15.308444999999999,
+    "lat_total_h": 0.8504691666666666,
+    "errors": 8,
+    "empty_pred": 8,
+    "q_with_prep": 0.615,
+    "prep_ops_per_q": 0.745,
+    "ops": {
+     "normalize": 147,
+     "derive": 2
+    },
+    "reused": {
+     "normalize": 43
+    },
+    "actions": {
+     "build": 96,
+     "conflict_rebuild": 10,
+     "reuse": 43
+    },
+    "match_kind": {
+     "None": 96,
+     "semantic": 12,
+     "exact": 33,
+     "judge": 8
+    },
+    "failed_steps": 7,
+    "steps_tot": 149,
+    "funcs": {
+     "custom_code": 70,
+     "to_numerical": 53,
+     "format_datetime": 19,
+     "": 4,
+     "clean_string": 3
+    }
+   }
+  },
+  "paired": {
+   "n": 200,
+   "harm": 1,
+   "help": 0,
+   "same_pred": 199,
+   "same_sql": 198
+  },
+  "prep_calls": {
+   "none": 158,
+   "prepmem": 115
+  },
+  "pos_prepcalls": {
+   "0": [
+    0.68,
+    0.68,
+    25
+   ],
+   "1": [
+    0.64,
+    0.48,
+    25
+   ],
+   "2": [
+    0.8,
+    0.6,
+    25
+   ],
+   "3": [
+    0.92,
+    0.84,
+    25
+   ],
+   "4": [
+    0.84,
+    0.6,
+    25
+   ],
+   "5": [
+    0.76,
+    0.48,
+    25
+   ],
+   "6": [
+    0.88,
+    0.52,
+    25
+   ],
+   "7": [
+    0.8,
+    0.4,
+    25
+   ]
+  },
+  "pos_reuse": {
+   "0": [
+    0,
+    17
+   ],
+   "1": [
+    4,
+    16
+   ],
+   "2": [
+    4,
+    17
+   ],
+   "3": [
+    2,
+    22
+   ],
+   "4": [
+    6,
+    19
+   ],
+   "5": [
+    7,
+    18
+   ],
+   "6": [
+    9,
+    20
+   ],
+   "7": [
+    11,
+    20
+   ]
+  },
+  "details": [
+   {
+    "id": "2-17231086-6.html.csv#2",
+    "kind": "harm",
+    "q": "the average score for players from japan is 281",
+    "gold": [
+     "true"
+    ],
+    "none_pred": [
+     "true"
+    ],
+    "mem_pred": [
+     "false"
+    ],
+    "none_sql": "SELECT CASE WHEN AVG(CASE WHEN country = 'japan' THEN score END) = 281.0 THEN 1 ELSE 0 END FROM t",
+    "mem_sql": "SELECT CASE WHEN AVG(CAST(score AS REAL)) = 281 THEN 1 ELSE 0 END FROM t WHERE LOWER(country) = 'japan'",
+    "mem_reused": [
+     [
+      "extract total score number from string like '71 + 64 + ... = 278'",
+      "conflict_rebuild"
+     ]
+    ],
+    "none_steps": [
+     [
+      "extract total score number from string like '71 + 64 + ... = 278'",
+      "custom_code"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "conflict_rebuild",
+      "exact",
+      "exact key match but conflict: rule_b: judge says distinction needed: The questio"
+     ]
+    ]
+   }
+  ]
+ },
+ "tablebench__gemma4-12b": {
+  "model": "gemma4:12b",
+  "dataset": "tablebench",
+  "n_tables": 379,
+  "res": {
+   "none": {
+    "n": 492,
+    "acc": 0.6443089430894309,
+    "calls": 2.792682926829268,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.0304878048780488,
+     "programmer": 0.741869918699187,
+     "executor_fix": 0.02032520325203252
+    },
+    "ptok": 2318.8252032520327,
+    "ctok": 304.140243902439,
+    "lat": 12.070020325203252,
+    "lat_total_h": 1.6495694444444444,
+    "errors": 10,
+    "empty_pred": 32,
+    "q_with_prep": 0.5060975609756098,
+    "prep_ops_per_q": 0.7398373983739838,
+    "ops": {
+     "normalize": 243,
+     "derive": 121
+    },
+    "reused": {},
+    "actions": {},
+    "match_kind": {},
+    "failed_steps": 6,
+    "steps_tot": 364,
+    "funcs": {
+     "to_numerical": 227,
+     "calculate": 58,
+     "extract": 38,
+     "custom_code": 23,
+     "clean_string": 10,
+     "format_datetime": 4,
+     "": 3,
+     "map_to_boolean": 1
+    }
+   },
+   "prepmem": {
+    "n": 492,
+    "acc": 0.6463414634146342,
+    "calls": 2.8109756097560976,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.0304878048780488,
+     "programmer": 0.7317073170731707,
+     "memory_judge": 0.018292682926829267,
+     "executor_fix": 0.03048780487804878
+    },
+    "ptok": 2343.4959349593496,
+    "ctok": 325.1605691056911,
+    "lat": 15.295815040650407,
+    "lat_total_h": 2.0904280555555554,
+    "errors": 10,
+    "empty_pred": 37,
+    "q_with_prep": 0.5142276422764228,
+    "prep_ops_per_q": 0.7540650406504065,
+    "ops": {
+     "normalize": 262,
+     "derive": 109
+    },
+    "reused": {
+     "normalize": 13,
+     "derive": 1
+    },
+    "actions": {
+     "build": 356,
+     "reuse": 14,
+     "conflict_rebuild": 1
+    },
+    "match_kind": {
+     "None": 356,
+     "exact": 12,
+     "semantic": 2,
+     "judge": 1
+    },
+    "failed_steps": 9,
+    "steps_tot": 371,
+    "funcs": {
+     "to_numerical": 233,
+     "calculate": 55,
+     "extract": 36,
+     "custom_code": 26,
+     "clean_string": 12,
+     "": 5,
+     "format_datetime": 4
+    }
+   }
+  },
+  "paired": {
+   "n": 492,
+   "harm": 5,
+   "help": 6,
+   "same_pred": 461,
+   "same_sql": 424
+  },
+  "prep_calls": {
+   "none": 375,
+   "prepmem": 375
+  },
+  "pos_prepcalls": {
+   "0": [
+    0.736,
+    0.776,
+    379
+   ],
+   "1": [
+    0.864,
+    0.739,
+    88
+   ],
+   "2": [
+    0.826,
+    0.696,
+    23
+   ],
+   "3": [
+    0.5,
+    0,
+    2
+   ]
+  },
+  "pos_reuse": {
+   "0": [
+    0,
+    282
+   ],
+   "1": [
+    8,
+    67
+   ],
+   "2": [
+    5,
+    21
+   ],
+   "3": [
+    1,
+    1
+   ]
+  },
+  "details": [
+   {
+    "id": "04cf2b8af2cc55d95cbf6e7103be20ae",
+    "kind": "harm",
+    "q": "If the federal excise tax in Canada (average) is increased by 20%, what would be the new total excise tax (CAD/L) in Canada (average)?",
+    "gold": [
+     "26.5"
+    ],
+    "none_pred": [
+     "26.5"
+    ],
+    "mem_pred": [
+     "29.4"
+    ],
+    "none_sql": "SELECT total_excise_tax_cad_l + (federal_excise_tax_cad_l * 0.2) FROM t WHERE government = 'canada (average)'",
+    "mem_sql": "SELECT total_excise_tax_cad_l * 1.2 FROM t WHERE government = 'canada (average)'",
+    "mem_reused": [
+     [
+      "convert string to float",
+      "build"
+     ]
+    ],
+    "none_steps": [],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "f8d592d15f1611f0aa015d7ee3d75a23",
+    "kind": "harm",
+    "q": "Wind Energy Share is calculated as the wind powe divided by the total energy production. Based on this definition, which country has the highest Renewable Energy Share in 2011?",
+    "gold": [
+     "united states"
+    ],
+    "none_pred": [
+     "united states"
+    ],
+    "mem_pred": [
+     "0.3279178864"
+    ],
+    "none_sql": "SELECT country FROM t WHERE year = 2011 ORDER BY wind_share DESC LIMIT 1",
+    "mem_sql": "SELECT CAST(wind_power AS REAL) / (SELECT SUM(wind_power) FROM t) FROM t ORDER BY (CAST(wind_power AS REAL) / (SELECT SUM(wind_power) FROM t)) DESC LIMIT 1",
+    "mem_reused": [
+     [
+      "cast to float",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "divide wind power by total",
+      "calculate"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "6237bbbb18e2f1614656f1730f37f02a",
+    "kind": "harm",
+    "q": "Average Seat Density is calculated as the total number of seats divided by the total number of aircraft. Based on this definition, which aircraft type has the highest average seat density in the airline's fleet?",
+    "gold": [
+     "777-300ER"
+    ],
+    "none_pred": [
+     "777-300ER"
+    ],
+    "mem_pred": [
+     "46.5"
+    ],
+    "none_sql": "SELECT row_header FROM t ORDER BY (CAST(seats_in_standard_configuration AS REAL) / total) DESC LIMIT 1",
+    "mem_sql": "SELECT CAST(total AS REAL) / (SELECT COUNT(*) FROM t) FROM t ORDER BY CAST(total AS REAL) DESC LIMIT 1",
+    "mem_reused": [],
+    "none_steps": [],
+    "mem_decisions": []
+   },
+   {
+    "id": "cf78a80569325500f2aa429285c98f5e",
+    "kind": "harm",
+    "q": "How many racing series did the driver participate in during the 2004-2007 season?",
+    "gold": [
+     "12"
+    ],
+    "none_pred": [
+     "12"
+    ],
+    "mem_pred": [
+     "10"
+    ],
+    "none_sql": "SELECT COUNT(*) FROM t WHERE season BETWEEN '2004' AND '2007'",
+    "mem_sql": "SELECT COUNT(DISTINCT series) FROM t WHERE season BETWEEN '2004' AND '2007'",
+    "mem_reused": [],
+    "none_steps": [],
+    "mem_decisions": []
+   },
+   {
+    "id": "73195d923251e56c5bfb25f8d9f98cfd",
+    "kind": "harm",
+    "q": "Which mountain has the highest elevation (m) among those in greece?",
+    "gold": [
+     "mount ida"
+    ],
+    "none_pred": [
+     "mount ida"
+    ],
+    "mem_pred": [
+     "taygetus"
+    ],
+    "none_sql": "SELECT peak FROM t WHERE country_clean = 'greece' ORDER BY elevation_m DESC LIMIT 1",
+    "mem_sql": "SELECT peak FROM t WHERE country = 'greece' ORDER BY elevation_m DESC LIMIT 1",
+    "mem_reused": [],
+    "none_steps": [
+     [
+      "extract country name by removing parentheses and extra spaces",
+      "extract"
+     ]
+    ],
+    "mem_decisions": []
+   },
+   {
+    "id": "3e5bae52d54ea5a02750c0f0bb794736",
+    "kind": "help",
+    "q": "What is the total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia?",
+    "gold": [
+     "860"
+    ],
+    "none_pred": [
+     "35"
+    ],
+    "mem_pred": [
+     "860"
+    ],
+    "none_sql": "SELECT SUM(death_toll) FROM t WHERE magnitude >= 7.7 AND country IN ('Russia', 'Iran')",
+    "mem_sql": "SELECT SUM(death_toll) FROM t WHERE magnitude >= 7.7 AND country IN ('Russia', 'Iran', 'China', 'Japan', 'India', 'Indonesia', 'Thailand', 'Vietnam', 'Philippines', 'Turkey', 'Pakistan', 'Mongolia', 'Kazakhstan', 'Uzbekistan', 'Kyrgyzstan', 'Tajikistan', 'Turkmenistan', 'Georgia', 'Armenia', 'Azerbaijan', 'Cyprus', 'Lebanon', 'Syria', 'Iraq', 'Jordan', 'Saudi Arabia', 'Yemen', 'Oman', 'UAE', 'Qatar', 'Kuwait', 'Bahrain', 'Israel', 'Palestine')",
+    "mem_reused": [
+     [
+      "extract country name from location string",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "extract country name from repeated string",
+      "extract"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "682533d22442892ff958f52e5523cead",
+    "kind": "help",
+    "q": "In which year did the team achieve the highest success rate?",
+    "gold": [
+     "2011"
+    ],
+    "none_pred": [
+     "2013"
+    ],
+    "mem_pred": [
+     "2011"
+    ],
+    "none_sql": "SELECT year FROM t ORDER BY CAST(year AS REAL) DESC LIMIT 1",
+    "mem_sql": "SELECT year FROM t ORDER BY success_rate DESC LIMIT 1",
+    "mem_reused": [
+     [
+      "remove percentage sign and convert to float",
+      "build"
+     ]
+    ],
+    "none_steps": [],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "eae1a64ad02ae9914eb8a1342a67b276",
+    "kind": "help",
+    "q": "What is the total number of votes cast in the counties where Obama received more than 60% of the votes?",
+    "gold": [
+     "443589"
+    ],
+    "none_pred": [],
+    "mem_pred": [
+     "443589"
+    ],
+    "none_sql": "SELECT SUM(total) FROM t WHERE obama > 0.6 * total",
+    "mem_sql": "SELECT SUM(total) FROM t WHERE obama > 60.0",
+    "mem_reused": [
+     [
+      "convert percentage string to float",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "convert percentage string to float",
+      "to_numerical"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "5f02d6b560d63b1cf6b30cd39d7a208c",
+    "kind": "help",
+    "q": "In which city did the team win the most matches in 2001, and what was the score of their first win in that city?",
+    "gold": [
+     "nicosia (cyp), 3 - 0"
+    ],
+    "none_pred": [
+     "nicosia",
+     "2"
+    ],
+    "mem_pred": [
+     "nicosia",
+     "3 - 0"
+    ],
+    "none_sql": "SELECT city, score FROM (SELECT city, score, ROW_NUMBER() OVER (PARTITION BY city ORDER BY year, score) as rn FROM t WHERE year = 2001 AND result = 'win' ORDER BY COUNT(*) OVER (PARTITION BY city) DESC, score ASC LIMIT 1) WHERE rn = 1",
+    "mem_sql": "SELECT T1.city, T1.score FROM (SELECT city, score, result, year, date, ROW_NUMBER() OVER (PARTITION BY city ORDER BY date) as rn FROM t WHERE year = 2001 AND result = 'win') AS T1 JOIN (SELECT city, COUNT(*) as win_count FROM t WHERE year = 2001 AND result = 'win' GROUP BY city ORDER BY win_count DESC LIMIT 1) AS T2 ON T1.city = T2.city WHERE T1.rn = 1",
+    "mem_reused": [
+     [
+      "extract city name before parentheses",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "extract city name before parentheses",
+      "extract"
+     ],
+     [
+      "extract score components",
+      "extract"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "5fff0c0fb4be0e28ec40c3b1dcbcd84b",
+    "kind": "help",
+    "q": "What is the total number of locomotives at Doncaster and Pyewipe combined for the 'j17' and 'e4' classes?",
+    "gold": [
+     "3"
+    ],
+    "none_pred": [
+     "2"
+    ],
+    "mem_pred": [
+     "3"
+    ],
+    "none_sql": "SELECT COUNT(*) FROM t WHERE class IN ('j17', 'e4')",
+    "mem_sql": "SELECT SUM(combined_count) FROM t WHERE class IN ('j17', 'e4')",
+    "mem_reused": [
+     [
+      "sum the two counts",
+      "build"
+     ]
+    ],
+    "none_steps": [],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "c8a0829ce6f11dd2af255ba6d1e54552",
+    "kind": "help",
+    "q": "What is the average prominence of mountain peaks in the Democratic Republic of the Congo that have an elevation of at least 3000 meters?",
+    "gold": [
+     "2606.25"
+    ],
+    "none_pred": [
+     "2371"
+    ],
+    "mem_pred": [
+     "2606.25"
+    ],
+    "none_sql": "SELECT AVG(prominence_m) FROM t WHERE primary_country = 'democratic republic of the congo' AND elevation_m >= 3000",
+    "mem_sql": "SELECT AVG(prominence_m) FROM t WHERE primary_country = 'democratic republic of the congo' AND elevation_m >= 3000",
+    "mem_reused": [
+     [
+      "extract 'democratic republic of the congo' from shared country strings",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "extract primary country from slash-separated list",
+      "extract"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   }
+  ]
+ },
+ "tablebench__qwen3.5-9b": {
+  "model": "qwen3.5:9b",
+  "dataset": "tablebench",
+  "n_tables": 379,
+  "res": {
+   "none": {
+    "n": 492,
+    "acc": 0.516260162601626,
+    "calls": 2.6036585365853657,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.0630081300813008,
+     "programmer": 0.5020325203252033,
+     "executor_fix": 0.03861788617886179
+    },
+    "ptok": 2024.7134146341464,
+    "ctok": 201.0,
+    "lat": 9.802392276422765,
+    "lat_total_h": 1.3396602777777777,
+    "errors": 14,
+    "empty_pred": 48,
+    "q_with_prep": 0.31910569105691056,
+    "prep_ops_per_q": 0.5020325203252033,
+    "ops": {
+     "normalize": 158,
+     "derive": 89
+    },
+    "reused": {},
+    "actions": {},
+    "match_kind": {},
+    "failed_steps": 13,
+    "steps_tot": 247,
+    "funcs": {
+     "to_numerical": 150,
+     "custom_code": 54,
+     "calculate": 19,
+     "format_datetime": 9,
+     "extract": 8,
+     "clean_string": 3,
+     "": 3,
+     "concatenate": 1
+    }
+   },
+   "prepmem": {
+    "n": 492,
+    "acc": 0.5182926829268293,
+    "calls": 2.6036585365853657,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.0609756097560976,
+     "programmer": 0.483739837398374,
+     "executor_fix": 0.03861788617886179,
+     "memory_judge": 0.02032520325203252
+    },
+    "ptok": 2009.4857723577236,
+    "ctok": 200.5040650406504,
+    "lat": 9.777750000000001,
+    "lat_total_h": 1.3362925,
+    "errors": 14,
+    "empty_pred": 46,
+    "q_with_prep": 0.31910569105691056,
+    "prep_ops_per_q": 0.5020325203252033,
+    "ops": {
+     "normalize": 158,
+     "derive": 89
+    },
+    "reused": {
+     "derive": 3,
+     "normalize": 6
+    },
+    "actions": {
+     "build": 236,
+     "reuse": 9,
+     "conflict_rebuild": 2
+    },
+    "match_kind": {
+     "None": 236,
+     "exact": 6,
+     "judge": 2,
+     "semantic": 3
+    },
+    "failed_steps": 13,
+    "steps_tot": 247,
+    "funcs": {
+     "to_numerical": 149,
+     "custom_code": 54,
+     "calculate": 19,
+     "format_datetime": 9,
+     "extract": 9,
+     "clean_string": 3,
+     "": 3,
+     "concatenate": 1
+    }
+   }
+  },
+  "paired": {
+   "n": 492,
+   "harm": 0,
+   "help": 1,
+   "same_pred": 490,
+   "same_sql": 490
+  },
+  "prep_calls": {
+   "none": 266,
+   "prepmem": 257
+  },
+  "pos_prepcalls": {
+   "0": [
+    0.525,
+    0.517,
+    379
+   ],
+   "1": [
+    0.648,
+    0.602,
+    88
+   ],
+   "2": [
+    0.391,
+    0.348,
+    23
+   ],
+   "3": [
+    0.5,
+    0,
+    2
+   ]
+  },
+  "pos_reuse": {
+   "0": [
+    3,
+    183
+   ],
+   "1": [
+    4,
+    54
+   ],
+   "2": [
+    1,
+    9
+   ],
+   "3": [
+    1,
+    1
+   ]
+  },
+  "details": [
+   {
+    "id": "cfc333f2e1854df6737ffb8535ee51e5",
+    "kind": "help",
+    "q": "Which country had the highest percentage of orphans as a percentage of all children in 2001?",
+    "gold": [
+     "malawi (2001)"
+    ],
+    "none_pred": [],
+    "mem_pred": [
+     "malawi"
+    ],
+    "none_sql": "SELECT country FROM t WHERE country LIKE '% (2001)' ORDER BY orphans_as_of_all_children DESC LIMIT 1",
+    "mem_sql": "SELECT country FROM t ORDER BY orphans_as_of_all_children DESC LIMIT 1",
+    "mem_reused": [
+     [
+      "extract country name and year from 'country (year)' format",
+      "conflict_rebuild"
+     ],
+     [
+      "convert string percentage to numeric value for comparison",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "extract country name and year from 'country (year)' format",
+      "custom_code"
+     ],
+     [
+      "convert string percentage to numeric value for comparison",
+      "to_numerical"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "conflict_rebuild",
+      "semantic",
+      "cosine 0.961 >= tau_high; conflict: rule_b: judge says distinction needed: The c"
+     ],
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   }
+  ]
+ },
+ "wtq__gemma4-12b": {
+  "model": "gemma4:12b",
+  "dataset": "wtq",
+  "n_tables": 25,
+  "res": {
+   "none": {
+    "n": 200,
+    "acc": 0.555,
+    "calls": 2.885,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.035,
+     "programmer": 0.75,
+     "executor_fix": 0.1
+    },
+    "ptok": 2388.98,
+    "ctok": 374.03,
+    "lat": 17.708545,
+    "lat_total_h": 0.9838080555555555,
+    "errors": 3,
+    "empty_pred": 21,
+    "q_with_prep": 0.53,
+    "prep_ops_per_q": 0.745,
+    "ops": {
+     "normalize": 92,
+     "derive": 57
+    },
+    "reused": {},
+    "actions": {},
+    "match_kind": {},
+    "failed_steps": 13,
+    "steps_tot": 149,
+    "funcs": {
+     "to_numerical": 58,
+     "extract": 30,
+     "custom_code": 22,
+     "format_datetime": 18,
+     "map_to_boolean": 5,
+     "clean_string": 5,
+     "": 5,
+     "concatenate": 3,
+     "calculate": 3
+    }
+   },
+   "prepmem": {
+    "n": 200,
+    "acc": 0.565,
+    "calls": 2.755,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.03,
+     "programmer": 0.53,
+     "memory_judge": 0.1,
+     "executor_fix": 0.095
+    },
+    "ptok": 2156.76,
+    "ctok": 354.79,
+    "lat": 15.355879999999999,
+    "lat_total_h": 0.8531044444444444,
+    "errors": 2,
+    "empty_pred": 20,
+    "q_with_prep": 0.515,
+    "prep_ops_per_q": 0.725,
+    "ops": {
+     "normalize": 90,
+     "derive": 55
+    },
+    "reused": {
+     "normalize": 37,
+     "derive": 3
+    },
+    "actions": {
+     "build": 99,
+     "conflict_rebuild": 6,
+     "reuse": 40
+    },
+    "match_kind": {
+     "None": 99,
+     "judge": 8,
+     "exact": 36,
+     "semantic": 2
+    },
+    "failed_steps": 11,
+    "steps_tot": 145,
+    "funcs": {
+     "to_numerical": 56,
+     "extract": 34,
+     "custom_code": 22,
+     "format_datetime": 18,
+     "map_to_boolean": 6,
+     "": 3,
+     "concatenate": 2,
+     "calculate": 2,
+     "clean_string": 2
+    }
+   }
+  },
+  "paired": {
+   "n": 200,
+   "harm": 1,
+   "help": 3,
+   "same_pred": 188,
+   "same_sql": 178
+  },
+  "prep_calls": {
+   "none": 170,
+   "prepmem": 125
+  },
+  "pos_prepcalls": {
+   "0": [
+    0.72,
+    0.84,
+    25
+   ],
+   "1": [
+    0.68,
+    0.48,
+    25
+   ],
+   "2": [
+    1,
+    0.96,
+    25
+   ],
+   "3": [
+    0.88,
+    0.6,
+    25
+   ],
+   "4": [
+    0.84,
+    0.48,
+    25
+   ],
+   "5": [
+    1.08,
+    0.68,
+    25
+   ],
+   "6": [
+    0.88,
+    0.4,
+    25
+   ],
+   "7": [
+    0.72,
+    0.56,
+    25
+   ]
+  },
+  "pos_reuse": {
+   "0": [
+    0,
+    19
+   ],
+   "1": [
+    2,
+    12
+   ],
+   "2": [
+    2,
+    22
+   ],
+   "3": [
+    5,
+    17
+   ],
+   "4": [
+    9,
+    19
+   ],
+   "5": [
+    8,
+    23
+   ],
+   "6": [
+    10,
+    18
+   ],
+   "7": [
+    4,
+    15
+   ]
+  },
+  "details": [
+   {
+    "id": "nu-208",
+    "kind": "harm",
+    "q": "what is the number of counties in saegertown, pennsylvania?",
+    "gold": [
+     "1"
+    ],
+    "none_pred": [
+     "1"
+    ],
+    "mem_pred": [],
+    "none_sql": "SELECT number_of_counties FROM t WHERE name_of_place = 'Saegertown'",
+    "mem_sql": "SELECT number_of_counties FROM t WHERE name_of_place = 'Saegertown, Pennsylvania'",
+    "mem_reused": [],
+    "none_steps": [],
+    "mem_decisions": []
+   },
+   {
+    "id": "nu-4304",
+    "kind": "help",
+    "q": "does st.thomas aquinas elementary have more or less grades than sheridan road elementary school?",
+    "gold": [
+     "Less"
+    ],
+    "none_pred": [],
+    "mem_pred": [
+     "less"
+    ],
+    "none_sql": "SELECT (SELECT graderange FROM t WHERE school_name = 'St. Thomas Aquinas Elementary') - (SELECT graderange FROM t WHERE school_name = 'Sheridan Road Elementary School')",
+    "mem_sql": "SELECT CASE WHEN (SELECT gradecount FROM t WHERE school_name = 'St. Thomas Aquinas Elementary') > (SELECT gradecount FROM t WHERE school_name = 'Sheridan Road Elementary School') THEN 'more' ELSE 'less' END",
+    "mem_reused": [
+     [
+      "calculate difference between high and low grade to get total grades",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "convert 'PK' to 0 and 'K' to 1",
+      "clean_string"
+     ],
+     [
+      "convert 'K' to 1",
+      "custom_code"
+     ],
+     [
+      "calculate difference between high and low grade",
+      "calculate"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   },
+   {
+    "id": "nu-3793",
+    "kind": "help",
+    "q": "who was the kit manufacturer the most number of years?",
+    "gold": [
+     "Errea"
+    ],
+    "none_pred": [
+     ""
+    ],
+    "mem_pred": [
+     "Errea"
+    ],
+    "none_sql": "SELECT kit_manufacturer FROM t ORDER BY CAST(yearscount AS REAL) DESC LIMIT 1",
+    "mem_sql": "SELECT kit_manufacturer FROM t WHERE kit_manufacturer IS NOT NULL GROUP BY kit_manufacturer ORDER BY SUM(yearscount) DESC LIMIT 1",
+    "mem_reused": [
+     [
+      "calculate number of years from range",
+      "conflict_rebuild"
+     ]
+    ],
+    "none_steps": [
+     [
+      "calculate number of years from range (e.g., '1977\u20131978' -> 2)",
+      ""
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "conflict_rebuild",
+      "judge",
+      "cosine 0.885 in judge band; judge said same; conflict: rule_b: judge says distin"
+     ]
+    ]
+   },
+   {
+    "id": "nu-627",
+    "kind": "help",
+    "q": "are there more male or female senators?",
+    "gold": [
+     "male"
+    ],
+    "none_pred": [
+     "female"
+    ],
+    "mem_pred": [
+     "Male"
+    ],
+    "none_sql": "SELECT CASE WHEN SUM(CASE WHEN gender = 1 THEN 1 ELSE 0 END) > SUM(CASE WHEN gender = 0 THEN 1 ELSE 0 END) THEN 'male' ELSE 'female' END FROM t",
+    "mem_sql": "SELECT CASE WHEN SUM(CASE WHEN gender = 'Male' THEN 1 ELSE 0 END) > SUM(CASE WHEN gender = 'Female' THEN 1 ELSE 0 END) THEN 'Male' ELSE 'Female' END FROM t",
+    "mem_reused": [
+     [
+      "determine gender from name",
+      "build"
+     ]
+    ],
+    "none_steps": [
+     [
+      "determine gender of senator",
+      "custom_code"
+     ]
+    ],
+    "mem_decisions": [
+     [
+      "build",
+      null,
+      "no candidate records"
+     ]
+    ]
+   }
+  ]
+ },
+ "wtq__qwen3.5-9b": {
+  "model": "qwen3.5:9b",
+  "dataset": "wtq",
+  "n_tables": 25,
+  "res": {
+   "none": {
+    "n": 200,
+    "acc": 0.385,
+    "calls": 2.55,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.065,
+     "programmer": 0.415,
+     "executor_fix": 0.07
+    },
+    "ptok": 1912.9,
+    "ctok": 193.14,
+    "lat": 10.180925,
+    "lat_total_h": 0.5656069444444445,
+    "errors": 4,
+    "empty_pred": 35,
+    "q_with_prep": 0.25,
+    "prep_ops_per_q": 0.415,
+    "ops": {
+     "normalize": 60,
+     "derive": 23
+    },
+    "reused": {},
+    "actions": {},
+    "match_kind": {},
+    "failed_steps": 6,
+    "steps_tot": 83,
+    "funcs": {
+     "to_numerical": 41,
+     "custom_code": 27,
+     "extract": 5,
+     "format_datetime": 4,
+     "": 4,
+     "map_to_boolean": 1,
+     "clean_string": 1
+    }
+   },
+   "prepmem": {
+    "n": 200,
+    "acc": 0.385,
+    "calls": 2.555,
+    "roles": {
+     "planner": 1.0,
+     "analyzer": 1.065,
+     "programmer": 0.345,
+     "memory_judge": 0.08,
+     "executor_fix": 0.065
+    },
+    "ptok": 1850.435,
+    "ctok": 192.82,
+    "lat": 10.158175,
+    "lat_total_h": 0.5643430555555555,
+    "errors": 4,
+    "empty_pred": 35,
+    "q_with_prep": 0.25,
+    "prep_ops_per_q": 0.415,
+    "ops": {
+     "normalize": 60,
+     "derive": 23
+    },
+    "reused": {
+     "normalize": 10,
+     "derive": 4
+    },
+    "actions": {
+     "build": 68,
+     "reuse": 14,
+     "conflict_rebuild": 1
+    },
+    "match_kind": {
+     "None": 68,
+     "judge": 2,
+     "semantic": 8,
+     "exact": 5
+    },
+    "failed_steps": 6,
+    "steps_tot": 83,
+    "funcs": {
+     "to_numerical": 40,
+     "custom_code": 27,
+     "extract": 5,
+     "format_datetime": 4,
+     "": 4,
+     "clean_string": 2,
+     "map_to_boolean": 1
+    }
+   }
+  },
+  "paired": {
+   "n": 200,
+   "harm": 0,
+   "help": 0,
+   "same_pred": 200,
+   "same_sql": 199
+  },
+  "prep_calls": {
+   "none": 97,
+   "prepmem": 82
+  },
+  "pos_prepcalls": {
+   "0": [
+    0.36,
+    0.36,
+    25
+   ],
+   "1": [
+    0.16,
+    0.16,
+    25
+   ],
+   "2": [
+    0.64,
+    0.64,
+    25
+   ],
+   "3": [
+    0.92,
+    0.8,
+    25
+   ],
+   "4": [
+    0.48,
+    0.16,
+    25
+   ],
+   "5": [
+    0.4,
+    0.4,
+    25
+   ],
+   "6": [
+    0.52,
+    0.48,
+    25
+   ],
+   "7": [
+    0.4,
+    0.28,
+    25
+   ]
+  },
+  "pos_reuse": {
+   "0": [
+    0,
+    8
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    13
+   ],
+   "3": [
+    2,
+    17
+   ],
+   "4": [
+    8,
+    11
+   ],
+   "5": [
+    0,
+    10
+   ],
+   "6": [
+    1,
+    10
+   ],
+   "7": [
+    3,
+    10
+   ]
+  },
+  "details": []
+ }
+}

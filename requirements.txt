@@ -1,0 +1,9 @@
+# PrepMem runtime + test dependencies (Python 3.10+).
+# Lower bounds only, so Colab's preinstalled versions are reused when new enough.
+# Developed and tested with pandas 3.0.5, numpy 2.5.3, requests 2.34.2,
+# matplotlib 3.11.2, pytest 9.1.1 (Python 3.13).
+pandas>=1.5
+numpy>=1.23
+requests>=2.28
+matplotlib>=3.6
+pytest>=7.0

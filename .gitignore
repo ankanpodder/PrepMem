@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+*.whl
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Downloaded datasets (re-create with `make data`)
+data/
+
+# New, local experiment outputs. The finished study's results/ folder IS tracked;
+# put new runs elsewhere (e.g. --results-dir runs/) or under results/ and add them on purpose.
+runs/
+results_smoke/
+*.sqlite-journal
+*.zip
+
+# LaTeX build files (paper/)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+paper/*.fdb_latexmk
+paper/*.fls
+
+# Secrets
+.env
+*.key
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

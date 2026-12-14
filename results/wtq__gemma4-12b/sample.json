@@ -1,0 +1,1874 @@
+{
+  "n_tables": 25,
+  "n_questions": 200,
+  "tables": {
+    "csv/204-csv/304.csv": [
+      "nu-1405",
+      "nu-3186",
+      "nu-3591",
+      "nu-1970",
+      "nu-640",
+      "nu-3464",
+      "nu-1284",
+      "nu-2162"
+    ],
+    "csv/204-csv/393.csv": [
+      "nu-4161",
+      "nu-1478",
+      "nu-3585",
+      "nu-440",
+      "nu-4177",
+      "nu-1715",
+      "nu-3963",
+      "nu-3137"
+    ],
+    "csv/203-csv/181.csv": [
+      "nu-2539",
+      "nu-2874",
+      "nu-160",
+      "nu-2827",
+      "nu-3283",
+      "nu-2892",
+      "nu-1123",
+      "nu-192"
+    ],
+    "csv/203-csv/72.csv": [
+      "nu-3535",
+      "nu-4022",
+      "nu-365",
+      "nu-969",
+      "nu-4253",
+      "nu-228",
+      "nu-2986",
+      "nu-3907"
+    ],
+    "csv/204-csv/653.csv": [
+      "nu-1835",
+      "nu-3082",
+      "nu-136",
+      "nu-311",
+      "nu-568",
+      "nu-4240",
+      "nu-3683",
+      "nu-1065"
+    ],
+    "csv/204-csv/531.csv": [
+      "nu-2535",
+      "nu-205",
+      "nu-477",
+      "nu-1432",
+      "nu-2301",
+      "nu-3794",
+      "nu-645",
+      "nu-1980"
+    ],
+    "csv/204-csv/367.csv": [
+      "nu-1442",
+      "nu-2799",
+      "nu-970",
+      "nu-3900",
+      "nu-1942",
+      "nu-2963",
+      "nu-964",
+      "nu-689"
+    ],
+    "csv/203-csv/845.csv": [
+      "nu-1592",
+      "nu-3746",
+      "nu-2735",
+      "nu-2791",
+      "nu-3617",
+      "nu-571",
+      "nu-4304",
+      "nu-1479"
+    ],
+    "csv/204-csv/509.csv": [
+      "nu-2737",
+      "nu-92",
+      "nu-1756",
+      "nu-3002",
+      "nu-2621",
+      "nu-3801",
+      "nu-1723",
+      "nu-3667"
+    ],
+    "csv/204-csv/233.csv": [
+      "nu-1486",
+      "nu-1694",
+      "nu-917",
+      "nu-4273",
+      "nu-2833",
+      "nu-3019",
+      "nu-2616",
+      "nu-4049"
+    ],
+    "csv/204-csv/856.csv": [
+      "nu-3931",
+      "nu-3408",
+      "nu-2738",
+      "nu-4088",
+      "nu-1801",
+      "nu-1291",
+      "nu-2930",
+      "nu-424"
+    ],
+    "csv/203-csv/62.csv": [
+      "nu-15",
+      "nu-2475",
+      "nu-487",
+      "nu-388",
+      "nu-2759",
+      "nu-3813",
+      "nu-1267",
+      "nu-3379"
+    ],
+    "csv/204-csv/640.csv": [
+      "nu-235",
+      "nu-2667",
+      "nu-498",
+      "nu-3446",
+      "nu-3796",
+      "nu-4119",
+      "nu-513",
+      "nu-33"
+    ],
+    "csv/203-csv/443.csv": [
+      "nu-2160",
+      "nu-1895",
+      "nu-2565",
+      "nu-1140",
+      "nu-1627",
+      "nu-4068",
+      "nu-1873",
+      "nu-208"
+    ],
+    "csv/203-csv/785.csv": [
+      "nu-217",
+      "nu-3554",
+      "nu-2262",
+      "nu-1281",
+      "nu-1797",
+      "nu-3293",
+      "nu-3776",
+      "nu-934"
+    ],
+    "csv/203-csv/329.csv": [
+      "nu-1089",
+      "nu-1804",
+      "nu-3317",
+      "nu-8",
+      "nu-339",
+      "nu-1208",
+      "nu-3793",
+      "nu-3811"
+    ],
+    "csv/204-csv/943.csv": [
+      "nu-1030",
+      "nu-3254",
+      "nu-2321",
+      "nu-2173",
+      "nu-753",
+      "nu-755",
+      "nu-808",
+      "nu-627"
+    ],
+    "csv/203-csv/693.csv": [
+      "nu-1668",
+      "nu-1582",
+      "nu-994",
+      "nu-2660",
+      "nu-1966",
+      "nu-673",
+      "nu-1681",
+      "nu-3415"
+    ],
+    "csv/204-csv/719.csv": [
+      "nu-3656",
+      "nu-2932",
+      "nu-1515",
+      "nu-3995",
+      "nu-3117",
+      "nu-3581",
+      "nu-4129",
+      "nu-1240"
+    ],
+    "csv/204-csv/904.csv": [
+      "nu-2081",
+      "nu-3220",
+      "nu-1258",
+      "nu-3399",
+      "nu-3569",
+      "nu-4310",
+      "nu-1331",
+      "nu-812"
+    ],
+    "csv/203-csv/463.csv": [
+      "nu-1747",
+      "nu-4208",
+      "nu-2068",
+      "nu-6",
+      "nu-329",
+      "nu-1496",
+      "nu-4032",
+      "nu-2157"
+    ],
+    "csv/203-csv/852.csv": [
+      "nu-2283",
+      "nu-3787",
+      "nu-619",
+      "nu-175",
+      "nu-3555",
+      "nu-2952",
+      "nu-3299",
+      "nu-2108"
+    ],
+    "csv/203-csv/335.csv": [
+      "nu-3898",
+      "nu-298",
+      "nu-240",
+      "nu-2548",
+      "nu-4235",
+      "nu-405",
+      "nu-1279",
+      "nu-1603"
+    ],
+    "csv/203-csv/286.csv": [
+      "nu-2349",
+      "nu-756",
+      "nu-1641",
+      "nu-1094",
+      "nu-1383",
+      "nu-1402",
+      "nu-967",
+      "nu-3527"
+    ],
+    "csv/204-csv/149.csv": [
+      "nu-2122",
+      "nu-1",
+      "nu-2348",
+      "nu-3640",
+      "nu-1110",
+      "nu-1578",
+      "nu-2852",
+      "nu-565"
+    ]
+  },
+  "examples": [
+    {
+      "id": "nu-1405",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "which runner earned the top spot?",
+      "answers": [
+        "Adam Kszczot"
+      ]
+    },
+    {
+      "id": "nu-3186",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "who is ranked directly before jeff lastennet?",
+      "answers": [
+        "Adam Kszczot"
+      ]
+    },
+    {
+      "id": "nu-3591",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "whose name is listed after joni jaako?",
+      "answers": [
+        "Robin Schembera"
+      ]
+    },
+    {
+      "id": "nu-1970",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "what country's athlete finished in first?",
+      "answers": [
+        "Poland"
+      ]
+    },
+    {
+      "id": "nu-640",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "which country's athlete finished higher: france or italy?",
+      "answers": [
+        "France"
+      ]
+    },
+    {
+      "id": "nu-3464",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "how many runners finished with a time below 1:50:00?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "nu-1284",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "how many points are between mario scapini and oleh kayafa?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-2162",
+      "table_id": "csv/204-csv/304.csv",
+      "question": "who achieved his personal best?",
+      "answers": [
+        "Mario Scapini"
+      ]
+    },
+    {
+      "id": "nu-4161",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "what are the total number of times the new york giants is listed as the winner?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "nu-1478",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "what is the number of times a game went into overtime between the eagles and giants?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-3585",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "what is the most points won by in overtime?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-440",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "what was the next location after the lincoln financial field in 2009?",
+      "answers": [
+        "Giants Stadium"
+      ]
+    },
+    {
+      "id": "nu-4177",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "who was the only winner in the year 2000?",
+      "answers": [
+        "New York Giants"
+      ]
+    },
+    {
+      "id": "nu-1715",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "who was the only team to win in 2009?",
+      "answers": [
+        "Philadelphia Eagles"
+      ]
+    },
+    {
+      "id": "nu-3963",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "was the winning score in october of 2002 above or below 20?",
+      "answers": [
+        "below"
+      ]
+    },
+    {
+      "id": "nu-3137",
+      "table_id": "csv/204-csv/393.csv",
+      "question": "who is the first team listed under the loser column?",
+      "answers": [
+        "Philadelphia Eagles"
+      ]
+    },
+    {
+      "id": "nu-2539",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "what is team penske's number of wins between april 8th to october 21st?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "nu-2874",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "what is the number of winning driver's that represented the u.s.?",
+      "answers": [
+        "15"
+      ]
+    },
+    {
+      "id": "nu-160",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "how many races took place after august?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-2827",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "how long after the \"vavoline grand prix of detroit\" did michael andretti win again?",
+      "answers": [
+        "7 days"
+      ]
+    },
+    {
+      "id": "nu-3283",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "which team finished on top at the \"autoworks 200\" on april 8th?",
+      "answers": [
+        "Team Penske"
+      ]
+    },
+    {
+      "id": "nu-2892",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "in its/their season, which team or teams had the most wins?",
+      "answers": [
+        "Galles-Kraco Racing"
+      ]
+    },
+    {
+      "id": "nu-1123",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "which team won the most?",
+      "answers": [
+        "Galles-Kraco Racing"
+      ]
+    },
+    {
+      "id": "nu-192",
+      "table_id": "csv/203-csv/181.csv",
+      "question": "which team(s)did not win more than once?",
+      "answers": [
+        "Doug Shierson Racing"
+      ]
+    },
+    {
+      "id": "nu-3535",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "u2 and redbox both had releases in what year?",
+      "answers": [
+        "1985"
+      ]
+    },
+    {
+      "id": "nu-4022",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "what men without hats song/disc was released previous to gary numan's warriors?",
+      "answers": [
+        "The Safety Dance"
+      ]
+    },
+    {
+      "id": "nu-365",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "how long was the time between the release of guns n' roses songs \"sweet child o' mine\" and \"nightrain\"?",
+      "answers": [
+        "1 year"
+      ]
+    },
+    {
+      "id": "nu-969",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "what is the difference in years between paradise city and sweet child o' mine?",
+      "answers": [
+        "1 year"
+      ]
+    },
+    {
+      "id": "nu-4253",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "which gary newman disc was shaped like jet fighter? warriors or berserker?",
+      "answers": [
+        "Warriors"
+      ]
+    },
+    {
+      "id": "nu-228",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "what was released after paradise city?",
+      "answers": [
+        "Nightrain"
+      ]
+    },
+    {
+      "id": "nu-2986",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "when did devo first release \"beautiful world\"?",
+      "answers": [
+        "1981"
+      ]
+    },
+    {
+      "id": "nu-3907",
+      "table_id": "csv/203-csv/72.csv",
+      "question": "how many times is guns n' roses listed?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-1835",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "what is the highest chord?",
+      "answers": [
+        "CmM7"
+      ]
+    },
+    {
+      "id": "nu-3082",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "what is the number of chords between bm and em?",
+      "answers": [
+        "9"
+      ]
+    },
+    {
+      "id": "nu-136",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "the chords e minor major seventh and a minor major seventh have which note in common?",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "nu-311",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "is dm above or below am?",
+      "answers": [
+        "above"
+      ]
+    },
+    {
+      "id": "nu-568",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "how many chords are listed?",
+      "answers": [
+        "17"
+      ]
+    },
+    {
+      "id": "nu-4240",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "what is the last major seventh listed?",
+      "answers": [
+        "A♯"
+      ]
+    },
+    {
+      "id": "nu-3683",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "which is the only chord to use b sharp (b#)?",
+      "answers": [
+        "C♯mM7"
+      ]
+    },
+    {
+      "id": "nu-1065",
+      "table_id": "csv/204-csv/653.csv",
+      "question": "what is the total number of minor major seventh chords?",
+      "answers": [
+        "17"
+      ]
+    },
+    {
+      "id": "nu-2535",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "tell me the only team with a lola chassis.",
+      "answers": [
+        "Davis Racing"
+      ]
+    },
+    {
+      "id": "nu-205",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "what is the number of drives that della penna motorsports had?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-477",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "what is the only team that has lola t98/00?",
+      "answers": [
+        "Davis Racing"
+      ]
+    },
+    {
+      "id": "nu-1432",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "what driver is in the number one top position?",
+      "answers": [
+        "Alex Zanardi"
+      ]
+    },
+    {
+      "id": "nu-2301",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "how many teams raced on firestone tires?",
+      "answers": [
+        "11"
+      ]
+    },
+    {
+      "id": "nu-3794",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "what chassis do at least five of the cars have?",
+      "answers": [
+        "Reynard 98i"
+      ]
+    },
+    {
+      "id": "nu-645",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "how many u.s. drivers raced?",
+      "answers": [
+        "11"
+      ]
+    },
+    {
+      "id": "nu-1980",
+      "table_id": "csv/204-csv/531.csv",
+      "question": "which team is blundell from, pacwest or project indy?",
+      "answers": [
+        "PacWest"
+      ]
+    },
+    {
+      "id": "nu-1442",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "how many consecutive wins did the michigan wolverines accumulate in the 1964 season?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "nu-2799",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "how many games did michigan play before their first game that ended in a tie?",
+      "answers": [
+        "25"
+      ]
+    },
+    {
+      "id": "nu-970",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "how many games were decided by only one goal?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-3900",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "how many games did they lose but by less than 3 goals?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-1942",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "what was the only year that the michigan wolverines won the ncaa men's ice hockey tournament.",
+      "answers": [
+        "1964"
+      ]
+    },
+    {
+      "id": "nu-2963",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "in how many games did michigan's opponent score at least five points?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-964",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "what was the total number of wins for the wolverines that season?",
+      "answers": [
+        "24"
+      ]
+    },
+    {
+      "id": "nu-689",
+      "table_id": "csv/204-csv/367.csv",
+      "question": "which game in the ncaa tournament did the wolverines win by a larger margin?",
+      "answers": [
+        "March 21, 1964",
+        "Denver"
+      ]
+    },
+    {
+      "id": "nu-1592",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "which school has the lowest student/teacher ratio?",
+      "answers": [
+        "Christ Lutheran School"
+      ]
+    },
+    {
+      "id": "nu-3746",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "does st helen elementary school have a larger student/teacher ratio than good shepherd early childhood?",
+      "answers": [
+        "no"
+      ]
+    },
+    {
+      "id": "nu-2735",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "which school has a total of 117 students?",
+      "answers": [
+        "Grace Christian School"
+      ]
+    },
+    {
+      "id": "nu-2791",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "how many full time teachers are employed at the private school that enrolls the largest number of students, regardless of the grades offered?",
+      "answers": [
+        "37"
+      ]
+    },
+    {
+      "id": "nu-3617",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "how many schools offer pk?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "nu-571",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "what is the total number of private schools in saginaw that offer classes from kindergarten to high school graduation?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "nu-4304",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "does st.thomas aquinas elementary have more or less grades than sheridan road elementary school?",
+      "answers": [
+        "Less"
+      ]
+    },
+    {
+      "id": "nu-1479",
+      "table_id": "csv/203-csv/845.csv",
+      "question": "which school, christ lutheran school or grace christian school, has more students in k-12?",
+      "answers": [
+        "Grace Christian School"
+      ]
+    },
+    {
+      "id": "nu-2737",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "only one country has earned more gold medals than the united states. name it.",
+      "answers": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "nu-92",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "did brazil and the united states have the highest gold count?",
+      "answers": [
+        "Yes"
+      ]
+    },
+    {
+      "id": "nu-1756",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "how many countries received at least one gold medal?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-3002",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "the us and china are tied in total medal count. which country has more silver medals, the us or china?",
+      "answers": [
+        "China"
+      ]
+    },
+    {
+      "id": "nu-2621",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "how long by the number of rankings is the table?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "nu-3801",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "what is the number of countries that won only one medal?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-1723",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "how many total gold medals were awarded?",
+      "answers": [
+        "34"
+      ]
+    },
+    {
+      "id": "nu-3667",
+      "table_id": "csv/204-csv/509.csv",
+      "question": "which country won the largest amount of metals?",
+      "answers": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "nu-1486",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "how many episodes aired before 1998?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "nu-1694",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "who directed the first episode?",
+      "answers": [
+        "Frank W. Smith"
+      ]
+    },
+    {
+      "id": "nu-917",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "how many episodes in series 10 did fran carroll write?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "nu-4273",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "on what date did the last episode in series 10 originally air?",
+      "answers": [
+        "February 22, 1998 (1998-02-22)"
+      ]
+    },
+    {
+      "id": "nu-2833",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "can you list each of the writer's last names in alphabetical order?",
+      "answers": [
+        "Carroll",
+        "Humphries",
+        "McKay",
+        "Sharkey"
+      ]
+    },
+    {
+      "id": "nu-3019",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "which director worked on the most episodes?",
+      "answers": [
+        "John Reardon"
+      ]
+    },
+    {
+      "id": "nu-2616",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "how many episodes aired before the one on november 9, 1997?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-4049",
+      "table_id": "csv/204-csv/233.csv",
+      "question": "neil mckay wrote the episode on november 16. who wrote the previous one?",
+      "answers": [
+        "Fran Carroll"
+      ]
+    },
+    {
+      "id": "nu-3931",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "whats are the only jokey names that are in blue words on the list?",
+      "answers": [
+        "Stan Mellor",
+        "Mr Brough Scott",
+        "Beltrán Osorio",
+        "Tommy Carberry",
+        "Pat Taaffe"
+      ]
+    },
+    {
+      "id": "nu-3408",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "what was the difference in age between barleycroft and leedsy?",
+      "answers": [
+        "3 years"
+      ]
+    },
+    {
+      "id": "nu-2738",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "jeff king's ride was not time but what name?",
+      "answers": [
+        "Rondetto"
+      ]
+    },
+    {
+      "id": "nu-4088",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "how many more competitors fell than refused?",
+      "answers": [
+        "11"
+      ]
+    },
+    {
+      "id": "nu-1801",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "what jockey's name is next to rondetto?",
+      "answers": [
+        "Jeff King"
+      ]
+    },
+    {
+      "id": "nu-1291",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "how many non-finishers have a handicap larger than 10?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-2930",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "how many jockey names are on the list?",
+      "answers": [
+        "33"
+      ]
+    },
+    {
+      "id": "nu-424",
+      "table_id": "csv/204-csv/856.csv",
+      "question": "how many non-finishing horses fell?",
+      "answers": [
+        "15"
+      ]
+    },
+    {
+      "id": "nu-15",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "what was the total number of points scored by the tide in the last 3 games combined.",
+      "answers": [
+        "68"
+      ]
+    },
+    {
+      "id": "nu-2475",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "total number of games played",
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "id": "nu-487",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "how many wins did the tide have by 7 points.",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-388",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "how many games where there at least 70,000 people in attendance for the 1994 alabama crimson tide football team?",
+      "answers": [
+        "11"
+      ]
+    },
+    {
+      "id": "nu-2759",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "which stadium had the highest attendance?",
+      "answers": [
+        "Neyland Stadium"
+      ]
+    },
+    {
+      "id": "nu-3813",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "how many games where won with a score of below 20 for the 1994 alabama crimson tide football team?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-1267",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "what was the last game of the season?",
+      "answers": [
+        "January 2, 1995"
+      ]
+    },
+    {
+      "id": "nu-3379",
+      "table_id": "csv/203-csv/62.csv",
+      "question": "how many total wins did the 1994 alabama crimson tide football team have?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "nu-235",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "which year did they win more conference games, 1917-18 or 1915-16?",
+      "answers": [
+        "1915-16"
+      ]
+    },
+    {
+      "id": "nu-2667",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "which season ended in the same place as 1916-17?",
+      "answers": [
+        "1914-15"
+      ]
+    },
+    {
+      "id": "nu-498",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "how many seasons did they lose no more than 3 conference games?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-3446",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "what was the only season that he had a perfect conference record?",
+      "answers": [
+        "1914-15"
+      ]
+    },
+    {
+      "id": "nu-3796",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "how many seasons did they win at least 10 games?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-4119",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "how many times did he place not in the top 3?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-513",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "how many consecutive years did illinois place in the top 5 between 1912 and 1920?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "nu-33",
+      "table_id": "csv/204-csv/640.csv",
+      "question": "which year did illinois not have any losses during the conference?",
+      "answers": [
+        "1914-15"
+      ]
+    },
+    {
+      "id": "nu-2160",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "how many zipcodes does sheridan have?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-1895",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "how many counties does schuyler belong to?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-2565",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "what place is in elk county, sackett or saegertown?",
+      "answers": [
+        "Sackett"
+      ]
+    },
+    {
+      "id": "nu-1140",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "does sabinsville have the same number of counties as sabula?",
+      "answers": [
+        "yes"
+      ]
+    },
+    {
+      "id": "nu-1627",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "what is the name of the last place on the table?",
+      "answers": [
+        "Sizerville"
+      ]
+    },
+    {
+      "id": "nu-4068",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "what counties are each scott townships located in?",
+      "answers": [
+        "Allegheny County",
+        "Columbia County",
+        "Lackawanna County",
+        "Lawrence County",
+        "Wayne County"
+      ]
+    },
+    {
+      "id": "nu-1873",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "how many places are listed after sixtieth street?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "nu-208",
+      "table_id": "csv/203-csv/443.csv",
+      "question": "what is the number of counties in saegertown, pennsylvania?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "nu-217",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "which year had the most titles?",
+      "answers": [
+        "2011"
+      ]
+    },
+    {
+      "id": "nu-3554",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "how many times is herself listed under the role column?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "nu-2262",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "which tv show has the most episodes?",
+      "answers": [
+        "Sister, Sister"
+      ]
+    },
+    {
+      "id": "nu-1281",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "how long has tamera mowry been doing television?",
+      "answers": [
+        "23 years"
+      ]
+    },
+    {
+      "id": "nu-1797",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "in how many tv shows tamera mowry appeared in more than 1 episode?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "nu-3293",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "how many episodes of sister, sister has she been in?",
+      "answers": [
+        "119"
+      ]
+    },
+    {
+      "id": "nu-3776",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "what show was she in that she had the most episodes?",
+      "answers": [
+        "Sister, Sister"
+      ]
+    },
+    {
+      "id": "nu-934",
+      "table_id": "csv/203-csv/785.csv",
+      "question": "what is the name of the last title?",
+      "answers": [
+        "Melissa and Joey"
+      ]
+    },
+    {
+      "id": "nu-1089",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "which kit manufacturer came next after umbro?",
+      "answers": [
+        "Henson"
+      ]
+    },
+    {
+      "id": "nu-1804",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "last year to not have a back sponsor?",
+      "answers": [
+        "2008"
+      ]
+    },
+    {
+      "id": "nu-3317",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "total number of sponsors?",
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "id": "nu-8",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "what time period had no shirt sponsor?",
+      "answers": [
+        "1982-1985"
+      ]
+    },
+    {
+      "id": "nu-339",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "during what time period was there no shirt sponsers?",
+      "answers": [
+        "1982-1985"
+      ]
+    },
+    {
+      "id": "nu-1208",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "how long did psu technology group serve as back of shirt sponsor?",
+      "answers": [
+        "2 years"
+      ]
+    },
+    {
+      "id": "nu-3793",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "who was the kit manufacturer the most number of years?",
+      "answers": [
+        "Errea"
+      ]
+    },
+    {
+      "id": "nu-3811",
+      "table_id": "csv/203-csv/329.csv",
+      "question": "how many different kit manufacturers are listed?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "nu-1030",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "at most how many states have the democrats won?",
+      "answers": [
+        "23"
+      ]
+    },
+    {
+      "id": "nu-3254",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "when was the last election held in az?",
+      "answers": [
+        "2012"
+      ]
+    },
+    {
+      "id": "nu-2321",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "which senator has had the longest senatorial career?",
+      "answers": [
+        "Orrin Hatch"
+      ]
+    },
+    {
+      "id": "nu-2173",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "by what percentage did dianne feinstein beat elizabeth emken?",
+      "answers": [
+        "25"
+      ]
+    },
+    {
+      "id": "nu-753",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "in this race summary, which party has the most incumbents?",
+      "answers": [
+        "Democratic"
+      ]
+    },
+    {
+      "id": "nu-755",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "what is the percentage difference between the r and d candidates in ct?",
+      "answers": [
+        "11.7"
+      ]
+    },
+    {
+      "id": "nu-808",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "how many independent incumbents are on the list?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-627",
+      "table_id": "csv/204-csv/943.csv",
+      "question": "are there more male or female senators?",
+      "answers": [
+        "male"
+      ]
+    },
+    {
+      "id": "nu-1668",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "the number of women that completed the women's 5000 metres even in the 1997 world championships.",
+      "answers": [
+        "36"
+      ]
+    },
+    {
+      "id": "nu-1582",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "what is the name of the first athlete on this list?",
+      "answers": [
+        "Gabriela Szabo"
+      ]
+    },
+    {
+      "id": "nu-994",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "what country does li wei represent?",
+      "answers": [
+        "China"
+      ]
+    },
+    {
+      "id": "nu-2660",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "what were the number of times the usa were represented according to this list?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-1966",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "her time in the world championships in athletics 5000 metres led to first place in 1997",
+      "answers": [
+        "Gabriela Szabo"
+      ]
+    },
+    {
+      "id": "nu-673",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "who got 15th place?",
+      "answers": [
+        "Kate Anderson"
+      ]
+    },
+    {
+      "id": "nu-1681",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "what were the total number of athletes that represented japan according to this list?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-3415",
+      "table_id": "csv/203-csv/693.csv",
+      "question": "what country had the most amount of people in the top 10? (use abbreviation)",
+      "answers": [
+        "CHN"
+      ]
+    },
+    {
+      "id": "nu-3656",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "which year was the only draw?",
+      "answers": [
+        "1988"
+      ]
+    },
+    {
+      "id": "nu-2932",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "how long did the rivalry go on before india won?",
+      "answers": [
+        "8 years"
+      ]
+    },
+    {
+      "id": "nu-1515",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "how many matches were played in the 1990's?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-3995",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "which game was the closest: 1978 or 1998?",
+      "answers": [
+        "1998"
+      ]
+    },
+    {
+      "id": "nu-3117",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "what year had 3 more matches than the previous year?",
+      "answers": [
+        "1986"
+      ]
+    },
+    {
+      "id": "nu-3581",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "what is the largest number of consecutive wins for pakistan?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-4129",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "what year was the only time india has won in the rivalry?",
+      "answers": [
+        "1986"
+      ]
+    },
+    {
+      "id": "nu-1240",
+      "table_id": "csv/204-csv/719.csv",
+      "question": "how many games had a combined score result of more than 4?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-2081",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "how many consecutive losses are listed",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "nu-3220",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "how many consecutive losses did hati have?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "nu-1258",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "how many games did hati lose between january 2013 and december 2013?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "nu-3399",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "the next european team haiti played after spain on june 8, 2013 was which team?",
+      "answers": [
+        "Italy"
+      ]
+    },
+    {
+      "id": "nu-3569",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "what is the date of the first game listed?",
+      "answers": [
+        "January 19, 2013"
+      ]
+    },
+    {
+      "id": "nu-4310",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "who did this team play in the last game of this season?",
+      "answers": [
+        "Kosovo"
+      ]
+    },
+    {
+      "id": "nu-1331",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "which opponent resulted in a score of only 0-0?",
+      "answers": [
+        "Kosovo"
+      ]
+    },
+    {
+      "id": "nu-812",
+      "table_id": "csv/204-csv/904.csv",
+      "question": "did chile beat haiti by more or less than the margin by which haiti beat trinidad and tobago?",
+      "answers": [
+        "more"
+      ]
+    },
+    {
+      "id": "nu-1747",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "how many films were nominated for an award.",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-4208",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "name a year in which no films are listed in the table.",
+      "answers": [
+        "2007"
+      ]
+    },
+    {
+      "id": "nu-2068",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "was she nominated for awards for the film alemari or addhuri?",
+      "answers": [
+        "Addhuri"
+      ]
+    },
+    {
+      "id": "nu-6",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "what is the total number of films with the language of kannada listed?",
+      "answers": [
+        "15"
+      ]
+    },
+    {
+      "id": "nu-329",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "what was the first movie that won the filmfare award for best actress?",
+      "answers": [
+        "Moggina Manasu"
+      ]
+    },
+    {
+      "id": "nu-1496",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "how many movies were made in 2010?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-4032",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "what is the most number of films that radhika pandit has been in during one year?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-2157",
+      "table_id": "csv/203-csv/463.csv",
+      "question": "list a year when she was in at least two films.",
+      "answers": [
+        "2012"
+      ]
+    },
+    {
+      "id": "nu-2283",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "what is the difference in score of the first place team and the 3rd place team?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "nu-3787",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "which shooter scored the most 5 pointers?",
+      "answers": [
+        "Cyril Mackworth-Praed"
+      ]
+    },
+    {
+      "id": "nu-619",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "how many members were on each team?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "nu-175",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "what is the difference in points scored between norway and sweden?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-3555",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "what was the total score for team usa?",
+      "answers": [
+        "148"
+      ]
+    },
+    {
+      "id": "nu-2952",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "who is the top shooter listed?",
+      "answers": [
+        "Ole Lilloe-Olsen"
+      ]
+    },
+    {
+      "id": "nu-3299",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "which country had the top score in shooting in the 1924 summer olympics?",
+      "answers": [
+        "Norway (NOR)"
+      ]
+    },
+    {
+      "id": "nu-2108",
+      "table_id": "csv/203-csv/852.csv",
+      "question": "what was the number of points that einar liberg had in the 1924 summer olympic games?",
+      "answers": [
+        "42"
+      ]
+    },
+    {
+      "id": "nu-3898",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "what is the last stop on route 10?",
+      "answers": [
+        "Cataraqui Town Centre"
+      ]
+    },
+    {
+      "id": "nu-298",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "where does the bus stop after kingston centre on route 11?",
+      "answers": [
+        "Cataraqui Town Centre"
+      ]
+    },
+    {
+      "id": "nu-240",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "what is the name of the last destination listed on this chart?",
+      "answers": [
+        "Bus Terminal"
+      ]
+    },
+    {
+      "id": "nu-2548",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "what's the next destination after princess street?",
+      "answers": [
+        "Cataraqui Town Centre St. Lawrence College"
+      ]
+    },
+    {
+      "id": "nu-4235",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "how many destinations have the same frequency in minutes as princess street?",
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "id": "nu-405",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "how many times is the cataraqui town centre listed as a destination?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "nu-1279",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "how many are only available during peak hours?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "nu-1603",
+      "table_id": "csv/203-csv/335.csv",
+      "question": "where does route 6 first stop?",
+      "answers": [
+        "Cataraqui Town Centre"
+      ]
+    },
+    {
+      "id": "nu-2349",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "what yacht had the longest loa?",
+      "answers": [
+        "Nokia"
+      ]
+    },
+    {
+      "id": "nu-756",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "which country placed the most yachts in the line honours results?",
+      "answers": [
+        "NSW"
+      ]
+    },
+    {
+      "id": "nu-1641",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "what is the total number of yachts on the list whose names start with an a?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-1094",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "how many yachts took at least 3 days to complete the race?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "nu-1383",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "how many yachts had an loa of at most 18 metres?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "nu-1402",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "what yacht type placed in last place?",
+      "answers": [
+        "Hick 35"
+      ]
+    },
+    {
+      "id": "nu-967",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "what are the names of the top five yachts, arranged in alphabetical order?",
+      "answers": [
+        "Ausmaid",
+        "Brindabella",
+        "Nokia",
+        "Ragamuffin",
+        "Sayonara"
+      ]
+    },
+    {
+      "id": "nu-3527",
+      "table_id": "csv/203-csv/286.csv",
+      "question": "which yacht had the least loa?",
+      "answers": [
+        "AFR Midnight Rambler"
+      ]
+    },
+    {
+      "id": "nu-2122",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "what is the total numbers of losses not including direct war losses?",
+      "answers": [
+        "2,227,000"
+      ]
+    },
+    {
+      "id": "nu-1",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "how many people were murdered in 1940/41?",
+      "answers": [
+        "100,000"
+      ]
+    },
+    {
+      "id": "nu-2348",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "during what year was the largest number of deaths recorded for ethnic poles outside of prisons & camps?",
+      "answers": [
+        "1943/44"
+      ]
+    },
+    {
+      "id": "nu-3640",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "what is the total number of deaths outside of prisons and camps?",
+      "answers": [
+        "473,000"
+      ]
+    },
+    {
+      "id": "nu-1110",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "which year has the most deaths outside of prisons & camps?",
+      "answers": [
+        "1943/44"
+      ]
+    },
+    {
+      "id": "nu-1578",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "in what years were the total deaths more than in 1940/41 but less than in 1939/40?",
+      "answers": [
+        "1941/42"
+      ]
+    },
+    {
+      "id": "nu-2852",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "are more losses because of death ins in prisons & camps or deaths outside of prisons & camps?",
+      "answers": [
+        "Deaths In Prisons & Camps"
+      ]
+    },
+    {
+      "id": "nu-565",
+      "table_id": "csv/204-csv/149.csv",
+      "question": "what's the number of deaths in prisons & camps that happened in 1941/42?",
+      "answers": [
+        "220,000"
+      ]
+    }
+  ]
+}

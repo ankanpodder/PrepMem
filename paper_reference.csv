@@ -1,0 +1,11 @@
+# Accuracy (in %) reported in the AutoPrep paper (Fan et al., PVLDB 18(10), 2025), NL2SQL + AutoPrep; source = table number. Lines starting with # are ignored.
+model,dataset,accuracy,source
+DeepSeek-V2.5,wtq,66.09,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+DeepSeek-V2.5,tabfact,87.85,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+GPT-3.5,wtq,64.75,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+GPT-3.5,tabfact,84.19,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Llama-3.1-70B,wtq,63.72,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Llama-3.1-70B,tabfact,85.72,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Qwen2.5-72B,wtq,68.72,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+Qwen2.5-72B,tabfact,85.33,"AutoPrep paper, Table 3 (NL2SQL + AutoPrep)"
+DeepSeek-V2.5,tablebench,50.10,"AutoPrep paper, Table 5"

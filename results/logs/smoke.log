@@ -1,0 +1,20 @@
+[1/6] model=qwen3.5:9b dataset=wtq conditions=none,prepmem -> /content/drive/MyDrive/prepmem_work/results_smoke/wtq__qwen3.5-9b
+[1/6] done: 8 new result lines, 2 tables x <= 2 q (min_q 8), 60s
+[2/6] model=qwen3.5:9b dataset=tabfact conditions=none,prepmem -> /content/drive/MyDrive/prepmem_work/results_smoke/tabfact__qwen3.5-9b
+[2/6] done: 8 new result lines, 2 tables x <= 2 q (min_q 8), 53s
+[3/6] model=qwen3.5:9b dataset=tablebench conditions=none,prepmem -> /content/drive/MyDrive/prepmem_work/results_smoke/tablebench__qwen3.5-9b
+[3/6] done: 6 new result lines, 2 tables x <= 2 q (min_q 1), 24s
+[4/6] model=gemma4:12b dataset=wtq conditions=none,prepmem -> /content/drive/MyDrive/prepmem_work/results_smoke/wtq__gemma4-12b
+[4/6] done: 8 new result lines, 2 tables x <= 2 q (min_q 8), 75s
+[5/6] model=gemma4:12b dataset=tabfact conditions=none,prepmem -> /content/drive/MyDrive/prepmem_work/results_smoke/tabfact__gemma4-12b
+[5/6] done: 8 new result lines, 2 tables x <= 2 q (min_q 8), 58s
+[6/6] model=gemma4:12b dataset=tablebench conditions=none,prepmem -> /content/drive/MyDrive/prepmem_work/results_smoke/tablebench__gemma4-12b
+[6/6] done: 6 new result lines, 2 tables x <= 2 q (min_q 1), 35s
+matrix finished in 306s (6 runs)
+report: /content/drive/MyDrive/prepmem_work/results_smoke/wtq__qwen3.5-9b/report/summary.md
+report: /content/drive/MyDrive/prepmem_work/results_smoke/tabfact__qwen3.5-9b/report/summary.md
+report: /content/drive/MyDrive/prepmem_work/results_smoke/tablebench__qwen3.5-9b/report/summary.md
+report: /content/drive/MyDrive/prepmem_work/results_smoke/wtq__gemma4-12b/report/summary.md
+report: /content/drive/MyDrive/prepmem_work/results_smoke/tabfact__gemma4-12b/report/summary.md
+report: /content/drive/MyDrive/prepmem_work/results_smoke/tablebench__gemma4-12b/report/summary.md
+summary: /content/drive/MyDrive/prepmem_work/results_smoke/summary_all.md (6 run folders)

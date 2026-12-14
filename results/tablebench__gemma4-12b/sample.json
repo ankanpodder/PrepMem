@@ -1,0 +1,5194 @@
+{
+  "n_tables": 379,
+  "n_questions": 492,
+  "tables": {
+    "tb_b0fa77fcc83d3073": [
+      "78ccc4fb07ce60975392c8b42aa454ea"
+    ],
+    "tb_ec7ac2abd9e75fa6": [
+      "cf9dd52a762be9733bb8d507360547ed"
+    ],
+    "tb_4b558d6c92d95afe": [
+      "8d8faa04091d6652a0503ea81462de9f"
+    ],
+    "tb_dc96c8f5a78d6f93": [
+      "62a2796dac6e8c1bb660234c453b25bf"
+    ],
+    "tb_69a10ba506991341": [
+      "e9e9a6d74cf7166df1967b0f0a2980ae",
+      "15fc361cf762e783b8cb8befaff00759"
+    ],
+    "tb_e39f5444ba5fa7fa": [
+      "74a141ffb44ab78e143b3824b352eee2"
+    ],
+    "tb_e8ccf97668958175": [
+      "49910cb2c99744cb8fa61b9aa25b36ff"
+    ],
+    "tb_60c9d8b52d21637d": [
+      "8b247fcb51d1c607ea0ba29eecad1bd2"
+    ],
+    "tb_aa248b05b6bc625d": [
+      "9ab870fb9dbf99e35b45ed0809178a22"
+    ],
+    "tb_690255350495d75e": [
+      "394939e9fa1967642597a49620069b78"
+    ],
+    "tb_df093d555681f086": [
+      "0e1001d55ac9d8f38aa594007e13070e"
+    ],
+    "tb_5869812b83ce39a0": [
+      "539b17209d5b8f10a98c96fe1029c2dc"
+    ],
+    "tb_a210ea929ca819c1": [
+      "78f78dcbbb7c5ac9b2b220adaa1060d7"
+    ],
+    "tb_15410b786777e61d": [
+      "028ff73df51114e5b016e37593d548ad"
+    ],
+    "tb_ae09685223e5589e": [
+      "7b2b22eab80f669caa57a1b8887c6684"
+    ],
+    "tb_ef0836ec82b41e44": [
+      "eb0fb4b94b11893ab0deabdb1ea670e5"
+    ],
+    "tb_a0660c459bc531da": [
+      "a0d083844e9797e0e9f96920b57ce41d"
+    ],
+    "tb_5df9dec33bacd7fd": [
+      "4c147e78894f919ff89514f23c84bc12"
+    ],
+    "tb_88477d45f01ad0fa": [
+      "977fbcfd2756614b2cdb69c9f742d8bb"
+    ],
+    "tb_9225e7a5a94da041": [
+      "cf3ad747caa0247ad77c95ead07d364f",
+      "66ea61b936831554ebaa4423d2600550"
+    ],
+    "tb_c1de103d4e7b4c5a": [
+      "3e8c9ae6880c285746e8344707583b81"
+    ],
+    "tb_14f1064d8c256791": [
+      "c1657743b6eeb5b20e41af290a3dad55",
+      "c56b85419c6abec8753dcc96be88024f"
+    ],
+    "tb_394d3b3d8ac0efdf": [
+      "dd778956ba0b5266e7a32a45bf8ab123",
+      "01cc27d3caf4e8c915554b92786ff40f"
+    ],
+    "tb_b593743784d496b7": [
+      "4d999e44a25d4d802cbb0ea178c847fe"
+    ],
+    "tb_8f01237a32e63796": [
+      "79c7100e623e490d4aabd5361cd50c5b"
+    ],
+    "tb_e45f332ff49ab9a8": [
+      "10d49252c00b82016f0d0b8bfabae105"
+    ],
+    "tb_10b1886f198146a1": [
+      "c2f777e603e02e71156416f9065b55f5"
+    ],
+    "tb_fd244d567e4bfbcd": [
+      "e7b71d1c7427df2a8dd74f7b599ff66e"
+    ],
+    "tb_fbe689ddd69188ea": [
+      "29915db5c65f536063c9f0a89349a75b",
+      "641049a7c6d1991bcab451db8e49ac54",
+      "047443783007a597076b5c7abb63cd53"
+    ],
+    "tb_ea056b6eceb9bdcd": [
+      "223b47a687dda4049cbd996cc8e111be"
+    ],
+    "tb_de246dbc7ca97c90": [
+      "3df36d0c0c2a1cb5306ad1457893f64a"
+    ],
+    "tb_67bdba0e209548d7": [
+      "8784e31776b33c2a8c9988602a50dabc"
+    ],
+    "tb_9b97b67705282bc7": [
+      "ac040e9638b60682e8102d7bcfc4a8f7"
+    ],
+    "tb_adb216294ff5553f": [
+      "c77daa5488bbd256403af096bfea88b2",
+      "132684d63673e37ed6c5beabaa2d5a43"
+    ],
+    "tb_769c3a529cb967db": [
+      "8b3679190263b8ff21f47df999a55756"
+    ],
+    "tb_8dbd6a98ad577c5e": [
+      "0fcf648a69eb1c7ae276d17e9f65e1e3",
+      "39c3b24be6bcb3e279ecccea6b641efc"
+    ],
+    "tb_3c61c74641938ba0": [
+      "f3e8910d05ad5055c1c42a079952b8da"
+    ],
+    "tb_36bbe4a4432cd85f": [
+      "f7ca4efbf662c36e751424be8b2f4d1f"
+    ],
+    "tb_587a7d1ef7eb1d2f": [
+      "955db57fe1895a7e2d1e08c2105c8dc3"
+    ],
+    "tb_6650ac0c4d0e1354": [
+      "28bf1ccc00e7ac7016bde04933ece3e4"
+    ],
+    "tb_7990dd8f5002e8cb": [
+      "3c1bac47a547c64ecfe68424b779173c",
+      "9a6f45b58f3230e8a11f4f7cd5afa465"
+    ],
+    "tb_94faebc7380535ee": [
+      "cb37ba0ccd1bfa2a57cefa4cfdcb301b"
+    ],
+    "tb_8d8ca03fe790208e": [
+      "66ba5aa71ed35406e5bb3d31a2a25ef1"
+    ],
+    "tb_9c3be48702ca294e": [
+      "d35caf05d6485bf3aee4d01cd36bdc7b"
+    ],
+    "tb_f4a910eeab8b1b63": [
+      "b1750bbee8884677e5b289413c44f99a"
+    ],
+    "tb_95016c515ab683ce": [
+      "2a01a6240ddabb477a15919fcca82afb"
+    ],
+    "tb_4f1aa587ae92a15f": [
+      "8dcdb337eb9607dcb80c77dae5ac6e20"
+    ],
+    "tb_3e5b3edbe6d0d8f7": [
+      "8e90a54d425a61c7bb3cc66e5698edbf",
+      "c83997f5fbd697a85059649fdfb3293d"
+    ],
+    "tb_35dff2b9778deeab": [
+      "691ee4d04b744fd879670b1a0075aaf7"
+    ],
+    "tb_963ef8fd4218167c": [
+      "8d2c0f071a634bd6233252d4a2f97d91"
+    ],
+    "tb_30570a7797b4a792": [
+      "2ac96562739ccc785f8b1db7407a7a33",
+      "5329a545b17787e7625cddaa07da9250"
+    ],
+    "tb_1c2cf60741cb1fe1": [
+      "cb0e9191e00b1c14c4245fa8c0a04efd",
+      "63c61fb7e52dd5e27aa6907fa4ea0842"
+    ],
+    "tb_bbad81799598d7b2": [
+      "b60f42005fcd5f0e80b5e791178df802"
+    ],
+    "tb_555cec04da84f9e2": [
+      "9ea49f48f21f83149313285053b6621c"
+    ],
+    "tb_815e2e4981281a22": [
+      "04cf2b8af2cc55d95cbf6e7103be20ae"
+    ],
+    "tb_54b8fcec45450f1d": [
+      "4c01f2bd62606606466e3bb1cb304423"
+    ],
+    "tb_e316d489cfd9b6c2": [
+      "410a163d2c0672ff88d17cab3cecc0c6"
+    ],
+    "tb_0a5ed4b500a992c9": [
+      "2d94c83349915e453b125fdda0e30f95"
+    ],
+    "tb_59bff8163b474ed1": [
+      "8b7282ee8b62b7081c34cb52912ccc40"
+    ],
+    "tb_5382f3dfeab6fbae": [
+      "ac1fbe1cc94212fe0b0a9a61a13b402b",
+      "2cc3663accdc89ab60ba15c630072e4b"
+    ],
+    "tb_4046a1a61356004d": [
+      "51dbc10938c42844de86defc6426167b"
+    ],
+    "tb_2d7c1bd412f8abf2": [
+      "2f5bd1470c21eed07d5d123b6aaa1c04"
+    ],
+    "tb_810b50226ca628de": [
+      "7905cb93ae282659886179a302c00327"
+    ],
+    "tb_bb7b73e765015c67": [
+      "17df1b57444c60eb8a376c944f8078d4"
+    ],
+    "tb_3668e3f0c6f80715": [
+      "ad438599cf57eaaf24c1206bbeffe88d"
+    ],
+    "tb_ebf7d9b4fb8712fb": [
+      "b6ce5ae3244350599a7403a76a1f1c69"
+    ],
+    "tb_9c917c5cac652a95": [
+      "1882bbbc5b4f7879c02b463929d39f67"
+    ],
+    "tb_dbc6cc9610fe5e2a": [
+      "ebcf933b385594298b3d52a00d7d9682"
+    ],
+    "tb_f32994f41af111e2": [
+      "f523566ee3da17b344ecfb521835f84e"
+    ],
+    "tb_70741f9506d50e91": [
+      "29ba53ce7ca43a979263ed36798f62a3"
+    ],
+    "tb_3b785209eb563a9d": [
+      "75ce633da5e63347890c7d60258d77f9",
+      "8869ae21589a1ab50a40faf5d85d8eaf",
+      "8457a2596ff2fb1b1085ec7b439e3368"
+    ],
+    "tb_01ab9f62749fefcc": [
+      "0024501faeb895ca098242a0af2f822a"
+    ],
+    "tb_47a310c1d258b6d0": [
+      "44c97ca5774b136c1cc34aa547a5c2d3"
+    ],
+    "tb_ed73583acf4fc479": [
+      "07561345f16f0a0105f6c35245a33753"
+    ],
+    "tb_3179480adc8df482": [
+      "910bce6a7c6d7346fb3efa20a9469d9f"
+    ],
+    "tb_3cc7e74fdd488d5d": [
+      "7bec36f08c73ba8d7e122f15b4736e19"
+    ],
+    "tb_c715a36fb239cc30": [
+      "9a37bff1bac90eb54cc51e99d4abef15"
+    ],
+    "tb_bd241dd2fe3fd07e": [
+      "6bf0106b75631feb6f504e4d48bb895c"
+    ],
+    "tb_1dee2044fa43aaf5": [
+      "3e5bae52d54ea5a02750c0f0bb794736",
+      "f23997671da61c46c93fdc184c8f06ef"
+    ],
+    "tb_8166132dd24251ef": [
+      "5a02841251e9fe91955487687283aa3d"
+    ],
+    "tb_be638572ed18cea3": [
+      "1c2ac440f5591f15c8ff60fe1644335a"
+    ],
+    "tb_865fc0fa0061bd7c": [
+      "19f5fcd6b29df032293fab57a9cd5e91"
+    ],
+    "tb_49e696be6db0f822": [
+      "0c5e7d0d8e33e31f3e80aab314ef8c61"
+    ],
+    "tb_09b7dee9c274491e": [
+      "0cb2dc3734b6343b4e1c97761f1fbb03",
+      "4f0c48014d19beeb80048111efe5b532"
+    ],
+    "tb_3b4621d2ca126272": [
+      "bcce72975b979209353351c9d034d32c"
+    ],
+    "tb_855d2d087500df81": [
+      "5c2f583f71d78d31ef4fca4f4f3e084f"
+    ],
+    "tb_46479b1770fabcb5": [
+      "234c6edbcd38217533fb4463d944bf90"
+    ],
+    "tb_ef7b38cd9a3b63e8": [
+      "7fe4b8c7bbb482bd28dc3cf9a6f7e023"
+    ],
+    "tb_bece89491fa60bd2": [
+      "5e944dc7f377ad045ac3d686bda63f5a",
+      "bfd01fc5df36aeb446fb12aca8470a6b",
+      "ffe5d38c4973ddc4bd3ca6d9c2d34406"
+    ],
+    "tb_1518ace336320f6f": [
+      "db5d51a82497e56cdd5c4b55ba02f07b"
+    ],
+    "tb_ab9684a96c6a44e8": [
+      "72b56e932806834c1fa4b6e1287b7997"
+    ],
+    "tb_a26d8a1cf01b4960": [
+      "2438086f1b3d0cb3f63d46f4c9eb8dbf"
+    ],
+    "tb_58f33115e2ec992f": [
+      "9280930f516f9e7e740df6336b2c327a"
+    ],
+    "tb_4004f37106a5a8b5": [
+      "56fb46be47a462ccb8af7c501404ce76"
+    ],
+    "tb_8133fbf2a9191a68": [
+      "85e54c4224379fa75e8bb916f8014b3c"
+    ],
+    "tb_0128ee7c21a4044d": [
+      "07e3784215d49f389b838de4b2f8ff08"
+    ],
+    "tb_dba35b42adb769cc": [
+      "0e6bfa743fe904ddbfc8db43b39bfb3d"
+    ],
+    "tb_4221b06c207ce829": [
+      "b9c6c463d0a104019f3bd66c71816c25"
+    ],
+    "tb_824e61191cc74539": [
+      "b6219d257925aa2abc3e4511e5a2ac16"
+    ],
+    "tb_3c5b2b08ea780a3d": [
+      "b4f1cccbee7620602901988934f47abf"
+    ],
+    "tb_3703ce4f9113087d": [
+      "3d4ce757ccae9604c0351525427960e7",
+      "3f1070733ba468d9d2a85dda55be4829"
+    ],
+    "tb_136bfbb3b12d2c43": [
+      "6f65e885bfa8dc52b0cd93679c9acca7"
+    ],
+    "tb_ff39426028765b48": [
+      "ca00171fdb93e37efc302c26a7d0ec28"
+    ],
+    "tb_b81ca1ab994d30fc": [
+      "a91f81d1472de78a9c78cef99cf9e92c"
+    ],
+    "tb_4a81d96e828f7ffc": [
+      "a44c1a6d08cd0dac4f0d91df912f222c"
+    ],
+    "tb_a12adbe85d87a286": [
+      "ddd1519eb6a5c5ff75883d73e61f6704"
+    ],
+    "tb_cf3ff20f4de2b1f1": [
+      "9ecabd8f7a2216e40154f32530e59947"
+    ],
+    "tb_862e355b00bc71ad": [
+      "cc21a2e2ee8475bf4f2f7e6bc0021832"
+    ],
+    "tb_6981c8ee136ccf46": [
+      "df326b71a2a4177210d685c8bbd6cbf2"
+    ],
+    "tb_76bcc6b670bc8093": [
+      "be9cbb9a182bb4bf349e35b9d80a915c"
+    ],
+    "tb_ef16288f50ef1d17": [
+      "d462f4647ce89a206cfe3e7ecba1b28c"
+    ],
+    "tb_0228764e2e8d9d95": [
+      "f98c79fd3e60a413ecc94008e44c91b3"
+    ],
+    "tb_af672d745dd166f8": [
+      "839734f9a3d8150f3099c50c3280af75"
+    ],
+    "tb_fe8bb0cbdcc7bfc0": [
+      "ab5b14ac51dd877306340414b4b6f096",
+      "70d9755a3802ad91ea099532f8465915",
+      "6861b3d742e8183a3955590530e6c805"
+    ],
+    "tb_a91d2c8943e6e5b4": [
+      "0de7c3849d42dbb530462d3c2d393334"
+    ],
+    "tb_667356f1769ae1d5": [
+      "86e19cb374ce7c6940e9a9d467303067"
+    ],
+    "tb_54398f6fe307cbb1": [
+      "86f27f6eb9945a8e587457aca56b0309"
+    ],
+    "tb_337d1490e9c13724": [
+      "3e1a5d8854ccc78754eb3badc950a684"
+    ],
+    "tb_ab17f0a087cdc1e7": [
+      "4b4ff8f17963fa7ba3edd5cae2c32abb",
+      "03ef349b3920a798e7c9e3b44589d702"
+    ],
+    "tb_3667afe6ad1bb60d": [
+      "50a1c817a7b50bcd7d9972f1f2ddeff9"
+    ],
+    "tb_5854acfa5f80e0ce": [
+      "b32c2c1e4f5251447219723a5e32228a",
+      "aec52e6703eb3d70fd4ff9a2e54cbd0b",
+      "1274eebbc02e9c74547f94c43fbd5cdb"
+    ],
+    "tb_b4626d4e59bef15d": [
+      "426ece7cddb74096a231a636656e3cd3",
+      "2db548f48fdb4c88e453aa5013ee9448"
+    ],
+    "tb_898185e94137c12a": [
+      "8bdc298597130f0f71bea7bde0c671d2",
+      "afa6ff00100fcbf8556766a96d5e12f7",
+      "f05eecdcb6b316d67cfcdee33a48b838"
+    ],
+    "tb_f2c5d71a79db7714": [
+      "fbd83f8dbf53095ebbddef8abd5e4497",
+      "5eb7d24afce65f474b46fe270f680c2e"
+    ],
+    "tb_6e2cae0572b7b807": [
+      "d277ebc4a7a4c1aec7fd73a98ae56d13"
+    ],
+    "tb_5ab9d9ed96bebf37": [
+      "50e30b3aec81d556db90cb2055da773b"
+    ],
+    "tb_0fbfbe8d6f37d8cd": [
+      "b19bad70a2dd3e356e8c6d038fa2bfd3"
+    ],
+    "tb_6704f7f6fc17e72a": [
+      "cf0df05f56fcaf06eb9a85d57a062ff9"
+    ],
+    "tb_4df452402e00f225": [
+      "cbcc7b1e8b1ce02508f3c40557e13e0c",
+      "3642133c0b09a25ffa48bd6356c3a58d"
+    ],
+    "tb_4a4f2d2292a7cf81": [
+      "c8223578cf6dbfd367df3afbb270a180"
+    ],
+    "tb_ad16405497be5071": [
+      "21ed2d8a7cbb07a4ae880fc3fdbe5cbb"
+    ],
+    "tb_d732a0fb14bb8752": [
+      "a391095376b9b00a461c12b58b5cf94b"
+    ],
+    "tb_c00b213c32ba57b8": [
+      "682533d22442892ff958f52e5523cead",
+      "3f6993cc9f6540e04eaba1d69d6d69b6",
+      "8342f8f88ce2399ca4bc693cecf7efb4"
+    ],
+    "tb_537d21047fb89635": [
+      "a9196b8ddb587ea972419f2fec183f52"
+    ],
+    "tb_2e66f251c8c5a7a9": [
+      "b72cc43e9103fe48e3fff8a01511e6f1"
+    ],
+    "tb_cbc18afcd648a5f5": [
+      "78f1a1ec29ac20f339fbc3fb396b02d1"
+    ],
+    "tb_773c47710740e563": [
+      "7a156d05e2c0428c864472f280530e0e",
+      "371bc736c7ec115f86c9e1a7ddd9c568"
+    ],
+    "tb_ebbdde9adc94240a": [
+      "1aba704991b72a8107475d7fea800b42",
+      "f4c1e5dc8a423e313f0c765c75cae345"
+    ],
+    "tb_9687b5878d255547": [
+      "ce2930301220686e3acbc890a52ba84d"
+    ],
+    "tb_dceeb0857ba13746": [
+      "a9c67600eb25ab046e30bae4b5075d92"
+    ],
+    "tb_e92a7aec837f32a2": [
+      "80ec47226c5b0cbb341420c031fe2f81"
+    ],
+    "tb_4cace68d6bfd3036": [
+      "9949f443a53a970598e8d3e4d400361b"
+    ],
+    "tb_e8e18eabd26a11f3": [
+      "f6ecd642029c0d49a2548e984de32a34"
+    ],
+    "tb_d259f7bae24ca8ee": [
+      "439da477576bb07f8300853e210649dc"
+    ],
+    "tb_19431330127599d1": [
+      "ee32b677b3e51d25608fcdbef787f33b"
+    ],
+    "tb_a074586a5761e9ff": [
+      "1ff37e4c567cfe5f66c6db366400f737"
+    ],
+    "tb_3901bd2c5a316019": [
+      "2cc20a5dd6173fffd764c084e131854e",
+      "c04b6beeac5ae498a58265f212f78fbb"
+    ],
+    "tb_416177403ed54ee0": [
+      "71857abad22fe712e19123f175c8fa76"
+    ],
+    "tb_c14ee36b6a3fddcd": [
+      "1d89eced1aa8f63f0c2c2cce640a2209"
+    ],
+    "tb_32efe1c4a731ed96": [
+      "629103144efe26a2da56a953c77fa3f8"
+    ],
+    "tb_19de1313eaadc854": [
+      "6e909081b29bd08e4a7c528b6b5e1d84",
+      "e5309753c35c2748bbaaab0ab2655983"
+    ],
+    "tb_f268aef40254e583": [
+      "d3ff0f656633ba71cbecf712c6d234cd"
+    ],
+    "tb_a52166e92b2e1616": [
+      "bf5aa174142f7c00d027c71cde38f669"
+    ],
+    "tb_a5429003883c7d31": [
+      "4cc489011d65d97a1a1c269bbcdd112d"
+    ],
+    "tb_3ef0221090f24a7f": [
+      "d4089b01cb0b1550e4df597512eb8eea"
+    ],
+    "tb_feb0f43c2a0dd569": [
+      "21f6f7538ed226cc54b563131618e08f"
+    ],
+    "tb_5467c768f7b9c417": [
+      "1c7c310b185c9507faa6e8b0f38a1213"
+    ],
+    "tb_712e1820c85bcfb0": [
+      "e22a374e087942766de36d3bd733f72a"
+    ],
+    "tb_613321753b10b182": [
+      "aca822dccfa5b7a04abe4dd08ba88e50"
+    ],
+    "tb_1ffd17729ec57938": [
+      "0c7c0eec637d1301f824d1e5069328d8",
+      "bb0fe05996adb719b61de0b575255ba1"
+    ],
+    "tb_b2a825ba95ac1ffb": [
+      "6b1d72a62b98d5e4cc0ab30df170fe0d"
+    ],
+    "tb_485a9626985c4da7": [
+      "43c234d2ebb2952c9539118b2183165c",
+      "30e6ed40f3b84d113ef8324a9b5b9b8a"
+    ],
+    "tb_b4adea6f09112f8a": [
+      "199a04fdbb34f602ab199c202f64f5be",
+      "f8d592d15f1611f0aa015d7ee3d75a23",
+      "dd1027470afe8fe9ce4ed5c40e9bc93f"
+    ],
+    "tb_3b4b4f8d6dd8bcaa": [
+      "c3b5ccefd2f494f20227e5932ecc5f4a"
+    ],
+    "tb_595247c49673444a": [
+      "8fe93b8586be52209d3d522455a43430"
+    ],
+    "tb_7e4356fe423e8b6c": [
+      "497d0cfbfd118d9d8bfe9c2b2c221aa9"
+    ],
+    "tb_c8f5954dc80ab35d": [
+      "1b9e6880bae6250d652f23b7ae3c9102"
+    ],
+    "tb_7e74bae162fbce52": [
+      "5a6a21f05be43637076dc55fd0420587"
+    ],
+    "tb_02097a7b7ce48c17": [
+      "29c36dbc873ed833d3fdc8c19375453b"
+    ],
+    "tb_2322d71573f602d8": [
+      "64b77c1e7f30ca236e405528bdeac502"
+    ],
+    "tb_db874b7763397247": [
+      "6237bbbb18e2f1614656f1730f37f02a"
+    ],
+    "tb_81cc6ae727047e4d": [
+      "a4f6d7cb86e12d536c41b2a9a6bab3d2"
+    ],
+    "tb_d6043e47b4153d81": [
+      "69837e67a1ab18c4f912f97bf9c714bd"
+    ],
+    "tb_34730c28f0cb8701": [
+      "c3ce5811d8041e247d700aa708d16934"
+    ],
+    "tb_5bf1f7dde8fab194": [
+      "446d154f4598fc77bc4835e5b9c1b831",
+      "e98478f17f738dd3bdd2ff3352d71381"
+    ],
+    "tb_ab6360a20b50427f": [
+      "22ca06f97417eaae94a58549e8bfd1d4",
+      "bdfc75083d56bd5610e9b315a8439e1b"
+    ],
+    "tb_cbccc1b30098ef19": [
+      "0c698f73ee431f8e473ef3bda75f5427"
+    ],
+    "tb_212df26d5f4bb543": [
+      "042e0ea557cc503992dd7e6fd9630480",
+      "9fd3d8839e4a861d3caeef557dc78e70"
+    ],
+    "tb_9318d3da9ed3a761": [
+      "65e3fbcba3509cbc4e19cdf82a8c15da",
+      "e64c2ddce62c76ba41e5c576b72b1ac4",
+      "63359e8db2964276d15c92a05ec20ffb"
+    ],
+    "tb_0b2f31a82dafa38e": [
+      "be18c465eb0851ea697b232017a9c7dc"
+    ],
+    "tb_2cb4939d345bd5c3": [
+      "d36f751dac69318f27f101ed13b4710a"
+    ],
+    "tb_72b50742d330d023": [
+      "daa1e132c435be7e111cbe2363bb2c23"
+    ],
+    "tb_fc5b4cd9f58b8fe3": [
+      "240b0d45a41eb8f3b90989092af6da7b"
+    ],
+    "tb_22c273c3ab2f583b": [
+      "4e80fbf0d66501d5c2478b9cf0ab9df3",
+      "bdfcc7e1bb6dc5eef09456c8ba56f46d"
+    ],
+    "tb_62443576a70f7ef5": [
+      "01b8f8e3ea00672844eb858c29324c9e"
+    ],
+    "tb_ba25dff5f249d95e": [
+      "0bf3ab8f74244dfca72c5290d44e6f3e"
+    ],
+    "tb_419a5f4819d5abfd": [
+      "fb233753896ca878c04484eeb4f019b9"
+    ],
+    "tb_8f3b6ea703a5478d": [
+      "f26088bc16a0ad142dc69de97dfd6227"
+    ],
+    "tb_eaa1fb99a52e1646": [
+      "95f0dcfec48507cc665cc640daf4fe9d"
+    ],
+    "tb_9d034938444229f2": [
+      "c73a6bab38248ecb331733bcd07ebde8"
+    ],
+    "tb_79869648edb12180": [
+      "6f0c7a01a5ffb8e87c006f7416fbd895"
+    ],
+    "tb_8f48d0ba71777d15": [
+      "014370ad3782b15438323d1134044f19"
+    ],
+    "tb_66f5eac1448ccc36": [
+      "7ee09fe1d48c37e52e56c6ac5615fb80"
+    ],
+    "tb_07e8fe4881569d45": [
+      "663af775c49891f680893517237e7158"
+    ],
+    "tb_54fab1b809348db9": [
+      "ea29c3703787096422647ea08ceb19f9"
+    ],
+    "tb_ef81a17671023360": [
+      "be0223bd4b1d4dcfcb9bf7d3351329b3"
+    ],
+    "tb_9f277586540832ac": [
+      "b23a9876b3db50bf256522a0342f666d"
+    ],
+    "tb_c30727a0fde4ea49": [
+      "56035c2708fa70250d3e771b00e74871"
+    ],
+    "tb_f3af7dd6ecf0e1a9": [
+      "1c199a20dd01cf16dfb6eaaa838339ba",
+      "3ba617b11797d522d5c51bdb6d6cd313"
+    ],
+    "tb_40af087e5250c097": [
+      "3b8eafab24cc0cc641819cebe50d9764"
+    ],
+    "tb_3ab14fbf3fbc0099": [
+      "8c3668697e8601047edef065555855fc"
+    ],
+    "tb_6e32d6b7d8f5a15d": [
+      "894156fdcc6661fd7ec5038fb090c32a"
+    ],
+    "tb_a1b5aef2a0580522": [
+      "9294abdf58d2fa73160b9131f16ec61d"
+    ],
+    "tb_a5f90b16ecf0768a": [
+      "7b6040473988da74ffaf42edf90be4a9"
+    ],
+    "tb_0d2e77b881539eed": [
+      "d8ac38ac5b42068555d9ce6ab619d048"
+    ],
+    "tb_bc2668d6c4c1eaf3": [
+      "6bc66e615a997f940cbf90d8fd3c4936",
+      "ffc1869f9aac5f709590340ef8a8e4cb"
+    ],
+    "tb_b2f98ba3db0c8d72": [
+      "ad90ad414ff991cd2c1aed8154091536"
+    ],
+    "tb_eeff0483e3f3b9ba": [
+      "27f4204a35777e335600e3f00a4cd9fe"
+    ],
+    "tb_4e7009e1d9b046b8": [
+      "94a9383e2a483fdd061810759e892812"
+    ],
+    "tb_5fa760a7ff0727aa": [
+      "31d0f57a11ed01b643d02e560eee8c05"
+    ],
+    "tb_986862423e490b96": [
+      "20f1697077ffa4073a621235d1da13c6",
+      "2883b5cdde8c423fe83ae9741807b51a",
+      "5c61003ff264d8ec6019f2440dce475e"
+    ],
+    "tb_748c5807fe1c228f": [
+      "a5de47ae8731889ae862729fb82127b2"
+    ],
+    "tb_a9fa6b8eb9e59271": [
+      "552dcdcf1bd1de6d19d74f2ecab53af8"
+    ],
+    "tb_de6c6507ecf5e041": [
+      "020c4e86f2a942c2b0dbebb4919584d2"
+    ],
+    "tb_8026cd0544eca0b3": [
+      "e367ed190aaf27d2df92a69e9b72a409",
+      "651dfed1dce61e46914adf0a239b0c9a",
+      "07f3911a00b6469405023dc34740b916"
+    ],
+    "tb_2d21a268cd5a5a9d": [
+      "e8e5c45d05e0e2447b058f67b3f038b5",
+      "cf78a80569325500f2aa429285c98f5e",
+      "decc298deb2a1a9e15c9b0ee355acc96"
+    ],
+    "tb_d95dffdec3878235": [
+      "9b632c8dd2d708565ac1d9c18d8753f6",
+      "8c08ad04ed79ae9165b5ae54d1c489bd"
+    ],
+    "tb_a123c6d444cd0b85": [
+      "04ee0f17194c6801d956b34508e32420"
+    ],
+    "tb_f6093fd92fd36129": [
+      "5111df4c8ab0075f11805502915ebcf7"
+    ],
+    "tb_dee01e1f585393d0": [
+      "6d5a29c8692998263afaebffb5c4654c",
+      "1fec869ba7e574c14ff02cefcb4b3f83",
+      "b71bb2ae2d5e19e17c816355f55ec3d8",
+      "101130aa9241715f197257e7a2821303"
+    ],
+    "tb_270bad6709f83e35": [
+      "2e09024d7ebcee21c3bd33ae5f07e020"
+    ],
+    "tb_025c4bd8209140f3": [
+      "e1c02ab4252451db510a47d2d9f7f227",
+      "64f31b68d7052ca9bcddb9bce9bca59b"
+    ],
+    "tb_a387280ac642b3c0": [
+      "dcee3efa18d9eb2b672f632300e2df53",
+      "da3b06794c40fc042b0b94985865f012"
+    ],
+    "tb_07de08e840b4e831": [
+      "1eeb4d900062e9c62b8ffb728e07c584"
+    ],
+    "tb_179d4f2d5da4d391": [
+      "85f02843832ba639726c2aed89720e35"
+    ],
+    "tb_93a0897d3275b061": [
+      "6c43b934f20ce71710bfb837d0fbc556",
+      "a5a2c7fb09f32d5546caa62d152930f8"
+    ],
+    "tb_c0c8dc99024db8e0": [
+      "a8f73d171ce1a708942eea5752a1eb05"
+    ],
+    "tb_1285104752b5e803": [
+      "53b60df40c509bb2ad5b686fa130486c"
+    ],
+    "tb_48c4eecb4088fee1": [
+      "6d38c7ec1308824230451156f31f1f00"
+    ],
+    "tb_181be86d14528336": [
+      "1307e6264752997dde75a6bd237b9e28",
+      "195f4751f33beb034c12cad860c293c0"
+    ],
+    "tb_c669398d71318130": [
+      "f2b0448d8f1a65a43b44bd17198bf0ea"
+    ],
+    "tb_93795b0320c3ac99": [
+      "d0a1f61b05fa1d4c1cada744578f10e0"
+    ],
+    "tb_f9b16905dd2ec231": [
+      "fcab7ee2a7af6e69d38af98c9e830fdb",
+      "13268aef491b17ad2d89c67d8bfa336d"
+    ],
+    "tb_f2533967291ecc23": [
+      "158a8706e601b768ff8c590bc09bb9ed",
+      "1c1d37530bd2c11ec40404ff6b0089ec",
+      "463ca07b585e49a35a8e1e657c4b9cf2"
+    ],
+    "tb_bdb760f7b7f082f9": [
+      "1e0891ff9db2d97d00d2b1f5d12142cd",
+      "1d88ca6fdff3b3e0089571e8c933e316"
+    ],
+    "tb_e181a9a6a604f8ce": [
+      "a6bf1a5c7ab44c8674bb88b508865392"
+    ],
+    "tb_0416f758e3f3289d": [
+      "292273783eb28ae67577c7ae703155c7"
+    ],
+    "tb_0e31572e9955957e": [
+      "0e1c11b51f0f810b21d0e25a20b82fc1",
+      "521d1b7034109e2055b6a1c236319eb3",
+      "8cf0ed38375271dc4e7e1b2c750a206f"
+    ],
+    "tb_7600145999a49752": [
+      "fa409ae64ba45abe8542615ebf93a304"
+    ],
+    "tb_cc88c8a0dcae560b": [
+      "b878f1ad3f7646fcd7ede1bc02533f33"
+    ],
+    "tb_5c786ba9c9a0e71f": [
+      "12419b5c2150c7e8e68d32f85ffc9faf",
+      "2b3b7a5385423b924d7fda58d40a95e6"
+    ],
+    "tb_a264840ad48c2306": [
+      "fc54ee44f3ad6ef357adb7681ae26e35"
+    ],
+    "tb_9fcb6e82b8a592ae": [
+      "e336ac7f52f83faceebebcb4dc2d1cc6",
+      "d0a81a29b19bb9b01e0e01329ad80112"
+    ],
+    "tb_c24e9c8a9104b9b9": [
+      "d7b545735f844944b02b05fe0343cb44"
+    ],
+    "tb_6344f822a3358d71": [
+      "260a34f57017a544911195cfb1908186",
+      "447813cef258e268820b0788458283ad"
+    ],
+    "tb_91e47d21b291c1c7": [
+      "5921991ef07b397dfd587a30c770faea"
+    ],
+    "tb_09250353f86555fe": [
+      "566c9200cea18c995a6c5cfb3ef59f71"
+    ],
+    "tb_2e4eaaad6edfbe01": [
+      "676e45fc03dc0b9f312ff42d35bda0d1"
+    ],
+    "tb_787fdbd3e7f4a2ef": [
+      "ac4ea376af826244678bb8ef6a0e024b"
+    ],
+    "tb_aa706ebd8bc34f99": [
+      "13daefeaa77341d83862c3671bc59d42"
+    ],
+    "tb_ecaf80bda33c2370": [
+      "f70dbcddfad0dc93b70e326d3001cb0c"
+    ],
+    "tb_c849fb158b1d9e31": [
+      "7836545f3321d5afd884f55b7532878a"
+    ],
+    "tb_1491c303a8ab84be": [
+      "0a53ffc65168d29f6a0784ec6741ffb0"
+    ],
+    "tb_0c355fe1f3154d35": [
+      "540d28c2cbf41498a2124f3d4f025339",
+      "767d183aa02457793092c2e983eeb612"
+    ],
+    "tb_91ae3c5cd7c6f768": [
+      "4ee382645d542fe6e3f05e71925c5cb8"
+    ],
+    "tb_960831113ba9aa3f": [
+      "a9c6bb106c8d9b69f6a9d3ca47f411ba"
+    ],
+    "tb_ca52cda5eaa525c2": [
+      "778d5867ab2d923842d759b0fafccd12",
+      "f19e3c32d88171eb59e66dc31967bf2d"
+    ],
+    "tb_402d65b653718858": [
+      "d5f9a7bbcbc5f26735c8f332d75a2c36"
+    ],
+    "tb_815eab13a91e35d9": [
+      "0ecf1f8053cb29605b45444c598621f3"
+    ],
+    "tb_5273e3b464596114": [
+      "3122e367beb2513ff31cd9040b8f9547"
+    ],
+    "tb_b606bc969c9d4114": [
+      "3cebc683797d8ddec38b47f86d1c2eb0"
+    ],
+    "tb_5f22f14d5c432d2f": [
+      "9eb17e466a9ae8c241c276e69e368046"
+    ],
+    "tb_0673f154b85814e8": [
+      "2b669ab729a6f80978bb96a605eebf5c",
+      "63778f1c58e40f5f1d126bdcb4c30665"
+    ],
+    "tb_e61d22dbab4d79bc": [
+      "75161f5694422778f9358fe477854946"
+    ],
+    "tb_dba4d8a04cf2dbbc": [
+      "577472b9c44b101799d923f48cd30454"
+    ],
+    "tb_720fd65c0089dc1b": [
+      "251b26a4fad061d606ee5854eae48f42"
+    ],
+    "tb_a66bb11582ef83f9": [
+      "01029e3c959b99916ea9d73a107a87bf"
+    ],
+    "tb_308f953035bcb389": [
+      "2c2b2f4c7e4731dc5f241888ad978878",
+      "e4b977fd1814a0d762ac090b2882b94f"
+    ],
+    "tb_dc2e5519c31bf92a": [
+      "8065c33205330460aa2d2afbc1da62b2",
+      "accf35669852e1aaaf42099aaeb188bb"
+    ],
+    "tb_22296dd8b2cd66f4": [
+      "412f39ec15ed20c84370029b2ff39ce5",
+      "9f6acb3e258123c6d0841b052d95505f"
+    ],
+    "tb_7a5bacac64101334": [
+      "7dcf69b8604e3dd7f98f12ad742452c4"
+    ],
+    "tb_dc7adfd560ee2c5c": [
+      "a79cd8ec27af6973720047fe8cd8e217",
+      "9906ab8178857b83190810e410ce4ea2"
+    ],
+    "tb_9d33d8927de6bbb8": [
+      "7b4144d4fe9ab8f84ad391281875782a"
+    ],
+    "tb_5fe2c5f061d88758": [
+      "c1636b31680a83b5463cbc8c13e26500"
+    ],
+    "tb_9416ed3debb66a6f": [
+      "432da69c8bf6e4c02ea05c70a4369a81"
+    ],
+    "tb_50bc046a3840bf13": [
+      "eae1a64ad02ae9914eb8a1342a67b276"
+    ],
+    "tb_552923f6597431c2": [
+      "f54fdc8f3471782a34be35f0f3e38535"
+    ],
+    "tb_afdda369c14c0620": [
+      "8e11fccdc147a157e7d7e9471759e877",
+      "43859ed558c9b8dec9c579e0c53bae1e",
+      "e3569f6407cc27dec6d090871fb8eba9"
+    ],
+    "tb_602ae8e346f3fa00": [
+      "39987999e1badc7cd1a6f52f52b106cc"
+    ],
+    "tb_b09d2ab5a03f0c73": [
+      "31725a5bb8447511b205abce4655d29c"
+    ],
+    "tb_8c9ea13ece59b9d6": [
+      "5493c5c3be6eea36c6ff32cce6255f8c"
+    ],
+    "tb_c9ea31ee9fe11aca": [
+      "9bd2405b2c4d9af26013351147098518"
+    ],
+    "tb_f244627c82f6763e": [
+      "2d9cd413bf7d15b7e92be8a8a9a12efb"
+    ],
+    "tb_0e9427e4acc5f368": [
+      "17e82bd1b98d9b57f10c9dfa4b93ead8",
+      "7dcfc5012f532ebc8d16d2622ebdb2e6"
+    ],
+    "tb_3a1a9e2dfa88868c": [
+      "73a54b17717bad013f15c02d5d9b870e"
+    ],
+    "tb_362d0e15b5f4940b": [
+      "3fe39c5bce73bdbc9e6340b961bbefe7",
+      "56af57cfe3097874ce49535911e9f039"
+    ],
+    "tb_24c3e993b82fda0e": [
+      "5f02d6b560d63b1cf6b30cd39d7a208c"
+    ],
+    "tb_1a983352443a639e": [
+      "f72902b09ecc9fc2500e114d8c7519c2",
+      "ef1ef44158bf1967bb2671216a01b4a9",
+      "ea5ef854f4eee8168e738c24f77b6a19"
+    ],
+    "tb_a4f0c4a173d5acc2": [
+      "991bb7236167d5557333f1dc881d2110"
+    ],
+    "tb_e1a18c23fc7db560": [
+      "439db62b2f229dcaeb0119cc11f4ab08",
+      "bed1537e5c13daddd4f6e6802f8c835a",
+      "11350d07a1d5ec9d9456ad95693e2072",
+      "60effd85ac81cca8bbca69134e0b73a5"
+    ],
+    "tb_0c60edfcd4fe36d8": [
+      "0b5b037022d36184f582c1aaf15969ad"
+    ],
+    "tb_46db41ae012cc820": [
+      "2617d273bcf353520cf20eae1c1f4259"
+    ],
+    "tb_46e9eeb355f11eab": [
+      "be503c55c3cf1fbec022f0311349e163",
+      "14589564537e0fa57c15bf886ea80d23"
+    ],
+    "tb_469f60273c1d3b53": [
+      "d2db16edd343270475522cf1f70b86c6"
+    ],
+    "tb_6537b10ef6389c90": [
+      "d494234ecc77e5ad04517a99c500b01b"
+    ],
+    "tb_5720f38f67223267": [
+      "0595618d0746974966d38bb82fc99faf"
+    ],
+    "tb_c10fb6e60d556f29": [
+      "a6b444f9bff38624cc77a5eb368f41c2"
+    ],
+    "tb_6b45a633f314ac46": [
+      "65aadc9add4b1a42f5b5071d6a16cfd6"
+    ],
+    "tb_ff3a16fefc41b167": [
+      "8963b2bbf83a74ac3f2e64e267e36a64",
+      "1aad7f91605843765c973d07d7f8c341"
+    ],
+    "tb_d5f5f9a7153c40b8": [
+      "285c59f7f980d49b638f546b5d11d7ef"
+    ],
+    "tb_9ce34d0e8cba08a1": [
+      "9ed3912eda93df5274890d914b69329e",
+      "993a7fd34ef053762ab118cd5ae0a3c0"
+    ],
+    "tb_64b9bd1d3dac628c": [
+      "07ff6fa731c9061bf28789d3352ccd5c"
+    ],
+    "tb_c5ed0dec61c2a2a1": [
+      "c5e88a53c5cf14366e0d42de7eb6ab13",
+      "6f016ae8920e8b6c0534d39de0ddbdc9"
+    ],
+    "tb_cb1f9bcc20d08335": [
+      "d4f2e8dcb5e636fd8ee662f635c1f588"
+    ],
+    "tb_e617810ec0128f8e": [
+      "683bd6790af412784782f32319148ce8"
+    ],
+    "tb_b5c9084c44a3fbae": [
+      "38f99d0e172d93c9772406669a71d12e"
+    ],
+    "tb_dc5e9f07954d9047": [
+      "666b1d906e698c14c9fabe3d2d383be9",
+      "4f1d765413de5719e856a8856cbea802",
+      "8bbcb834cd1f78b5fdea62a28c9746d5"
+    ],
+    "tb_e17512f62d7ce9f8": [
+      "3b25f146ef2692abc071056934ba47e7"
+    ],
+    "tb_33a2b4b68c2fb397": [
+      "73195d923251e56c5bfb25f8d9f98cfd"
+    ],
+    "tb_657e4fda9fdeddf7": [
+      "afe452325ae2a67d28cd447dd37686d6"
+    ],
+    "tb_e4969f44f95c94cc": [
+      "0d30032f9b5ffaf48989a02191dbb9c9"
+    ],
+    "tb_677d5c0927e9b02b": [
+      "dd391b7413df643849f40644296aab34"
+    ],
+    "tb_2db6279bd8061c88": [
+      "5876f5eaa7677055acaf8f89e1215cd8",
+      "cfc333f2e1854df6737ffb8535ee51e5",
+      "bb90b881cb1866965d29b1c24871be7f"
+    ],
+    "tb_a74320d1bc9096ca": [
+      "b24100d2cb5ed9ab25a7fdadf8258089",
+      "a8454c4b7a751ca5e68091f9a3a49a58"
+    ],
+    "tb_abf26302b97faed7": [
+      "b706776a23c7b8fc4d8036047a48890e"
+    ],
+    "tb_6ba4bc4afc8c92ea": [
+      "d30106ae342799d7eb4975e6b88790d0",
+      "42761f0622ad3513894ab3472e8982bf"
+    ],
+    "tb_21af2714dbcaddcf": [
+      "0150c6f2c5f3a2b3ea7326b41446cbf3"
+    ],
+    "tb_257bce1124c15d45": [
+      "615fe8039d2c84220b9f383b5e287a50",
+      "5d0f2b303e9271a48109c4d6b80206d8",
+      "1b9948ab23157ac39233152f4b88fba6"
+    ],
+    "tb_9d0ce1397b9b481f": [
+      "a420bb044e68533fb84926d477b77a1b"
+    ],
+    "tb_b6ca2396f4bc5a29": [
+      "f07268ae170e01fb4f8bb1bd2e7ed14b"
+    ],
+    "tb_38ed7e3b13f88782": [
+      "78701cee63f205291b864544107432ef",
+      "5e11f9ff05e83e303176745b3b36274b"
+    ],
+    "tb_565d308574e67177": [
+      "ee38d1e26018264f906e82e45b85e4d8"
+    ],
+    "tb_528d1558fd78f61a": [
+      "c195eb7689321829b33cdc40c5931ad3"
+    ],
+    "tb_be9960fd243c5762": [
+      "a1e8eb2edd205ca85ff3310d4a0ad0eb"
+    ],
+    "tb_46ef03caaba319d1": [
+      "269d45d8e00d4b4d76981406ea14ce69"
+    ],
+    "tb_193469d6fd2a4d50": [
+      "3c12603df3f93729c1be1358706a887f"
+    ],
+    "tb_6f9a9bf08064ee31": [
+      "ba50a0e8eb4cb8d333a99027ae817059",
+      "f51a77d4ffba1aedfe3cc6743ed3e054"
+    ],
+    "tb_57edd8fe8bdf8f5e": [
+      "684c9fa318ef837c0a57761f539136a0"
+    ],
+    "tb_719f8a99ea8da88a": [
+      "1feeafc0b774633c4b7070d7295d0b2a"
+    ],
+    "tb_a99a53b0f6a4e1c3": [
+      "876647763592d2d08384449540eb212d",
+      "b08634d7cd884455337211051bbfc115"
+    ],
+    "tb_cf2ae48bac950183": [
+      "73cc123cf088d1762671001ecd08190f"
+    ],
+    "tb_00fb1961b653c7eb": [
+      "7341c70da411447ef71639df09d1b994",
+      "87d27673443cdd977986ee4fe7ece98b"
+    ],
+    "tb_d7fbe36860165d23": [
+      "e15204a55dd9aa141e95354c91a62bd0"
+    ],
+    "tb_8f207a10cbbb05a4": [
+      "9c67f976517e940f4c621cc43685f9f1"
+    ],
+    "tb_25da33153db81555": [
+      "2188238068289d7a4408ca02a059bc48"
+    ],
+    "tb_05c9fdb4a481b846": [
+      "6ba14be153d5a11f0caeebe3e441125d"
+    ],
+    "tb_b864b5c67e29e637": [
+      "b991baa4ea3f9da3acf4bea043fd5b4d"
+    ],
+    "tb_18e5b06951cddc05": [
+      "f336acf7ae0825191c3faa000c143abc"
+    ],
+    "tb_59f36704fdfaf61f": [
+      "6f416284e0b161716e479a0f4b3e6772",
+      "d6a015f19dd67105047cf595f64e1e81"
+    ],
+    "tb_af88baf8b25b9a0e": [
+      "5fff0c0fb4be0e28ec40c3b1dcbcd84b"
+    ],
+    "tb_9cd24b5f9da10fd3": [
+      "73a06f4dbbb1534fa4a19027c6802804"
+    ],
+    "tb_f914929d028d1cc3": [
+      "c8a0829ce6f11dd2af255ba6d1e54552"
+    ],
+    "tb_baf8cf8a044b8de2": [
+      "8d2fb18ef60aa6895563b87a717d89e6"
+    ],
+    "tb_4b1f1916f7b9c9ab": [
+      "0fb4f4180841f757ff71e13664a49e94"
+    ],
+    "tb_dc41d5051380a5f4": [
+      "68abb88ce95a7853db80f4df14284e88"
+    ],
+    "tb_cd5251e18e1192c3": [
+      "d75d41fe0b3044f14eb902b0b88b3d35",
+      "381b3da7c2758e821a32852d99d1ef92"
+    ],
+    "tb_6b2761b4328a3324": [
+      "0a593de4b82e18d255d786e3fee0d85f"
+    ],
+    "tb_9b84de9daced2915": [
+      "fd3ba4c9889705553735f6144bc72739"
+    ],
+    "tb_7a20ddb63fe109df": [
+      "092c7277b67f6da76a00a049f8ede3b9"
+    ],
+    "tb_28fd0111126c3a47": [
+      "07ff0047fb0924e84ec62261007e0902"
+    ],
+    "tb_bc621693a7c9acbd": [
+      "b68a92a9b123ed32ddae96e5ab1e3428"
+    ],
+    "tb_a2ba50eaf23b746c": [
+      "ef758cb602e41211846652763d99176e"
+    ],
+    "tb_7191343f24060d8b": [
+      "4af852836dd997ea05b065d0c530910b",
+      "a03bf2136a14c4e3380d552f794aa06c"
+    ],
+    "tb_ead65e4d1508a85d": [
+      "f4292e392fff8cf611cbe76e12ffa8eb"
+    ],
+    "tb_1d6e5d5ec9838f32": [
+      "e067a40ab6736ac5a004d9dc69f2d5c0"
+    ],
+    "tb_286c777937c98f0b": [
+      "912908fb008a8e1d4fd9e79bfc7abd07"
+    ],
+    "tb_691a61e2bb75daed": [
+      "c053c02d128201b79cbbd11c395f542a",
+      "2be360d4087f26926263793d52df3dbd"
+    ],
+    "tb_39792e3783f297e8": [
+      "6b91092d9b595b1b22ac8c1791a0f2b7"
+    ],
+    "tb_cb2505a3f2f55c5a": [
+      "5269641b7bf357e871bba95905bcca7b",
+      "799372a4970b007e79a60197855c5cc7",
+      "3ca51f974a30120a84a22b6e72b818ba"
+    ],
+    "tb_b44b908e7fb71a1b": [
+      "50ba63ef02d5f99c08b8a106602b0d30"
+    ],
+    "tb_58c4c7f4027cfe9d": [
+      "926953d2c2640b01dd912b3f8d58a5bf"
+    ],
+    "tb_d2b5e7b83d3ab047": [
+      "6197fb264f5bffbbaadd753cde55c2e5"
+    ],
+    "tb_263beac52920ee3a": [
+      "58c12f5c85dc3306c3e383b2ae5f130c"
+    ],
+    "tb_f30e6169b00f91d5": [
+      "7648f00905c0673b773a2bf6ad1d8223"
+    ],
+    "tb_61945d3c106d045d": [
+      "f10d21dbe9cca173c388760beaa75c80"
+    ],
+    "tb_387a0bcee590f849": [
+      "4fbaad0b3bacf8c4a5741ff081c032c4"
+    ],
+    "tb_ab9422b3857a2071": [
+      "7982e29a97a23d0882ec57e3f0ef5106"
+    ],
+    "tb_52397c319f55b8cf": [
+      "f100d3bd641b61a7b65d98cf81586752"
+    ],
+    "tb_c299af7c19c48b64": [
+      "9c3b3255f540891cedc76da5e251d40f"
+    ],
+    "tb_7dd82d7197cb7593": [
+      "06cf0ed5987ea6984c584de1d8eda280"
+    ],
+    "tb_a50daeda1ed42ee9": [
+      "04b30155112a315590a58ffe5fcd4a0b"
+    ],
+    "tb_67acecca49961e96": [
+      "c804d4f121627a594222775cc3091419"
+    ],
+    "tb_9103c3e8837c4392": [
+      "cb663d0399df511cd8a624ea0c85c8f0",
+      "7921fdcc5a90b76659f95d2166580fcf"
+    ],
+    "tb_a64f72d5d2f584fe": [
+      "2aa86e06de9f21b3e8dcf82b4372dcdc"
+    ],
+    "tb_acefcc3cf4822c60": [
+      "aa9a653502bd85c8923c87279499a902"
+    ],
+    "tb_59c1e12a0118ef60": [
+      "f99e2389f5d1f9e1ea48c27d37ec0ec2",
+      "c2d0e0b5e2f5835d65687912d1ad3d7c"
+    ],
+    "tb_0f96b2a1dd0b657d": [
+      "d494af84224f2aff206fa504b08926be"
+    ],
+    "tb_9429258d6baa7d51": [
+      "e3cdc02ff933ead57a5ddd0f4dc189c2"
+    ],
+    "tb_873647fa12c64bc1": [
+      "7185f1c04eafa4e732031ebb4258d7bf",
+      "106f3d501745fe92f5e6b513acff4a61",
+      "681a7859d2c55254bfe97804f56ba3ba"
+    ]
+  },
+  "examples": [
+    {
+      "id": "78ccc4fb07ce60975392c8b42aa454ea",
+      "table_id": "tb_b0fa77fcc83d3073",
+      "question": "Which player had an average of 11.4 yards per reception?",
+      "answers": [
+        "Jerel Myers"
+      ]
+    },
+    {
+      "id": "cf9dd52a762be9733bb8d507360547ed",
+      "table_id": "tb_ec7ac2abd9e75fa6",
+      "question": "How many parties have won 10 or fewer seats in the election?",
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "id": "8d8faa04091d6652a0503ea81462de9f",
+      "table_id": "tb_4b558d6c92d95afe",
+      "question": "In which year did the builder with 10BR class has most works?",
+      "answers": [
+        "1910"
+      ]
+    },
+    {
+      "id": "62a2796dac6e8c1bb660234c453b25bf",
+      "table_id": "tb_dc96c8f5a78d6f93",
+      "question": "In which year did the athlete achieve their best position in the 400m event at the European Championships?",
+      "answers": [
+        "2015"
+      ]
+    },
+    {
+      "id": "e9e9a6d74cf7166df1967b0f0a2980ae",
+      "table_id": "tb_69a10ba506991341",
+      "question": "In which year did the number of typhus cases decrease the most compared to the previous year?",
+      "answers": [
+        "1929"
+      ]
+    },
+    {
+      "id": "15fc361cf762e783b8cb8befaff00759",
+      "table_id": "tb_69a10ba506991341",
+      "question": "In which year did the number of typhus cases have the least difference compared to the number of smallpox cases?",
+      "answers": [
+        "1929"
+      ]
+    },
+    {
+      "id": "74a141ffb44ab78e143b3824b352eee2",
+      "table_id": "tb_e39f5444ba5fa7fa",
+      "question": "What is the average annual increase in points from 1994 to 1998 for the 'honda' team in the '125cc' class?",
+      "answers": [
+        "48.25"
+      ]
+    },
+    {
+      "id": "49910cb2c99744cb8fa61b9aa25b36ff",
+      "table_id": "tb_e8ccf97668958175",
+      "question": "Which composer has worked with the most number of different playback singers in the songs listed in the table?",
+      "answers": [
+        "Deva"
+      ]
+    },
+    {
+      "id": "8b247fcb51d1c607ea0ba29eecad1bd2",
+      "table_id": "tb_60c9d8b52d21637d",
+      "question": "In which year did the athlete win a gold medal in the 400m event at the CARIFTA Games (U-20) with a personal best time?",
+      "answers": [
+        "2009,2010"
+      ]
+    },
+    {
+      "id": "9ab870fb9dbf99e35b45ed0809178a22",
+      "table_id": "tb_aa248b05b6bc625d",
+      "question": "How many total field goals were scored by all players who played 15 games or more?",
+      "answers": [
+        "169"
+      ]
+    },
+    {
+      "id": "394939e9fa1967642597a49620069b78",
+      "table_id": "tb_690255350495d75e",
+      "question": "What is the total sales of the top 3 companies in the 'banking' industry?",
+      "answers": [
+        "236.7"
+      ]
+    },
+    {
+      "id": "0e1001d55ac9d8f38aa594007e13070e",
+      "table_id": "tb_df093d555681f086",
+      "question": "How many rows have a value in the 'pōlô' column that starts with the letter 'ə'?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "539b17209d5b8f10a98c96fe1029c2dc",
+      "table_id": "tb_5869812b83ce39a0",
+      "question": "Urbanization Rate is defined as the percentage of the population living in urban areas. Based on this definition, in which year did the urbanization rate surpass 50% for the first time?",
+      "answers": [
+        "1979"
+      ]
+    },
+    {
+      "id": "78f78dcbbb7c5ac9b2b220adaa1060d7",
+      "table_id": "tb_a210ea929ca819c1",
+      "question": "What is the average market value of the top 5 companies in the oil and gas industry?",
+      "answers": [
+        "276.06"
+      ]
+    },
+    {
+      "id": "028ff73df51114e5b016e37593d548ad",
+      "table_id": "tb_15410b786777e61d",
+      "question": "Which university has the most winners of the award in the sport of Basketball?",
+      "answers": [
+        "University of Connecticut Huskies"
+      ]
+    },
+    {
+      "id": "7b2b22eab80f669caa57a1b8887c6684",
+      "table_id": "tb_ae09685223e5589e",
+      "question": "If the total student population of karolinska institutet and swedish university of agricultural sciences is increased by 18%, what would be the new combined student population?",
+      "answers": [
+        "10738"
+      ]
+    },
+    {
+      "id": "eb0fb4b94b11893ab0deabdb1ea670e5",
+      "table_id": "tb_ef0836ec82b41e44",
+      "question": "What is the total sales of the top 5 albums in the table?",
+      "answers": [
+        "7562936"
+      ]
+    },
+    {
+      "id": "a0d083844e9797e0e9f96920b57ce41d",
+      "table_id": "tb_a0660c459bc531da",
+      "question": "How many more males are there in the 10-29 age group than in the 60+ age group?",
+      "answers": [
+        "16"
+      ]
+    },
+    {
+      "id": "4c147e78894f919ff89514f23c84bc12",
+      "table_id": "tb_5df9dec33bacd7fd",
+      "question": "Draft Position Improvement is defined as the difference between the overall pick number and the pick number in a specific round. What is the Draft Position Improvement for players drafted in the 7th round?",
+      "answers": [
+        "209"
+      ]
+    },
+    {
+      "id": "977fbcfd2756614b2cdb69c9f742d8bb",
+      "table_id": "tb_88477d45f01ad0fa",
+      "question": "How much greater is the population density in 2012 of the sector with the highest population density compared to the sector with the lowest population density?",
+      "answers": [
+        "487"
+      ]
+    },
+    {
+      "id": "cf3ad747caa0247ad77c95ead07d364f",
+      "table_id": "tb_9225e7a5a94da041",
+      "question": "Which election had the highest 'share of votes', and how is the difference compared to the election with the lowest?",
+      "answers": [
+        "1938, 34.50%"
+      ]
+    },
+    {
+      "id": "66ea61b936831554ebaa4423d2600550",
+      "table_id": "tb_9225e7a5a94da041",
+      "question": "How many elections did the party win75 or more seats?",
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "id": "3e8c9ae6880c285746e8344707583b81",
+      "table_id": "tb_c1de103d4e7b4c5a",
+      "question": "According to the table, which nation won 18 gold medals?",
+      "answers": [
+        "great britain"
+      ]
+    },
+    {
+      "id": "c1657743b6eeb5b20e41af290a3dad55",
+      "table_id": "tb_14f1064d8c256791",
+      "question": "How many more total medals did the school with the highest total medals win than the school with the lowest total medals?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "c56b85419c6abec8753dcc96be88024f",
+      "table_id": "tb_14f1064d8c256791",
+      "question": "Medal Ratio is calculated as the number of gold medals divided by the total number of medals. Based on this definition, which high school has the highest medal ratio?",
+      "answers": [
+        "baldwinsville hs, franklin central hs, woodbridge hs"
+      ]
+    },
+    {
+      "id": "dd778956ba0b5266e7a32a45bf8ab123",
+      "table_id": "tb_394d3b3d8ac0efdf",
+      "question": "What is the average magnitude of earthquakes that have resulted in a death toll of at least 1,000 and have a depth of less than 30 km?",
+      "answers": [
+        "7.25"
+      ]
+    },
+    {
+      "id": "01cc27d3caf4e8c915554b92786ff40f",
+      "table_id": "tb_394d3b3d8ac0efdf",
+      "question": "How many earthquakes have a magnitude of 6.5 or higher?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "4d999e44a25d4d802cbb0ea178c847fe",
+      "table_id": "tb_b593743784d496b7",
+      "question": "In which year did the athlete achieve their personal best time in the 400m event?",
+      "answers": [
+        "2012"
+      ]
+    },
+    {
+      "id": "79c7100e623e490d4aabd5361cd50c5b",
+      "table_id": "tb_8f01237a32e63796",
+      "question": "How many squadrons were built by 'brighton' in 1948?",
+      "answers": [
+        "16"
+      ]
+    },
+    {
+      "id": "10d49252c00b82016f0d0b8bfabae105",
+      "table_id": "tb_e45f332ff49ab9a8",
+      "question": "How many races did the driver participate in during the 2005 season?",
+      "answers": [
+        "16"
+      ]
+    },
+    {
+      "id": "c2f777e603e02e71156416f9065b55f5",
+      "table_id": "tb_10b1886f198146a1",
+      "question": "Which nation has won 5 gold medals and 2 silver medals, according to the table?",
+      "answers": [
+        "Bulgaria"
+      ]
+    },
+    {
+      "id": "e7b71d1c7427df2a8dd74f7b599ff66e",
+      "table_id": "tb_fd244d567e4bfbcd",
+      "question": "What is the total number of PR seats won by all parties combined?",
+      "answers": [
+        "48"
+      ]
+    },
+    {
+      "id": "29915db5c65f536063c9f0a89349a75b",
+      "table_id": "tb_fbe689ddd69188ea",
+      "question": "According to the table, what is the average relative annual growth rate of the population in Saudi Arabia?",
+      "answers": [
+        "3.41"
+      ]
+    },
+    {
+      "id": "641049a7c6d1991bcab451db8e49ac54",
+      "table_id": "tb_fbe689ddd69188ea",
+      "question": "How much greater is the average relative annual growth rate of Egypt compared to Morocco?",
+      "answers": [
+        "1.21"
+      ]
+    },
+    {
+      "id": "047443783007a597076b5c7abb63cd53",
+      "table_id": "tb_fbe689ddd69188ea",
+      "question": "Which country has the highest average relative annual growth (%) in population?",
+      "answers": [
+        "oman"
+      ]
+    },
+    {
+      "id": "223b47a687dda4049cbd996cc8e111be",
+      "table_id": "tb_ea056b6eceb9bdcd",
+      "question": "Airport Traffic Growth Rate is defined as the percentage change in the number of passengers handled by an airport from one year to another. Based on this definition, which airport has the largest  Airport Traffic Growth Rate from 2008 to 2009?",
+      "answers": [
+        "george enescu international airport"
+      ]
+    },
+    {
+      "id": "3df36d0c0c2a1cb5306ad1457893f64a",
+      "table_id": "tb_de246dbc7ca97c90",
+      "question": "What is the total number of goals scored by Lincoln City in the Third Division North?",
+      "answers": [
+        "49"
+      ]
+    },
+    {
+      "id": "8784e31776b33c2a8c9988602a50dabc",
+      "table_id": "tb_67bdba0e209548d7",
+      "question": "How many games did Maesteg RFC play in the season?",
+      "answers": [
+        "22"
+      ]
+    },
+    {
+      "id": "ac040e9638b60682e8102d7bcfc4a8f7",
+      "table_id": "tb_9b97b67705282bc7",
+      "question": "If the average number of regular season games played ('reg gp') by a player is 300, how many more games did Harold Snepsts play than the average?",
+      "answers": [
+        "481"
+      ]
+    },
+    {
+      "id": "c77daa5488bbd256403af096bfea88b2",
+      "table_id": "tb_adb216294ff5553f",
+      "question": "Which ward has a value of 66 in the \"bello\" column?",
+      "answers": [
+        "rideau - vanier"
+      ]
+    },
+    {
+      "id": "132684d63673e37ed6c5beabaa2d5a43",
+      "table_id": "tb_adb216294ff5553f",
+      "question": "Which ward has a value of 51 in the \"bello\" column?",
+      "answers": [
+        "orlãans"
+      ]
+    },
+    {
+      "id": "8b3679190263b8ff21f47df999a55756",
+      "table_id": "tb_769c3a529cb967db",
+      "question": "In which season did the skier achieve a giant slalom of 7?",
+      "answers": [
+        "1993"
+      ]
+    },
+    {
+      "id": "0fcf648a69eb1c7ae276d17e9f65e1e3",
+      "table_id": "tb_8dbd6a98ad577c5e",
+      "question": "GDP per capita is calculated as the nominal GDP divided by the population. Which country has the highest GDP per capita?",
+      "answers": [
+        "san marino"
+      ]
+    },
+    {
+      "id": "39c3b24be6bcb3e279ecccea6b641efc",
+      "table_id": "tb_8dbd6a98ad577c5e",
+      "question": "What is the total GDP (nominal) of all countries with a UN budget greater than 2%?",
+      "answers": [
+        "7700143"
+      ]
+    },
+    {
+      "id": "f3e8910d05ad5055c1c42a079952b8da",
+      "table_id": "tb_3c61c74641938ba0",
+      "question": "Which place has the highest number of people killed?",
+      "answers": [
+        "dantewada , chattisgarh"
+      ]
+    },
+    {
+      "id": "f7ca4efbf662c36e751424be8b2f4d1f",
+      "table_id": "tb_36bbe4a4432cd85f",
+      "question": "Which film has the most award wins among those that were nominated for Best Actor and were released in 2017 or earlier?",
+      "answers": [
+        "Cock and Bull"
+      ]
+    },
+    {
+      "id": "955db57fe1895a7e2d1e08c2105c8dc3",
+      "table_id": "tb_587a7d1ef7eb1d2f",
+      "question": "Population Density is calculated as the population of a township divided by its land area in square miles. Which township has the highest population density?",
+      "answers": [
+        "osborn"
+      ]
+    },
+    {
+      "id": "28bf1ccc00e7ac7016bde04933ece3e4",
+      "table_id": "tb_6650ac0c4d0e1354",
+      "question": "In which year did Barbara Stanwyck win an Emmy Award for a TV series?",
+      "answers": [
+        "1961"
+      ]
+    },
+    {
+      "id": "3c1bac47a547c64ecfe68424b779173c",
+      "table_id": "tb_7990dd8f5002e8cb",
+      "question": "In the context of hydrology, the \"confluence\" of two rivers refers to the point where they meet. Based on the provided data, what is the average length of the rivers that converge with the Lahn river at a confluence point below 100 km?",
+      "answers": [
+        "20.73"
+      ]
+    },
+    {
+      "id": "9a6f45b58f3230e8a11f4f7cd5afa465",
+      "table_id": "tb_7990dd8f5002e8cb",
+      "question": "What is the total length of all rivers that flow into the left side of the main river, in kilometers?",
+      "answers": [
+        "468.3"
+      ]
+    },
+    {
+      "id": "cb37ba0ccd1bfa2a57cefa4cfdcb301b",
+      "table_id": "tb_94faebc7380535ee",
+      "question": "What is the difference in total days of inclement weather (snow, storms, and fog) between the year with the most sunshine and the year with the least sunshine?",
+      "answers": [
+        "61"
+      ]
+    },
+    {
+      "id": "66ba5aa71ed35406e5bb3d31a2a25ef1",
+      "table_id": "tb_8d8ca03fe790208e",
+      "question": "How many hurricanes occurred in the month of September?",
+      "answers": [
+        "19"
+      ]
+    },
+    {
+      "id": "d35caf05d6485bf3aee4d01cd36bdc7b",
+      "table_id": "tb_9c3be48702ca294e",
+      "question": "How many dates in the table fall in the year 1990 or later?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "b1750bbee8884677e5b289413c44f99a",
+      "table_id": "tb_f4a910eeab8b1b63",
+      "question": "Which team has earned the least points in the league?",
+      "answers": [
+        "estudiantes de mãrida fc, monagas sc"
+      ]
+    },
+    {
+      "id": "2a01a6240ddabb477a15919fcca82afb",
+      "table_id": "tb_95016c515ab683ce",
+      "question": "Can you rank the top 3 mountains in New Zealand by their elevation in meters from highest to lowest?",
+      "answers": [
+        "aoraki / mount cook, mount aspiring / tititea, mount tapuaenuku"
+      ]
+    },
+    {
+      "id": "8dcdb337eb9607dcb80c77dae5ac6e20",
+      "table_id": "tb_4f1aa587ae92a15f",
+      "question": "In which year did the value in `bötzow` increase the most compared to the previous year?",
+      "answers": [
+        "2005"
+      ]
+    },
+    {
+      "id": "8e90a54d425a61c7bb3cc66e5698edbf",
+      "table_id": "tb_3e5b3edbe6d0d8f7",
+      "question": "In which series did the show achieve the highest average viewership (in millions)?",
+      "answers": [
+        "three"
+      ]
+    },
+    {
+      "id": "c83997f5fbd697a85059649fdfb3293d",
+      "table_id": "tb_3e5b3edbe6d0d8f7",
+      "question": "What is the total number of camp mates across all series of the TV show?",
+      "answers": [
+        "137"
+      ]
+    },
+    {
+      "id": "691ee4d04b744fd879670b1a0075aaf7",
+      "table_id": "tb_35dff2b9778deeab",
+      "question": "What is the competition where the athlete won 1st place in the 3000 m steeplechase event, which was held in a city that is also the capital of the Bahamas?",
+      "answers": [
+        "Central American and Caribbean Junior Championships (U-20)"
+      ]
+    },
+    {
+      "id": "8d2c0f071a634bd6233252d4a2f97d91",
+      "table_id": "tb_963ef8fd4218167c",
+      "question": "Which chambering has the highest maximum pressure (p max) in bars?",
+      "answers": [
+        ".454 casull"
+      ]
+    },
+    {
+      "id": "2ac96562739ccc785f8b1db7407a7a33",
+      "table_id": "tb_30570a7797b4a792",
+      "question": "What is the average number of viewers (in millions) for the TV show during the seasons that had more than 20 episodes?",
+      "answers": [
+        "4.576"
+      ]
+    },
+    {
+      "id": "5329a545b17787e7625cddaa07da9250",
+      "table_id": "tb_30570a7797b4a792",
+      "question": "In which season did the TV show have the highest rank?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "cb0e9191e00b1c14c4245fa8c0a04efd",
+      "table_id": "tb_1c2cf60741cb1fe1",
+      "question": "Which party has the highest total number of seats across all panels?",
+      "answers": [
+        "independent"
+      ]
+    },
+    {
+      "id": "63c61fb7e52dd5e27aa6907fa4ea0842",
+      "table_id": "tb_1c2cf60741cb1fe1",
+      "question": "How many more seats does Fianna Fáil hold in the agricultural panel compared to Fine Gael?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "b60f42005fcd5f0e80b5e791178df802",
+      "table_id": "tb_bbad81799598d7b2",
+      "question": "How many engines have a specific impulse greater than 1000 seconds?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "9ea49f48f21f83149313285053b6621c",
+      "table_id": "tb_555cec04da84f9e2",
+      "question": "Which municipality has the highest population of Spanish speakers?",
+      "answers": [
+        "puerto villarroel municipality"
+      ]
+    },
+    {
+      "id": "04cf2b8af2cc55d95cbf6e7103be20ae",
+      "table_id": "tb_815e2e4981281a22",
+      "question": "If the federal excise tax in Canada (average) is increased by 20%, what would be the new total excise tax (CAD/L) in Canada (average)?",
+      "answers": [
+        "26.5"
+      ]
+    },
+    {
+      "id": "4c01f2bd62606606466e3bb1cb304423",
+      "table_id": "tb_54b8fcec45450f1d",
+      "question": "What is the total number of seats held by parties that have at least 2 seats in the agricultural panel, and what percentage of the total seats do they represent?",
+      "answers": [
+        "41, 68.33%"
+      ]
+    },
+    {
+      "id": "410a163d2c0672ff88d17cab3cecc0c6",
+      "table_id": "tb_e316d489cfd9b6c2",
+      "question": "In 2001, how many Jamaicans were granted British citizenship through naturalization by marriage?",
+      "answers": [
+        "710"
+      ]
+    },
+    {
+      "id": "2d94c83349915e453b125fdda0e30f95",
+      "table_id": "tb_0a5ed4b500a992c9",
+      "question": "How many points did Wattstown RFC score in the season?",
+      "answers": [
+        "69"
+      ]
+    },
+    {
+      "id": "8b7282ee8b62b7081c34cb52912ccc40",
+      "table_id": "tb_59bff8163b474ed1",
+      "question": "What is the average value of wheat production from 2002-03 to 2005-06?",
+      "answers": [
+        "4638.25"
+      ]
+    },
+    {
+      "id": "ac1fbe1cc94212fe0b0a9a61a13b402b",
+      "table_id": "tb_5382f3dfeab6fbae",
+      "question": "What is the average number of floors among the top 5 tallest buildings in the table?",
+      "answers": [
+        "23.4"
+      ]
+    },
+    {
+      "id": "2cc3663accdc89ab60ba15c630072e4b",
+      "table_id": "tb_5382f3dfeab6fbae",
+      "question": "What is the average number of floors in buildings constructed between 1960 and 1980?",
+      "answers": [
+        "22"
+      ]
+    },
+    {
+      "id": "51dbc10938c42844de86defc6426167b",
+      "table_id": "tb_4046a1a61356004d",
+      "question": "In which year did the athlete win a gold medal in the 100 m event at the African Junior Championships?",
+      "answers": [
+        "1997"
+      ]
+    },
+    {
+      "id": "2f5bd1470c21eed07d5d123b6aaa1c04",
+      "table_id": "tb_2d7c1bd412f8abf2",
+      "question": "Which municipality has the highest number of people speaking foreign, and how is the difference compared to the municipality with the lowest number of people speaking foreign?",
+      "answers": [
+        "guanay municipality, 85"
+      ]
+    },
+    {
+      "id": "7905cb93ae282659886179a302c00327",
+      "table_id": "tb_810b50226ca628de",
+      "question": "What is the difference in months between the earliest and latest 'Date Built' for the locomotives with consecutive 'SR No.'?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "17df1b57444c60eb8a376c944f8078d4",
+      "table_id": "tb_bb7b73e765015c67",
+      "question": "Which team won the tournament in 2005, and what was the the runner-up team that year?",
+      "answers": [
+        "Offaly, Carlow"
+      ]
+    },
+    {
+      "id": "ad438599cf57eaaf24c1206bbeffe88d",
+      "table_id": "tb_3668e3f0c6f80715",
+      "question": "Which autonomous community has the highest percentage of solid waste power in its total electricity demand?",
+      "answers": [
+        "asturias"
+      ]
+    },
+    {
+      "id": "b6ce5ae3244350599a7403a76a1f1c69",
+      "table_id": "tb_ebf7d9b4fb8712fb",
+      "question": "What is the average height (in meters) of the top 5 tallest buildings in the table?",
+      "answers": [
+        "182"
+      ]
+    },
+    {
+      "id": "1882bbbc5b4f7879c02b463929d39f67",
+      "table_id": "tb_9c917c5cac652a95",
+      "question": "What is the average points scored by songs with non-English language titles that have a points value greater than the median points value of all songs?",
+      "answers": [
+        "88.57"
+      ]
+    },
+    {
+      "id": "ebcf933b385594298b3d52a00d7d9682",
+      "table_id": "tb_dbc6cc9610fe5e2a",
+      "question": "How many countries have at least one semifinalist?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "f523566ee3da17b344ecfb521835f84e",
+      "table_id": "tb_f32994f41af111e2",
+      "question": "In which year did the total number of examinees in Moscow experience the largest percentage increase compared to the previous year?",
+      "answers": [
+        "2003"
+      ]
+    },
+    {
+      "id": "29ba53ce7ca43a979263ed36798f62a3",
+      "table_id": "tb_70741f9506d50e91",
+      "question": "What is the average number of tropical cyclones per season?",
+      "answers": [
+        "10.6"
+      ]
+    },
+    {
+      "id": "75ce633da5e63347890c7d60258d77f9",
+      "table_id": "tb_3b785209eb563a9d",
+      "question": "How many countries have a population of more than 40 million?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "8869ae21589a1ab50a40faf5d85d8eaf",
+      "table_id": "tb_3b785209eb563a9d",
+      "question": "What is the minimum increase in GDP per capita required for West Germany to surpass the GDP per capita of France, assuming the population of both countries remains the same?",
+      "answers": [
+        "0"
+      ]
+    },
+    {
+      "id": "8457a2596ff2fb1b1085ec7b439e3368",
+      "table_id": "tb_3b785209eb563a9d",
+      "question": "Which country has the highest GDP per capita, and what is the difference when it compare to the GDP per capita of the EC6 (1958) region?",
+      "answers": [
+        "luxembourg, 106890"
+      ]
+    },
+    {
+      "id": "0024501faeb895ca098242a0af2f822a",
+      "table_id": "tb_01ab9f62749fefcc",
+      "question": "According to the table, which nation won 1 gold and 4 silver medals?",
+      "answers": [
+        "algeria"
+      ]
+    },
+    {
+      "id": "44c97ca5774b136c1cc34aa547a5c2d3",
+      "table_id": "tb_47a310c1d258b6d0",
+      "question": "What is the year in which the athlete won the Stockholm Marathon with a time of less than 2:35:00?",
+      "answers": [
+        "1982"
+      ]
+    },
+    {
+      "id": "07561345f16f0a0105f6c35245a33753",
+      "table_id": "tb_ed73583acf4fc479",
+      "question": "Which pair of components (2nd and 3rd ) has the smallest difference in boiling points, and what is the difference in boiling points between them?",
+      "answers": [
+        "acetone, methyl acetate, 0.5"
+      ]
+    },
+    {
+      "id": "910bce6a7c6d7346fb3efa20a9469d9f",
+      "table_id": "tb_3179480adc8df482",
+      "question": "Which demographic category has the highest percentage value of male in the given table?",
+      "answers": [
+        "Total Workers"
+      ]
+    },
+    {
+      "id": "7bec36f08c73ba8d7e122f15b4736e19",
+      "table_id": "tb_3cc7e74fdd488d5d",
+      "question": "What is the difference in Depth (km) between the earthquake with the highest Magnitude and the earthquake with the lowest Magnitude?",
+      "answers": [
+        "582.2"
+      ]
+    },
+    {
+      "id": "9a37bff1bac90eb54cc51e99d4abef15",
+      "table_id": "tb_c715a36fb239cc30",
+      "question": "Which team is currently with 13 points and a goal difference of 17?",
+      "answers": [
+        "corinthians"
+      ]
+    },
+    {
+      "id": "6bf0106b75631feb6f504e4d48bb895c",
+      "table_id": "tb_bd241dd2fe3fd07e",
+      "question": "How many songs or hymns in the table have a source from the book of Psalms?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "3e5bae52d54ea5a02750c0f0bb794736",
+      "table_id": "tb_1dee2044fa43aaf5",
+      "question": "What is the total death toll from earthquakes with a magnitude of 7.7 or higher that occurred in countries in Asia?",
+      "answers": [
+        "860"
+      ]
+    },
+    {
+      "id": "f23997671da61c46c93fdc184c8f06ef",
+      "table_id": "tb_1dee2044fa43aaf5",
+      "question": "In the context of seismology, the Magnitude of an earthquake is a measure of its size, with higher magnitudes indicating more powerful earthquakes. What is the average Magnitude of the top 5 earthquakes in the table, ranked by their Death toll?",
+      "answers": [
+        "7.52"
+      ]
+    },
+    {
+      "id": "5a02841251e9fe91955487687283aa3d",
+      "table_id": "tb_8166132dd24251ef",
+      "question": "How many municipalities have a population of 40,000 or more people speaking Spanish?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "1c2ac440f5591f15c8ff60fe1644335a",
+      "table_id": "tb_be638572ed18cea3",
+      "question": "What is the average number of tropical storms per year from 1850 to 1855?",
+      "answers": [
+        "4.83"
+      ]
+    },
+    {
+      "id": "19f5fcd6b29df032293fab57a9cd5e91",
+      "table_id": "tb_865fc0fa0061bd7c",
+      "question": "In which year was the natural growth rate significantly different from the average natural growth rate between 1990 and 2000?",
+      "answers": [
+        "1990"
+      ]
+    },
+    {
+      "id": "0c5e7d0d8e33e31f3e80aab314ef8c61",
+      "table_id": "tb_49e696be6db0f822",
+      "question": "Which player has won the most championships in the 1990s?",
+      "answers": [
+        "Steve Davis"
+      ]
+    },
+    {
+      "id": "0cb2dc3734b6343b4e1c97761f1fbb03",
+      "table_id": "tb_09b7dee9c274491e",
+      "question": "What is the average quantity of buses in 2000-2007 period?",
+      "answers": [
+        "22.8"
+      ]
+    },
+    {
+      "id": "4f0c48014d19beeb80048111efe5b532",
+      "table_id": "tb_09b7dee9c274491e",
+      "question": "Which make and model of buses has the highest quantity?",
+      "answers": [
+        "orion bus industries v"
+      ]
+    },
+    {
+      "id": "bcce72975b979209353351c9d034d32c",
+      "table_id": "tb_3b4621d2ca126272",
+      "question": "If a specimen with a weight of 0.1 g / 4.08 mm is combined with a specimen of 10 g / 1.89 cm, what would be the estimated total exposure (mrem) / hr, assuming the calculated activity (Bq) is directly proportional to the specimen weight?",
+      "answers": [
+        "0.03"
+      ]
+    },
+    {
+      "id": "5c2f583f71d78d31ef4fca4f4f3e084f",
+      "table_id": "tb_855d2d087500df81",
+      "question": "What is the difference in length (in km) between the longest road and the shortest road in the 'sirmour' district?",
+      "answers": [
+        "114"
+      ]
+    },
+    {
+      "id": "234c6edbcd38217533fb4463d944bf90",
+      "table_id": "tb_46479b1770fabcb5",
+      "question": "If the average height of the top 5 buildings is increased by 5 meters, what would be the new average height?",
+      "answers": [
+        "92.2"
+      ]
+    },
+    {
+      "id": "7fe4b8c7bbb482bd28dc3cf9a6f7e023",
+      "table_id": "tb_ef7b38cd9a3b63e8",
+      "question": "What is the average rating of the episodes that aired on Tuesdays?",
+      "answers": [
+        "1.73"
+      ]
+    },
+    {
+      "id": "5e944dc7f377ad045ac3d686bda63f5a",
+      "table_id": "tb_bece89491fa60bd2",
+      "question": "According to the table, which school in Belfast has won the most outright titles?",
+      "answers": [
+        "Methodist College Belfast"
+      ]
+    },
+    {
+      "id": "bfd01fc5df36aeb446fb12aca8470a6b",
+      "table_id": "tb_bece89491fa60bd2",
+      "question": "In the context of schools competing in a tournament, the Title Winning Percentage is calculated as the number of Outright Titles won divided by the Total Finals reached, multiplied by 100, indicating a school's success rate in winning titles. Which school has the highest Title Winning Percentage?",
+      "answers": [
+        "Belfast Boys' Model School, Grosvenor High School"
+      ]
+    },
+    {
+      "id": "ffe5d38c4973ddc4bd3ca6d9c2d34406",
+      "table_id": "tb_bece89491fa60bd2",
+      "question": "What is the total number of Outright Titles won by all schools in Belfast?",
+      "answers": [
+        "91"
+      ]
+    },
+    {
+      "id": "db5d51a82497e56cdd5c4b55ba02f07b",
+      "table_id": "tb_1518ace336320f6f",
+      "question": "According to the table, which nation won 4 gold medals and 3 silver medals?",
+      "answers": [
+        "Jamaica (JAM)"
+      ]
+    },
+    {
+      "id": "72b56e932806834c1fa4b6e1287b7997",
+      "table_id": "tb_ab9684a96c6a44e8",
+      "question": "What is the difference in boiling points (in ˚C) between the component with the highest 'bp comp 1 (˚c)' value and the component with the lowest 'bp comp 1 (˚c)' value?",
+      "answers": [
+        "308.6"
+      ]
+    },
+    {
+      "id": "2438086f1b3d0cb3f63d46f4c9eb8dbf",
+      "table_id": "tb_a26d8a1cf01b4960",
+      "question": "What is the total elevation of all mountains in the table?",
+      "answers": [
+        "34513"
+      ]
+    },
+    {
+      "id": "9280930f516f9e7e740df6336b2c327a",
+      "table_id": "tb_58f33115e2ec992f",
+      "question": "What is the highest score achieved by Lionel Palairet in his cricket career?",
+      "answers": [
+        "100"
+      ]
+    },
+    {
+      "id": "56fb46be47a462ccb8af7c501404ce76",
+      "table_id": "tb_4004f37106a5a8b5",
+      "question": "In the context of architecture, the Floor-to-Height Ratio is calculated as the total number of floors divided by the height of the building, indicating the building's density. Among the buildings in Winnipeg, which one has the highest Floor-to-Height Ratio?",
+      "answers": [
+        "electric railway chambers"
+      ]
+    },
+    {
+      "id": "85e54c4224379fa75e8bb916f8014b3c",
+      "table_id": "tb_8133fbf2a9191a68",
+      "question": "What is the average prominence of mountain peaks in Morocco that have an elevation of at least 3000 meters and a col elevation of more than 1500 meters?",
+      "answers": [
+        "1718.33"
+      ]
+    },
+    {
+      "id": "07e3784215d49f389b838de4b2f8ff08",
+      "table_id": "tb_0128ee7c21a4044d",
+      "question": "Which country has the highest 'Total terrestrial vertebrates', and how is the difference compared to the country with the lowest?",
+      "answers": [
+        "Panama, 862"
+      ]
+    },
+    {
+      "id": "0e6bfa743fe904ddbfc8db43b39bfb3d",
+      "table_id": "tb_dba35b42adb769cc",
+      "question": "What is the total number of males in the 20-29 age group and the 30-39 age group?",
+      "answers": [
+        "18"
+      ]
+    },
+    {
+      "id": "b9c6c463d0a104019f3bd66c71816c25",
+      "table_id": "tb_4221b06c207ce829",
+      "question": "Which team, having participated in the 'gt1' class, had a co-driver named Peter Kox?",
+      "answers": [
+        "aston martin racing"
+      ]
+    },
+    {
+      "id": "b6219d257925aa2abc3e4511e5a2ac16",
+      "table_id": "tb_824e61191cc74539",
+      "question": "What is the average percentage of males across all states in India?",
+      "answers": [
+        "12.82"
+      ]
+    },
+    {
+      "id": "b4f1cccbee7620602901988934f47abf",
+      "table_id": "tb_3c5b2b08ea780a3d",
+      "question": "According to the table, what was the average score of the contestant from Texas in the competition?",
+      "answers": [
+        "9.266"
+      ]
+    },
+    {
+      "id": "3d4ce757ccae9604c0351525427960e7",
+      "table_id": "tb_3703ce4f9113087d",
+      "question": "Which country has the highest percentage of total freshwater withdrawal used for agricultural purposes in each country?",
+      "answers": [
+        "turkmenistan, guyana"
+      ]
+    },
+    {
+      "id": "3f1070733ba468d9d2a85dda55be4829",
+      "table_id": "tb_3703ce4f9113087d",
+      "question": "If  in kyrgyzstan the domestic use accounts for 39% of the total, how many billion cubic meters of freshwater is used domestically in kyrgyzstan?",
+      "answers": [
+        "7.69"
+      ]
+    },
+    {
+      "id": "6f65e885bfa8dc52b0cd93679c9acca7",
+      "table_id": "tb_136bfbb3b12d2c43",
+      "question": "Which team won the most titles in the period between 1968 and 1983, and what was the name of their winning coach in the year they won their first title?",
+      "answers": [
+        "new york cosmos, gordon bradley"
+      ]
+    },
+    {
+      "id": "ca00171fdb93e37efc302c26a7d0ec28",
+      "table_id": "tb_ff39426028765b48",
+      "question": "What is the total number of sterilizations performed on individuals aged 20-29 and 30-39 during the time period 'jul 1940 - jun 1950' and 'jul 1950 - jun 1960'?",
+      "answers": [
+        "2788"
+      ]
+    },
+    {
+      "id": "a91f81d1472de78a9c78cef99cf9e92c",
+      "table_id": "tb_b81ca1ab994d30fc",
+      "question": "According to the table, what is the total points scored by the song \"qyteti i dashurisë\" ?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "a44c1a6d08cd0dac4f0d91df912f222c",
+      "table_id": "tb_4a81d96e828f7ffc",
+      "question": "Population Density is calculated as the population (pop) divided by the area (km square), indicating the number of people per square kilometer. Which subregion has the highest average population density?",
+      "answers": [
+        "são joão da madeira"
+      ]
+    },
+    {
+      "id": "ddd1519eb6a5c5ff75883d73e61f6704",
+      "table_id": "tb_a12adbe85d87a286",
+      "question": "Which competition did the athlete participate where they achieved a position of 37th in the 20 km walk event?",
+      "answers": [
+        "World Race Walking Cup"
+      ]
+    },
+    {
+      "id": "9ecabd8f7a2216e40154f32530e59947",
+      "table_id": "tb_cf3ff20f4de2b1f1",
+      "question": "In which year did the crude birth rate (per 1000) exceed the crude death rate (per 1000) by the largest margin?",
+      "answers": [
+        "1985"
+      ]
+    },
+    {
+      "id": "cc21a2e2ee8475bf4f2f7e6bc0021832",
+      "table_id": "tb_862e355b00bc71ad",
+      "question": "What is the total number of locomotives built in the year 1909?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "df326b71a2a4177210d685c8bbd6cbf2",
+      "table_id": "tb_6981c8ee136ccf46",
+      "question": "Which nation ranked with a total of 8 medals, including 3 gold medals?",
+      "answers": [
+        "France"
+      ]
+    },
+    {
+      "id": "be9cbb9a182bb4bf349e35b9d80a915c",
+      "table_id": "tb_76bcc6b670bc8093",
+      "question": "How many more students are enrolled in the school with the highest enrollment compared to the school with the lowest enrollment?",
+      "answers": [
+        "1279"
+      ]
+    },
+    {
+      "id": "d462f4647ce89a206cfe3e7ecba1b28c",
+      "table_id": "tb_ef16288f50ef1d17",
+      "question": "In which year did the athlete win a gold medal in the Heptathlon event at the South American Championships in Peru, and what was the corresponding points score?",
+      "answers": [
+        "2009, 5578 pts"
+      ]
+    },
+    {
+      "id": "f98c79fd3e60a413ecc94008e44c91b3",
+      "table_id": "tb_0228764e2e8d9d95",
+      "question": "Which two stations have the smallest difference in passenger numbers between '2005 - 03' and '2008 - 09'?",
+      "answers": [
+        "bere ferrers"
+      ]
+    },
+    {
+      "id": "839734f9a3d8150f3099c50c3280af75",
+      "table_id": "tb_af672d745dd166f8",
+      "question": "What is the average profit (in US billion) of the top 5 companies in the table?",
+      "answers": [
+        "-3.24"
+      ]
+    },
+    {
+      "id": "ab5b14ac51dd877306340414b4b6f096",
+      "table_id": "tb_fe8bb0cbdcc7bfc0",
+      "question": "How much shorter was the average tenure of ambassadors who served between 1956 and 1969 compared to those who served between 1981 and 2001?",
+      "answers": [
+        "0.71"
+      ]
+    },
+    {
+      "id": "70d9755a3802ad91ea099532f8465915",
+      "table_id": "tb_fe8bb0cbdcc7bfc0",
+      "question": "What is the total number of years that all ambassadors served?",
+      "answers": [
+        "80"
+      ]
+    },
+    {
+      "id": "6861b3d742e8183a3955590530e6c805",
+      "table_id": "tb_fe8bb0cbdcc7bfc0",
+      "question": "Who has served the longest in this position?",
+      "answers": [
+        "Thomas Riley"
+      ]
+    },
+    {
+      "id": "0de7c3849d42dbb530462d3c2d393334",
+      "table_id": "tb_a91d2c8943e6e5b4",
+      "question": "How many films directed by Mostofa Sarwar Farooki were submitted to the Academy Awards?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "86e19cb374ce7c6940e9a9d467303067",
+      "table_id": "tb_667356f1769ae1d5",
+      "question": "Which episode had the lowest rating?",
+      "answers": [
+        "the reunion"
+      ]
+    },
+    {
+      "id": "86f27f6eb9945a8e587457aca56b0309",
+      "table_id": "tb_54398f6fe307cbb1",
+      "question": "Goal-to-Game Ratio is defined as a player's total goals scored divided by the total number of games played. According to this definition of Goal-to-Game Ratio, which club has the highest goal-to-game ratio in their career?",
+      "answers": [
+        "Stoke City"
+      ]
+    },
+    {
+      "id": "3e1a5d8854ccc78754eb3badc950a684",
+      "table_id": "tb_337d1490e9c13724",
+      "question": "What is the average percentage of votes for the Progressive Conservative party across all polling firms and dates?",
+      "answers": [
+        "69.75%"
+      ]
+    },
+    {
+      "id": "4b4ff8f17963fa7ba3edd5cae2c32abb",
+      "table_id": "tb_ab17f0a087cdc1e7",
+      "question": "What is the total number of wins by teams that have a win percentage greater than 0.7?",
+      "answers": [
+        "65"
+      ]
+    },
+    {
+      "id": "03ef349b3920a798e7c9e3b44589d702",
+      "table_id": "tb_ab17f0a087cdc1e7",
+      "question": "How many teams have a win percentage of 0.7 or higher?",
+      "answers": [
+        "14"
+      ]
+    },
+    {
+      "id": "50a1c817a7b50bcd7d9972f1f2ddeff9",
+      "table_id": "tb_3667afe6ad1bb60d",
+      "question": "In the context of demographics, the population dependency ratio is defined as the ratio of the population aged 0-10 and 60+ to the population aged 11-59. Based on the provided data, what is the approximate population dependency ratio in 2002?",
+      "answers": [
+        "52.66%"
+      ]
+    },
+    {
+      "id": "b32c2c1e4f5251447219723a5e32228a",
+      "table_id": "tb_5854acfa5f80e0ce",
+      "question": "Which city has the highest 'density (inhabitants / km 2 )', and how is the difference compared to the city with the lowest?",
+      "answers": [
+        "acqui terme, 490.7"
+      ]
+    },
+    {
+      "id": "aec52e6703eb3d70fd4ff9a2e54cbd0b",
+      "table_id": "tb_5854acfa5f80e0ce",
+      "question": "What is the difference in population between the 6th ranked city and the city 'acqui terme'?",
+      "answers": [
+        "144"
+      ]
+    },
+    {
+      "id": "1274eebbc02e9c74547f94c43fbd5cdb",
+      "table_id": "tb_5854acfa5f80e0ce",
+      "question": "What is the total population of the top 5 cities in the table?",
+      "answers": [
+        "206713"
+      ]
+    },
+    {
+      "id": "426ece7cddb74096a231a636656e3cd3",
+      "table_id": "tb_b4626d4e59bef15d",
+      "question": "What is the total number of students at the universities located in London?",
+      "answers": [
+        "38375"
+      ]
+    },
+    {
+      "id": "2db548f48fdb4c88e453aa5013ee9448",
+      "table_id": "tb_b4626d4e59bef15d",
+      "question": "Which university has the highest research funding, and how is the difference compared to the university with the lowest research funding(000)?",
+      "answers": [
+        "loughborough university,15160"
+      ]
+    },
+    {
+      "id": "8bdc298597130f0f71bea7bde0c671d2",
+      "table_id": "tb_898185e94137c12a",
+      "question": "If the total mintage of coins from 2002 to 2005 is divided equally among 5 people, how many coins would each person receive?",
+      "answers": [
+        "30796"
+      ]
+    },
+    {
+      "id": "afa6ff00100fcbf8556766a96d5e12f7",
+      "table_id": "tb_898185e94137c12a",
+      "question": "What is the total mintage of coins issued in the first 4 years (2002-2006) of the provided data?",
+      "answers": [
+        "193918"
+      ]
+    },
+    {
+      "id": "f05eecdcb6b316d67cfcdee33a48b838",
+      "table_id": "tb_898185e94137c12a",
+      "question": "What is the total mintage of all coins from 2002 to 2012?",
+      "answers": [
+        "418918"
+      ]
+    },
+    {
+      "id": "fbd83f8dbf53095ebbddef8abd5e4497",
+      "table_id": "tb_f2c5d71a79db7714",
+      "question": "What is the average issue price of coins released between 2002 and 2005?",
+      "answers": [
+        "32.45"
+      ]
+    },
+    {
+      "id": "5eb7d24afce65f474b46fe270f680c2e",
+      "table_id": "tb_f2c5d71a79db7714",
+      "question": "What is the average percentage increase in total mintage from one year to the next for the coins with an issue price of $34.95?",
+      "answers": [
+        "-12.45%."
+      ]
+    },
+    {
+      "id": "d277ebc4a7a4c1aec7fd73a98ae56d13",
+      "table_id": "tb_6e2cae0572b7b807",
+      "question": "In the context of TV ratings, the \"audience share\" is defined as the percentage of viewers watching a particular channel out of the total number of viewers watching TV at a given time. Based on this definition, which episode of the show had the highest audience share?",
+      "answers": [
+        "live final"
+      ]
+    },
+    {
+      "id": "50e30b3aec81d556db90cb2055da773b",
+      "table_id": "tb_5ab9d9ed96bebf37",
+      "question": "What is the total number of medals (M36 + M36B1 + M36B2) earned from May 1944 to August 1944?",
+      "answers": [
+        "475"
+      ]
+    },
+    {
+      "id": "b19bad70a2dd3e356e8c6d038fa2bfd3",
+      "table_id": "tb_0fbfbe8d6f37d8cd",
+      "question": "What is the award that \"Sunny Morning\" won in 2017, and in which edition of the Hollywood Music in Media Awards was it nominated?",
+      "answers": [
+        "Radio Music Awards, edition #8 (2017)"
+      ]
+    },
+    {
+      "id": "cf0df05f56fcaf06eb9a85d57a062ff9",
+      "table_id": "tb_6704f7f6fc17e72a",
+      "question": "In which year did the athlete achieve their personal best (PB) in the 200m event at the Asian Games?",
+      "answers": [
+        "2018"
+      ]
+    },
+    {
+      "id": "cbcc7b1e8b1ce02508f3c40557e13e0c",
+      "table_id": "tb_4df452402e00f225",
+      "question": "How many regions in Italy have a population of more than 4 million?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "3642133c0b09a25ffa48bd6356c3a58d",
+      "table_id": "tb_4df452402e00f225",
+      "question": "What is the total population of regions in Italy that have an area greater than 20000 square kilometers?",
+      "answers": [
+        "29270492"
+      ]
+    },
+    {
+      "id": "c8223578cf6dbfd367df3afbb270a180",
+      "table_id": "tb_4a4f2d2292a7cf81",
+      "question": "In the context of election data, a \"majority win\" is defined as a candidate receiving more than 50% of the total deputies and senators in a round. Based on the provided data, in which round did Miloš Zeman achieve his first majority win, if at all?",
+      "answers": [
+        "None"
+      ]
+    },
+    {
+      "id": "21ed2d8a7cbb07a4ae880fc3fdbe5cbb",
+      "table_id": "tb_ad16405497be5071",
+      "question": "In which year did the average speed of the vessels increase the most compared to the previous year?",
+      "answers": [
+        "1974"
+      ]
+    },
+    {
+      "id": "a391095376b9b00a461c12b58b5cf94b",
+      "table_id": "tb_d732a0fb14bb8752",
+      "question": "Which model has the highest CPU clock speed?",
+      "answers": [
+        "e2 - 2000"
+      ]
+    },
+    {
+      "id": "682533d22442892ff958f52e5523cead",
+      "table_id": "tb_c00b213c32ba57b8",
+      "question": "In which year did the team achieve the highest success rate?",
+      "answers": [
+        "2011"
+      ]
+    },
+    {
+      "id": "3f6993cc9f6540e04eaba1d69d6d69b6",
+      "table_id": "tb_c00b213c32ba57b8",
+      "question": "In which year did the team experience the largest increase in the number of wins compared to the previous year?",
+      "answers": [
+        "2012"
+      ]
+    },
+    {
+      "id": "8342f8f88ce2399ca4bc693cecf7efb4",
+      "table_id": "tb_c00b213c32ba57b8",
+      "question": "What is the total number of wins in 2008 and 2009?",
+      "answers": [
+        "17"
+      ]
+    },
+    {
+      "id": "a9196b8ddb587ea972419f2fec183f52",
+      "table_id": "tb_537d21047fb89635",
+      "question": "What is the average annual change in the 'district-wide' budget from 2001-2002 to 2006-2007?",
+      "answers": [
+        "835.6"
+      ]
+    },
+    {
+      "id": "b72cc43e9103fe48e3fff8a01511e6f1",
+      "table_id": "tb_2e66f251c8c5a7a9",
+      "question": "Which Telugu movie released in 1955 has a director who also directed a Tamil movie in 1956?",
+      "answers": [
+        "Ardhangi"
+      ]
+    },
+    {
+      "id": "78f1a1ec29ac20f339fbc3fb396b02d1",
+      "table_id": "tb_cbc18afcd648a5f5",
+      "question": "Which nation has a total of 13 medals ?",
+      "answers": [
+        "south korea"
+      ]
+    },
+    {
+      "id": "7a156d05e2c0428c864472f280530e0e",
+      "table_id": "tb_773c47710740e563",
+      "question": "What is the difference in points between the artist with the highest points and the average points of the top 3 artists?",
+      "answers": [
+        "27.33"
+      ]
+    },
+    {
+      "id": "371bc736c7ec115f86c9e1a7ddd9c568",
+      "table_id": "tb_773c47710740e563",
+      "question": "How many more points did the artist with the highest points score compared to the artist with the second-highest points score?",
+      "answers": [
+        "39"
+      ]
+    },
+    {
+      "id": "1aba704991b72a8107475d7fea800b42",
+      "table_id": "tb_ebbdde9adc94240a",
+      "question": "What is the total average daily flights of all routes combined?",
+      "answers": [
+        "115.7"
+      ]
+    },
+    {
+      "id": "f4c1e5dc8a423e313f0c765c75cae345",
+      "table_id": "tb_ebbdde9adc94240a",
+      "question": "If the average daily flights on the monte carlo ( mcm ) - nice ( nce ) route increase by 28%, how many average daily flights would there be on this route?",
+      "answers": [
+        "149.76"
+      ]
+    },
+    {
+      "id": "ce2930301220686e3acbc890a52ba84d",
+      "table_id": "tb_9687b5878d255547",
+      "question": "Based on the definition of the Arab demographic proportion as the percentage of Arabs in the total population, which metropolitan ring exhibits the highest Arab demographic proportion?",
+      "answers": [
+        "northern section"
+      ]
+    },
+    {
+      "id": "a9c67600eb25ab046e30bae4b5075d92",
+      "table_id": "tb_dceeb0857ba13746",
+      "question": "In which year did the percentage of Catholics decrease the most compared to the previous year?",
+      "answers": [
+        "2005"
+      ]
+    },
+    {
+      "id": "80ec47226c5b0cbb341420c031fe2f81",
+      "table_id": "tb_e92a7aec837f32a2",
+      "question": "What is the average number of viewers (in millions) for the first 5 episodes of the series?",
+      "answers": [
+        "15.61"
+      ]
+    },
+    {
+      "id": "9949f443a53a970598e8d3e4d400361b",
+      "table_id": "tb_4cace68d6bfd3036",
+      "question": "What is the event in which the athlete achieved a position of 2nd in the 2008 Asian Junior Championships?",
+      "answers": [
+        "800 m"
+      ]
+    },
+    {
+      "id": "f6ecd642029c0d49a2548e984de32a34",
+      "table_id": "tb_e8e18eabd26a11f3",
+      "question": "Which borough or census area has the highest number of lakes and reservoirs combined, based on the 's lake and gnis query link' and 's reservoir and gnis query link' columns?",
+      "answers": [
+        "yukon - koyukuk (ca)"
+      ]
+    },
+    {
+      "id": "439da477576bb07f8300853e210649dc",
+      "table_id": "tb_d259f7bae24ca8ee",
+      "question": "Which party has the highest percentage of votes, and how is the difference compared to the percentage of votes of the Forward Bloc (Ruikar) of India?",
+      "answers": [
+        "Indian National Congress, 37.37%"
+      ]
+    },
+    {
+      "id": "ee32b677b3e51d25608fcdbef787f33b",
+      "table_id": "tb_19431330127599d1",
+      "question": "Which gender has a higher number of literates, Male or Female?",
+      "answers": [
+        "Male"
+      ]
+    },
+    {
+      "id": "1ff37e4c567cfe5f66c6db366400f737",
+      "table_id": "tb_a074586a5761e9ff",
+      "question": "Which time has the lowest local magnitude?",
+      "answers": [
+        "27 november 1954"
+      ]
+    },
+    {
+      "id": "2cc20a5dd6173fffd764c084e131854e",
+      "table_id": "tb_3901bd2c5a316019",
+      "question": "How much greater is the value of 'dp / da' in the 2004 election compared to the 1999 election?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "c04b6beeac5ae498a58265f212f78fbb",
+      "table_id": "tb_3901bd2c5a316019",
+      "question": "What is the minimum number of additional 'dp / da' values needed for the 2003 floor-crossing event to surpass the total 'dp / da' values of the 1999 election event, assuming the average 'dp / da' value of the 2003 floor-crossing event remains the same?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "71857abad22fe712e19123f175c8fa76",
+      "table_id": "tb_416177403ed54ee0",
+      "question": "Which team, having played at Waverley Park in a year with a crowd size above 40,000, has the highest score margin?",
+      "answers": [
+        "essendon"
+      ]
+    },
+    {
+      "id": "1d89eced1aa8f63f0c2c2cce640a2209",
+      "table_id": "tb_c14ee36b6a3fddcd",
+      "question": "In 2005, what rank did the highest-rated indicator achieve?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "629103144efe26a2da56a953c77fa3f8",
+      "table_id": "tb_32efe1c4a731ed96",
+      "question": "How many nations have won at least one gold medal?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "6e909081b29bd08e4a7c528b6b5e1d84",
+      "table_id": "tb_19de1313eaadc854",
+      "question": "What is the total population of all places where Afrikaans is the most spoken language?",
+      "answers": [
+        "5954"
+      ]
+    },
+    {
+      "id": "e5309753c35c2748bbaaab0ab2655983",
+      "table_id": "tb_19de1313eaadc854",
+      "question": "Population Density is calculated as the total population of a place divided by its area in square kilometers. Based on this definition, which place in the table has the lowest population density?",
+      "answers": [
+        "remainder of the municipality"
+      ]
+    },
+    {
+      "id": "d3ff0f656633ba71cbecf712c6d234cd",
+      "table_id": "tb_f268aef40254e583",
+      "question": "Which 3 member states have the highest inhabitants per MEP?",
+      "answers": [
+        "spain, france, united kingdom"
+      ]
+    },
+    {
+      "id": "bf5aa174142f7c00d027c71cde38f669",
+      "table_id": "tb_a52166e92b2e1616",
+      "question": "In which year did the athlete achieve a personal best (PB) time in the Irish National Marathon Championship, and what was the venue for that event?",
+      "answers": [
+        "1982,Limerick"
+      ]
+    },
+    {
+      "id": "4cc489011d65d97a1a1c269bbcdd112d",
+      "table_id": "tb_a5429003883c7d31",
+      "question": "How many hand combinations have a payout of 100 or more for 1 credit?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "d4089b01cb0b1550e4df597512eb8eea",
+      "table_id": "tb_3ef0221090f24a7f",
+      "question": "What is the total number of students who took SAT subject tests in mathematics (both Level 1 and Level 2)?",
+      "answers": [
+        "259299"
+      ]
+    },
+    {
+      "id": "21f6f7538ed226cc54b563131618e08f",
+      "table_id": "tb_feb0f43c2a0dd569",
+      "question": "In which year did the work win an award for a song that was nominated for Song of the Year at the Grammy Awards?",
+      "answers": [
+        "2009"
+      ]
+    },
+    {
+      "id": "1c7c310b185c9507faa6e8b0f38a1213",
+      "table_id": "tb_5467c768f7b9c417",
+      "question": "Which team finished in a goal difference of 16?",
+      "answers": [
+        "Real Betis, Real Madrid B"
+      ]
+    },
+    {
+      "id": "e22a374e087942766de36d3bd733f72a",
+      "table_id": "tb_712e1820c85bcfb0",
+      "question": "What is the total quantity of orders placed in the earliest two years represented in the table?",
+      "answers": [
+        "31"
+      ]
+    },
+    {
+      "id": "aca822dccfa5b7a04abe4dd08ba88e50",
+      "table_id": "tb_613321753b10b182",
+      "question": "Which bishop had the longest tenure in office, and how is the difference compared to the average tenure of all the bishops?",
+      "answers": [
+        "Ásmundur Guðmundsson, 16.85"
+      ]
+    },
+    {
+      "id": "0c7c0eec637d1301f824d1e5069328d8",
+      "table_id": "tb_1ffd17729ec57938",
+      "question": "Which painter has the highest Composition score among all the painters in the table?",
+      "answers": [
+        "Guercino, Rubens"
+      ]
+    },
+    {
+      "id": "bb0fe05996adb719b61de0b575255ba1",
+      "table_id": "tb_1ffd17729ec57938",
+      "question": "What is the difference between the average 'Composition' score of the top 3 painters with the highest 'Expression' scores and the average 'Drawing' score of the bottom 5 painters with the lowest 'Color' scores?",
+      "answers": [
+        "0.87"
+      ]
+    },
+    {
+      "id": "6b1d72a62b98d5e4cc0ab30df170fe0d",
+      "table_id": "tb_b2a825ba95ac1ffb",
+      "question": "Fleet Utilization Rate is defined as the number of current destinations served by an airline divided by its passenger fleet size. According to this definition of Fleet Utilization Rate, which airline has the highest fleet utilization rate?",
+      "answers": [
+        "adria airways"
+      ]
+    },
+    {
+      "id": "43c234d2ebb2952c9539118b2183165c",
+      "table_id": "tb_485a9626985c4da7",
+      "question": "What is the total population of the top 5 provinces with the highest density, and what is the average area of these provinces?",
+      "answers": [
+        "5118195, 1218.56"
+      ]
+    },
+    {
+      "id": "30e6ed40f3b84d113ef8324a9b5b9b8a",
+      "table_id": "tb_485a9626985c4da7",
+      "question": "Which province has the highest population density, and how is the difference compared to the average population density of all provinces?",
+      "answers": [
+        "distrito nacional, 10013.87"
+      ]
+    },
+    {
+      "id": "199a04fdbb34f602ab199c202f64f5be",
+      "table_id": "tb_b4adea6f09112f8a",
+      "question": "What is the total amount of energy produced from wind power and biomass and waste in China and the United States in 2011?",
+      "answers": [
+        "283.6"
+      ]
+    },
+    {
+      "id": "f8d592d15f1611f0aa015d7ee3d75a23",
+      "table_id": "tb_b4adea6f09112f8a",
+      "question": "Wind Energy Share is calculated as the wind powe divided by the total energy production. Based on this definition, which country has the highest Renewable Energy Share in 2011?",
+      "answers": [
+        "united states"
+      ]
+    },
+    {
+      "id": "dd1027470afe8fe9ce4ed5c40e9bc93f",
+      "table_id": "tb_b4adea6f09112f8a",
+      "question": "In which year did the total energy production of the European Union exceed the total energy production of the United States?",
+      "answers": [
+        "2010"
+      ]
+    },
+    {
+      "id": "c3b5ccefd2f494f20227e5932ecc5f4a",
+      "table_id": "tb_3b4b4f8d6dd8bcaa",
+      "question": "In which year did the athlete win a gold medal in a 20 km event?",
+      "answers": [
+        "2010"
+      ]
+    },
+    {
+      "id": "8fe93b8586be52209d3d522455a43430",
+      "table_id": "tb_595247c49673444a",
+      "question": "In which year did the 'Political Rights' score first decrease by at least 2 point compared to the previous year?",
+      "answers": [
+        "1993"
+      ]
+    },
+    {
+      "id": "497d0cfbfd118d9d8bfe9c2b2c221aa9",
+      "table_id": "tb_7e4356fe423e8b6c",
+      "question": "What is the total number of tropical storms in the year with the highest number of major hurricanes between 1870 and 1878?",
+      "answers": [
+        "29"
+      ]
+    },
+    {
+      "id": "1b9e6880bae6250d652f23b7ae3c9102",
+      "table_id": "tb_c8f5954dc80ab35d",
+      "question": "What percentage of Black voters voted in 1960?",
+      "answers": [
+        "68"
+      ]
+    },
+    {
+      "id": "5a6a21f05be43637076dc55fd0420587",
+      "table_id": "tb_7e74bae162fbce52",
+      "question": "How many mountains in Tanzania have an elevation above 3000 meters and a prominence less than 3000?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "29c36dbc873ed833d3fdc8c19375453b",
+      "table_id": "tb_02097a7b7ce48c17",
+      "question": "How much larger is the area of the \"remainder of the municipality\" compared to the area of \"ladysmith\"?",
+      "answers": [
+        "2258.75"
+      ]
+    },
+    {
+      "id": "64b77c1e7f30ca236e405528bdeac502",
+      "table_id": "tb_2322d71573f602d8",
+      "question": "What is the average number of floors in buildings constructed from 1895 to 1980?",
+      "answers": [
+        "26.57"
+      ]
+    },
+    {
+      "id": "6237bbbb18e2f1614656f1730f37f02a",
+      "table_id": "tb_db874b7763397247",
+      "question": "Average Seat Density is calculated as the total number of seats divided by the total number of aircraft. Based on this definition, which aircraft type has the highest average seat density in the airline's fleet?",
+      "answers": [
+        "777-300ER"
+      ]
+    },
+    {
+      "id": "a4f6d7cb86e12d536c41b2a9a6bab3d2",
+      "table_id": "tb_81cc6ae727047e4d",
+      "question": "What is the average number of US viewers (in millions) for the episodes in Season 1?",
+      "answers": [
+        "8.45"
+      ]
+    },
+    {
+      "id": "69837e67a1ab18c4f912f97bf9c714bd",
+      "table_id": "tb_d6043e47b4153d81",
+      "question": "Who is the only player to have won both the men's singles and men's doubles titles in the same year, and what is that year?",
+      "answers": [
+        "henrik sörensen, 1994"
+      ]
+    },
+    {
+      "id": "c3ce5811d8041e247d700aa708d16934",
+      "table_id": "tb_34730c28f0cb8701",
+      "question": "What is the value in the year with the highest increase in value between 1850 and 1870?",
+      "answers": [
+        "387203"
+      ]
+    },
+    {
+      "id": "446d154f4598fc77bc4835e5b9c1b831",
+      "table_id": "tb_5bf1f7dde8fab194",
+      "question": "Barangay Density is calculated as the number of barangays divided by the area in square kilometers. Which city/municipality has the highest barangay density?",
+      "answers": [
+        "cardona"
+      ]
+    },
+    {
+      "id": "e98478f17f738dd3bdd2ff3352d71381",
+      "table_id": "tb_5bf1f7dde8fab194",
+      "question": "How many cities/municipalities have a population density of over 3000 per km square?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "22ca06f97417eaae94a58549e8bfd1d4",
+      "table_id": "tb_ab6360a20b50427f",
+      "question": "In the context of racing, a \"podium finish\" is defined as a driver finishing in the top three positions (first, second, or third) in a race. Based on the provided data, which driver has achieved the most podium finishes in their career?",
+      "answers": [
+        "daniël willemsen"
+      ]
+    },
+    {
+      "id": "bdfc75083d56bd5610e9b315a8439e1b",
+      "table_id": "tb_ab6360a20b50427f",
+      "question": "What is the total number of races won by Daniël Willemsen?",
+      "answers": [
+        "68"
+      ]
+    },
+    {
+      "id": "0c698f73ee431f8e473ef3bda75f5427",
+      "table_id": "tb_cbccc1b30098ef19",
+      "question": "What is the average number of appearances (apps) per year by Castleford Tigers from 2005 to 2009?",
+      "answers": [
+        "25.6"
+      ]
+    },
+    {
+      "id": "042e0ea557cc503992dd7e6fd9630480",
+      "table_id": "tb_212df26d5f4bb543",
+      "question": "What is the total 2010 population (in thousands) of the top 5 districts with the highest GDP per capita?",
+      "answers": [
+        "4351"
+      ]
+    },
+    {
+      "id": "9fd3d8839e4a861d3caeef557dc78e70",
+      "table_id": "tb_212df26d5f4bb543",
+      "question": "How many districts have a 2008 GDP per capita (USD) above 6700?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "65e3fbcba3509cbc4e19cdf82a8c15da",
+      "table_id": "tb_9318d3da9ed3a761",
+      "question": "What is the average revenue of the top 5 companies in the 'banking' industry?",
+      "answers": [
+        "30147.88"
+      ]
+    },
+    {
+      "id": "e64c2ddce62c76ba41e5c576b72b1ac4",
+      "table_id": "tb_9318d3da9ed3a761",
+      "question": "What is the total revenue of all companies in the oil industry?",
+      "answers": [
+        "838478.3"
+      ]
+    },
+    {
+      "id": "63359e8db2964276d15c92a05ec20ffb",
+      "table_id": "tb_9318d3da9ed3a761",
+      "question": "How many companies in the banking industry are listed in the table?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "be18c465eb0851ea697b232017a9c7dc",
+      "table_id": "tb_0b2f31a82dafa38e",
+      "question": "How many songs written by Glen Campbell were released in the 1980s?",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "d36f751dac69318f27f101ed13b4710a",
+      "table_id": "tb_2cb4939d345bd5c3",
+      "question": "What is the total number of medals won by all nations listed in the table?",
+      "answers": [
+        "42"
+      ]
+    },
+    {
+      "id": "daa1e132c435be7e111cbe2363bb2c23",
+      "table_id": "tb_72b50742d330d023",
+      "question": "According to the table, which nation won 1 gold medal and no silver or bronze medals?",
+      "answers": [
+        "benin, quebec, cape verde, ivory coast"
+      ]
+    },
+    {
+      "id": "240b0d45a41eb8f3b90989092af6da7b",
+      "table_id": "tb_fc5b4cd9f58b8fe3",
+      "question": "How many agents have a melting point below 0 degrees?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "4e80fbf0d66501d5c2478b9cf0ab9df3",
+      "table_id": "tb_22c273c3ab2f583b",
+      "question": "Which canton has the highest number of years of kindergarten legally required?",
+      "answers": [
+        "zurich, basel - stadt, st gallen, thurgau"
+      ]
+    },
+    {
+      "id": "bdfcc7e1bb6dc5eef09456c8ba56f46d",
+      "table_id": "tb_22c273c3ab2f583b",
+      "question": "How many cantons have 'yes' in the 'separate secondary schools' column?",
+      "answers": [
+        "18"
+      ]
+    },
+    {
+      "id": "01b8f8e3ea00672844eb858c29324c9e",
+      "table_id": "tb_62443576a70f7ef5",
+      "question": "In which year did the athlete achieve their best position in the 800m event at the World Championships?",
+      "answers": [
+        "2013"
+      ]
+    },
+    {
+      "id": "0bf3ab8f74244dfca72c5290d44e6f3e",
+      "table_id": "tb_ba25dff5f249d95e",
+      "question": "What is the payout for a \"four of a kind, 2-4\" hand when betting 3 credits?",
+      "answers": [
+        "300"
+      ]
+    },
+    {
+      "id": "fb233753896ca878c04484eeb4f019b9",
+      "table_id": "tb_419a5f4819d5abfd",
+      "question": "How many points did the llanhilleth rfc score in the league season?",
+      "answers": [
+        "37"
+      ]
+    },
+    {
+      "id": "f26088bc16a0ad142dc69de97dfd6227",
+      "table_id": "tb_8f3b6ea703a5478d",
+      "question": "Which solution has the highest concentration in mmol/L, considering the values in the '(mmol / l)' column?",
+      "answers": [
+        "normal saline, d5ns"
+      ]
+    },
+    {
+      "id": "95f0dcfec48507cc665cc640daf4fe9d",
+      "table_id": "tb_eaa1fb99a52e1646",
+      "question": "Which player has won the most titles in men's singles and men's doubles combined, considering only the years between 1975 and 1982?",
+      "answers": [
+        "victor yusim"
+      ]
+    },
+    {
+      "id": "c73a6bab38248ecb331733bcd07ebde8",
+      "table_id": "tb_9d034938444229f2",
+      "question": "In which season did the driver win 13 races ?",
+      "answers": [
+        "2011"
+      ]
+    },
+    {
+      "id": "6f0c7a01a5ffb8e87c006f7416fbd895",
+      "table_id": "tb_79869648edb12180",
+      "question": "What is the total number of children among all the marriages that took place in 1846?",
+      "answers": [
+        "20"
+      ]
+    },
+    {
+      "id": "014370ad3782b15438323d1134044f19",
+      "table_id": "tb_8f48d0ba71777d15",
+      "question": "How many mountains in Papua New Guinea have an elevation of 3000 meters or more?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "7ee09fe1d48c37e52e56c6ac5615fb80",
+      "table_id": "tb_66f5eac1448ccc36",
+      "question": "What is the average number of storeys of the top 3 buildings by rank that were completed before 1980?",
+      "answers": [
+        "20.3"
+      ]
+    },
+    {
+      "id": "663af775c49891f680893517237e7158",
+      "table_id": "tb_07e8fe4881569d45",
+      "question": "How many transcription factors have an occurrence count greater than 1?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "ea29c3703787096422647ea08ceb19f9",
+      "table_id": "tb_54fab1b809348db9",
+      "question": "What is the average elevation of districts in the Cusco region that have an elevation above 4700 meters?",
+      "answers": [
+        "4769"
+      ]
+    },
+    {
+      "id": "be0223bd4b1d4dcfcb9bf7d3351329b3",
+      "table_id": "tb_ef81a17671023360",
+      "question": "What is the total population of all districts in the city?",
+      "answers": [
+        "1652171"
+      ]
+    },
+    {
+      "id": "b23a9876b3db50bf256522a0342f666d",
+      "table_id": "tb_9f277586540832ac",
+      "question": "In the context of the NFL draft, the \"pick efficiency\" of a college is calculated as the total number of players drafted from that college divided by the total number of players drafted in the round. Based on this definition, which college has the highest pick efficiency in the first 10 rounds of the draft?",
+      "answers": [
+        "alabama"
+      ]
+    },
+    {
+      "id": "56035c2708fa70250d3e771b00e74871",
+      "table_id": "tb_c30727a0fde4ea49",
+      "question": "What is the average annual increase in issue price from 2007 to 2011?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "1c199a20dd01cf16dfb6eaaa838339ba",
+      "table_id": "tb_f3af7dd6ecf0e1a9",
+      "question": "What is the minimum percentage increase in the Manchu population required in the \"north\" region to surpass the total Manchu population in the \"liaoning\" region, assuming the total population in both regions remains constant?",
+      "answers": [
+        "77.73%"
+      ]
+    },
+    {
+      "id": "3ba617b11797d522d5c51bdb6d6cd313",
+      "table_id": "tb_f3af7dd6ecf0e1a9",
+      "question": "What is the total population of all regions in China where the percentage of Manchu population is greater than 5%?",
+      "answers": [
+        "3123625869"
+      ]
+    },
+    {
+      "id": "3b8eafab24cc0cc641819cebe50d9764",
+      "table_id": "tb_40af087e5250c097",
+      "question": "Canal Lock Density is calculated as the total number of locks divided by the length of the canal in miles. Based on this definition, which canal has the highest lock density?",
+      "answers": [
+        "Crinan Canal"
+      ]
+    },
+    {
+      "id": "8c3668697e8601047edef065555855fc",
+      "table_id": "tb_3ab14fbf3fbc0099",
+      "question": "Duma Seat Share Change is defined as the variation in the percentage of seats held by each political party in the Russian Duma from one legislative period to another. Based on this definition, what is the Duma Seat Share Change of the Constitutional Democratic Party (Kadets) from the First Duma to the Second Duma?",
+      "answers": [
+        "-87"
+      ]
+    },
+    {
+      "id": "894156fdcc6661fd7ec5038fb090c32a",
+      "table_id": "tb_6e32d6b7d8f5a15d",
+      "question": "In the context of USAAF personnel statistics, the \"Overseas Rate\" is calculated as the total number of personnel overseas divided by the total USAAF personnel, multiplied by 100, indicating the percentage of personnel deployed overseas. On which date did the USAAF have the highest Overseas Rate?",
+      "answers": [
+        "30 April 1945"
+      ]
+    },
+    {
+      "id": "9294abdf58d2fa73160b9131f16ec61d",
+      "table_id": "tb_a1b5aef2a0580522",
+      "question": "What is the difference in PSI values between the province with the highest PSI value and the province with the lowest PSI value?",
+      "answers": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "7b6040473988da74ffaf42edf90be4a9",
+      "table_id": "tb_a5f90b16ecf0768a",
+      "question": "In which year did the athlete achieve their highest ranking in the Javelin throw event at the Olympic Games?",
+      "answers": [
+        "2000"
+      ]
+    },
+    {
+      "id": "d8ac38ac5b42068555d9ce6ab619d048",
+      "table_id": "tb_0d2e77b881539eed",
+      "question": "What is the average number of episodes per season for 'The Wire' between 2002 and 2004?",
+      "answers": [
+        "18.33"
+      ]
+    },
+    {
+      "id": "6bc66e615a997f940cbf90d8fd3c4936",
+      "table_id": "tb_bc2668d6c4c1eaf3",
+      "question": "In gymnastics, the Event Score Average is calculated as the average of the final score and qualifying score for a given event. What is the event with the highest Event Score Average in the 2008 Olympic Trials?",
+      "answers": [
+        "all around"
+      ]
+    },
+    {
+      "id": "ffc1869f9aac5f709590340ef8a8e4cb",
+      "table_id": "tb_bc2668d6c4c1eaf3",
+      "question": "What is the average change in the qualifying score for the 'all around' event from the 'olympic trials' to the 'us championships' in 2008?",
+      "answers": [
+        "0.65"
+      ]
+    },
+    {
+      "id": "ad90ad414ff991cd2c1aed8154091536",
+      "table_id": "tb_b2f98ba3db0c8d72",
+      "question": "In which year did the athlete achieve their personal best time in the 20 km walk event at the African Championships?",
+      "answers": [
+        "2008"
+      ]
+    },
+    {
+      "id": "27f4204a35777e335600e3f00a4cd9fe",
+      "table_id": "tb_eeff0483e3f3b9ba",
+      "question": "Airport Capacity Utilization Rate is defined as the percentage of the total airport capacity that is currently in use. Based on this definition, which airport has the highest Airport Capacity Utilization Rate?",
+      "answers": [
+        "belo horizonte"
+      ]
+    },
+    {
+      "id": "94a9383e2a483fdd061810759e892812",
+      "table_id": "tb_4e7009e1d9b046b8",
+      "question": "If a player wins with a \"natural royal flush\" and a \"four of a kind\" in two separate games, both with a 3-credit bet, how much would they win in total?",
+      "answers": [
+        "915"
+      ]
+    },
+    {
+      "id": "31d0f57a11ed01b643d02e560eee8c05",
+      "table_id": "tb_5fa760a7ff0727aa",
+      "question": "Which women's singles champion has won the most titles among those who have also won a mixed doubles title?",
+      "answers": [
+        "kamila augustyn"
+      ]
+    },
+    {
+      "id": "20f1697077ffa4073a621235d1da13c6",
+      "table_id": "tb_986862423e490b96",
+      "question": "Which crater has the largest diameter?",
+      "answers": [
+        "cleopatra"
+      ]
+    },
+    {
+      "id": "2883b5cdde8c423fe83ae9741807b51a",
+      "table_id": "tb_986862423e490b96",
+      "question": "How many craters are there with a diameter (km) larger than 33?",
+      "answers": [
+        "15"
+      ]
+    },
+    {
+      "id": "5c61003ff264d8ec6019f2440dce475e",
+      "table_id": "tb_986862423e490b96",
+      "question": "What is the total diameter of all craters with a diameter greater than 40 km?",
+      "answers": [
+        "601.3"
+      ]
+    },
+    {
+      "id": "a5de47ae8731889ae862729fb82127b2",
+      "table_id": "tb_748c5807fe1c228f",
+      "question": "How many cost categories have a percentage increase greater than 5% from 2017 to 2018?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "552dcdcf1bd1de6d19d74f2ecab53af8",
+      "table_id": "tb_a9fa6b8eb9e59271",
+      "question": "What is the total average rating of all TV dramas in the table?",
+      "answers": [
+        "321"
+      ]
+    },
+    {
+      "id": "020c4e86f2a942c2b0dbebb4919584d2",
+      "table_id": "tb_de6c6507ecf5e041",
+      "question": "If the GDP per capita of flevoland decreases by 37%, what would be the new GDP per capita?",
+      "answers": [
+        "12246.57"
+      ]
+    },
+    {
+      "id": "e367ed190aaf27d2df92a69e9b72a409",
+      "table_id": "tb_8026cd0544eca0b3",
+      "question": "What is the total number of Indians and Pakistanis admitted in the year 2005?",
+      "answers": [
+        "35716"
+      ]
+    },
+    {
+      "id": "651dfed1dce61e46914adf0a239b0c9a",
+      "table_id": "tb_8026cd0544eca0b3",
+      "question": "What is the total number of people from all nationalities admitted over the 8-year period from 2000 to 2008?",
+      "answers": [
+        "423174"
+      ]
+    },
+    {
+      "id": "07f3911a00b6469405023dc34740b916",
+      "table_id": "tb_8026cd0544eca0b3",
+      "question": "How many years had more than 25000 Indians admitted?",
+      "answers": [
+        "9"
+      ]
+    },
+    {
+      "id": "e8e5c45d05e0e2447b058f67b3f038b5",
+      "table_id": "tb_2d21a268cd5a5a9d",
+      "question": "Which season did the driver achieve the highest number of wins?",
+      "answers": [
+        "2004"
+      ]
+    },
+    {
+      "id": "cf78a80569325500f2aa429285c98f5e",
+      "table_id": "tb_2d21a268cd5a5a9d",
+      "question": "How many racing series did the driver participate in during the 2004-2007 season?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "decc298deb2a1a9e15c9b0ee355acc96",
+      "table_id": "tb_2d21a268cd5a5a9d",
+      "question": "In the context of racing, Win Rate is calculated as the total number of wins divided by the total number of races, multiplied by 100, indicating a driver's ability to win races. In which series the dirver has the highest Win Rate?",
+      "answers": [
+        "formula junior 1600 spain"
+      ]
+    },
+    {
+      "id": "9b632c8dd2d708565ac1d9c18d8753f6",
+      "table_id": "tb_d95dffdec3878235",
+      "question": "If the R class in service at the start of 1931 was 11, and 1 locomotive was withdrawn, what was the number of R class in service at the end of 1931?",
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "id": "8c08ad04ed79ae9165b5ae54d1c489bd",
+      "table_id": "tb_d95dffdec3878235",
+      "question": "What is the average number of locomotives withdrawn per year from 1935 to 1943?",
+      "answers": [
+        "1160.5"
+      ]
+    },
+    {
+      "id": "04ee0f17194c6801d956b34508e32420",
+      "table_id": "tb_a123c6d444cd0b85",
+      "question": "How many times did the captain who led the United States to the most victories captain the team?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "5111df4c8ab0075f11805502915ebcf7",
+      "table_id": "tb_f6093fd92fd36129",
+      "question": "What is the difference between the total number of Primary schools in the top 3 countries with the most Primary schools and the total number of Career-related schools in all countries?",
+      "answers": [
+        "583"
+      ]
+    },
+    {
+      "id": "6d5a29c8692998263afaebffb5c4654c",
+      "table_id": "tb_dee01e1f585393d0",
+      "question": "In which season did Liverpool score the highest total number of goals in the Premier League?",
+      "answers": [
+        "1994–95"
+      ]
+    },
+    {
+      "id": "1fec869ba7e574c14ff02cefcb4b3f83",
+      "table_id": "tb_dee01e1f585393d0",
+      "question": "Goal Percentage is defined as the ratio of goals scored to the total number of appearances made by a player or a team in a specific season or overall career. What is the Goal Percentage of Liverpool in the 1995-1996 season?",
+      "answers": [
+        "18.87%"
+      ]
+    },
+    {
+      "id": "b71bb2ae2d5e19e17c816355f55ec3d8",
+      "table_id": "tb_dee01e1f585393d0",
+      "question": "What is the total number of goals scored by Liverpool in the Premier League?",
+      "answers": [
+        "55"
+      ]
+    },
+    {
+      "id": "101130aa9241715f197257e7a2821303",
+      "table_id": "tb_dee01e1f585393d0",
+      "question": "How many seasons did Liverpool play in the Premier League?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "2e09024d7ebcee21c3bd33ae5f07e020",
+      "table_id": "tb_270bad6709f83e35",
+      "question": "How much greater is the average annual rainfall in the 'v - valparaíso' region compared to the 'ii - antofagasta' region?",
+      "answers": [
+        "389.5"
+      ]
+    },
+    {
+      "id": "e1c02ab4252451db510a47d2d9f7f227",
+      "table_id": "tb_025c4bd8209140f3",
+      "question": "What is the total increase in German imports from Poland and Danzig between 1934 and 1939?",
+      "answers": [
+        "62.7"
+      ]
+    },
+    {
+      "id": "64f31b68d7052ca9bcddb9bce9bca59b",
+      "table_id": "tb_025c4bd8209140f3",
+      "question": "Which country had the highest German imports in 1939, and how does it compare to its German imports in 1934?",
+      "answers": [
+        "Poland and Danzig, 62.7"
+      ]
+    },
+    {
+      "id": "dcee3efa18d9eb2b672f632300e2df53",
+      "table_id": "tb_a387280ac642b3c0",
+      "question": "HIV Awareness Rate is calculated as the percentage of people in a state who are aware of HIV.  Among the states with a males' rank higher than 10, which state has the highest HIV Awareness Rate for females?",
+      "answers": [
+        "manipur"
+      ]
+    },
+    {
+      "id": "da3b06794c40fc042b0b94985865f012",
+      "table_id": "tb_a387280ac642b3c0",
+      "question": "Which state has the highest HIV awareness percentage among females?",
+      "answers": [
+        "manipur"
+      ]
+    },
+    {
+      "id": "1eeb4d900062e9c62b8ffb728e07c584",
+      "table_id": "tb_07de08e840b4e831",
+      "question": "What is the total population of the top 5 counties in 1948?",
+      "answers": [
+        "2844677"
+      ]
+    },
+    {
+      "id": "85f02843832ba639726c2aed89720e35",
+      "table_id": "tb_179d4f2d5da4d391",
+      "question": "What is the total increase in net assets over the 3-year period from 2005/2006 to 2007/2008?",
+      "answers": [
+        "4910084"
+      ]
+    },
+    {
+      "id": "6c43b934f20ce71710bfb837d0fbc556",
+      "table_id": "tb_93a0897d3275b061",
+      "question": "Which year had the highest number of injuries (in thousands of US dollars) according to the provided data?",
+      "answers": [
+        "2001"
+      ]
+    },
+    {
+      "id": "a5a2c7fb09f32d5546caa62d152930f8",
+      "table_id": "tb_93a0897d3275b061",
+      "question": "What is the total number of injuries (in thousands of US dollars) in the three-year period with the highest average CPSC toy safety funding?",
+      "answers": [
+        "598"
+      ]
+    },
+    {
+      "id": "a8f73d171ce1a708942eea5752a1eb05",
+      "table_id": "tb_c0c8dc99024db8e0",
+      "question": "What is the total number of enrolled men and women in the regions where the 'e / vap ratio total' is greater than 105%?",
+      "answers": [
+        "6303623"
+      ]
+    },
+    {
+      "id": "53b60df40c509bb2ad5b686fa130486c",
+      "table_id": "tb_1285104752b5e803",
+      "question": "How many banks have total assets of more than 10,000 million TL?",
+      "answers": [
+        "15"
+      ]
+    },
+    {
+      "id": "6d38c7ec1308824230451156f31f1f00",
+      "table_id": "tb_48c4eecb4088fee1",
+      "question": "What is the total number of medals won by switzerland ?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "1307e6264752997dde75a6bd237b9e28",
+      "table_id": "tb_181be86d14528336",
+      "question": "What is the total amount of winnings for all drivers who drove a Chevrolet car, and which driver among them has the highest winnings?",
+      "answers": [
+        "2880210, tony stewart"
+      ]
+    },
+    {
+      "id": "195f4751f33beb034c12cad860c293c0",
+      "table_id": "tb_181be86d14528336",
+      "question": "In the context of NASCAR racing, \"Points Per Lap\" is defined as the total points earned by a driver divided by the total number of laps completed. Which driver has the highest Points Per Lap in this dataset?",
+      "answers": [
+        "brian vickers"
+      ]
+    },
+    {
+      "id": "f2b0448d8f1a65a43b44bd17198bf0ea",
+      "table_id": "tb_c669398d71318130",
+      "question": "Which manager had the highest winning percentage (wins/games) in their tenure?",
+      "answers": [
+        "stump merrill"
+      ]
+    },
+    {
+      "id": "d0a1f61b05fa1d4c1cada744578f10e0",
+      "table_id": "tb_93795b0320c3ac99",
+      "question": "What is the average market value of companies in the oil and gas industry that have sales of at least 300 billion?",
+      "answers": [
+        "269.28"
+      ]
+    },
+    {
+      "id": "fcab7ee2a7af6e69d38af98c9e830fdb",
+      "table_id": "tb_f9b16905dd2ec231",
+      "question": "Which locomotive was built in the earliest year, and how is the difference of its build year compared to the locomotive built in the latest year?",
+      "answers": [
+        "62xx, 81"
+      ]
+    },
+    {
+      "id": "13268aef491b17ad2d89c67d8bfa336d",
+      "table_id": "tb_f9b16905dd2ec231",
+      "question": "Locomotive Service Life is defined as the duration between the 'entered service' and 'withdrawn' dates for a locomotive. Based on this definition, what was the longest Locomotive Service Life of the locomotive?",
+      "answers": [
+        "121"
+      ]
+    },
+    {
+      "id": "158a8706e601b768ff8c590bc09bb9ed",
+      "table_id": "tb_f2533967291ecc23",
+      "question": "In which year did the leader's party win the highest percentage of national votes, and how much higher was it compared to the percentage of national votes won in the previous year?",
+      "answers": [
+        "1965, 0.80%"
+      ]
+    },
+    {
+      "id": "1c1d37530bd2c11ec40404ff6b0089ec",
+      "table_id": "tb_f2533967291ecc23",
+      "question": "If the number of national votes in 1965 was increased by 10%, how many national votes would there be?",
+      "answers": [
+        "19341839"
+      ]
+    },
+    {
+      "id": "463ca07b585e49a35a8e1e657c4b9cf2",
+      "table_id": "tb_f2533967291ecc23",
+      "question": "What is the average percentage of national votes won by all leaders in the table?",
+      "answers": [
+        "37.64%"
+      ]
+    },
+    {
+      "id": "1e0891ff9db2d97d00d2b1f5d12142cd",
+      "table_id": "tb_bdb760f7b7f082f9",
+      "question": "What is the average value of the \"Pin (Tip)\" column?",
+      "answers": [
+        "38"
+      ]
+    },
+    {
+      "id": "1d88ca6fdff3b3e0089571e8c933e316",
+      "table_id": "tb_bdb760f7b7f082f9",
+      "question": "Which color combination has a higher 'Pin (Tip)' value, White/Blue or Red/Blue?",
+      "answers": [
+        "Red/Blue"
+      ]
+    },
+    {
+      "id": "a6bf1a5c7ab44c8674bb88b508865392",
+      "table_id": "tb_e181a9a6a604f8ce",
+      "question": "How many cities have a residential monthly usage of 1000 kwh above 12?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "292273783eb28ae67577c7ae703155c7",
+      "table_id": "tb_0416f758e3f3289d",
+      "question": "In which year did the athlete achieve their best position in the 1500 m event at the Olympic Games?",
+      "answers": [
+        "2012"
+      ]
+    },
+    {
+      "id": "0e1c11b51f0f810b21d0e25a20b82fc1",
+      "table_id": "tb_0e31572e9955957e",
+      "question": "How much higher is the average score of the top-ranked couple compared to the average score of the bottom-ranked couple?",
+      "answers": [
+        "9.8"
+      ]
+    },
+    {
+      "id": "521d1b7034109e2055b6a1c236319eb3",
+      "table_id": "tb_0e31572e9955957e",
+      "question": "What is the average total points of all couples who have performed more than 10 dances?",
+      "answers": [
+        "353.2"
+      ]
+    },
+    {
+      "id": "8cf0ed38375271dc4e7e1b2c750a206f",
+      "table_id": "tb_0e31572e9955957e",
+      "question": "In the context of dance competitions, the \"Dance Efficiency\" metric is defined as the total points earned by a couple divided by the number of dances they performed. Based on this definition, which couple has the highest Dance Efficiency in this competition?",
+      "answers": [
+        "brooke & derek"
+      ]
+    },
+    {
+      "id": "fa409ae64ba45abe8542615ebf93a304",
+      "table_id": "tb_7600145999a49752",
+      "question": "Which economy had the highest GDP per capita as of 2012 (PPP)?",
+      "answers": [
+        "singapore"
+      ]
+    },
+    {
+      "id": "b878f1ad3f7646fcd7ede1bc02533f33",
+      "table_id": "tb_cc88c8a0dcae560b",
+      "question": "Which election year had the highest percentage of party list votes?",
+      "answers": [
+        "1969"
+      ]
+    },
+    {
+      "id": "12419b5c2150c7e8e68d32f85ffc9faf",
+      "table_id": "tb_5c786ba9c9a0e71f",
+      "question": "What is the total s ton that has the highest increase from the previous year between 2000 and 2006?",
+      "answers": [
+        "3527469"
+      ]
+    },
+    {
+      "id": "2b3b7a5385423b924d7fda58d40a95e6",
+      "table_id": "tb_5c786ba9c9a0e71f",
+      "question": "In which year did the US experience a higher percentage increase in domestic steel tonnage compared to foreign total steel tonnage?",
+      "answers": [
+        "2002, 2003"
+      ]
+    },
+    {
+      "id": "fc54ee44f3ad6ef357adb7681ae26e35",
+      "table_id": "tb_a264840ad48c2306",
+      "question": "How many counties have a per capita income between $18,000 and $27,000?",
+      "answers": [
+        "22"
+      ]
+    },
+    {
+      "id": "e336ac7f52f83faceebebcb4dc2d1cc6",
+      "table_id": "tb_9fcb6e82b8a592ae",
+      "question": "Prohibition Support Rate is defined as the percentage of people in a jurisdiction who are in favor of prohibition. Based on this definition, which jurisdiction has the highest Prohibition Support Rate?",
+      "answers": [
+        "prince edward island"
+      ]
+    },
+    {
+      "id": "d0a81a29b19bb9b01e0e01329ad80112",
+      "table_id": "tb_9fcb6e82b8a592ae",
+      "question": "How many jurisdictions had more than 70% of votes in favor of prohibition?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "d7b545735f844944b02b05fe0343cb44",
+      "table_id": "tb_c24e9c8a9104b9b9",
+      "question": "According to the table, how many tries did Llandeilo RFC score in the season?",
+      "answers": [
+        "136"
+      ]
+    },
+    {
+      "id": "260a34f57017a544911195cfb1908186",
+      "table_id": "tb_6344f822a3358d71",
+      "question": "Which institution has the highest enrollment?",
+      "answers": [
+        "southern oregon university"
+      ]
+    },
+    {
+      "id": "447813cef258e268820b0788458283ad",
+      "table_id": "tb_6344f822a3358d71",
+      "question": "What is the difference in enrollment between the institution with the highest enrollment and the institution with the lowest enrollment?",
+      "answers": [
+        "5702"
+      ]
+    },
+    {
+      "id": "5921991ef07b397dfd587a30c770faea",
+      "table_id": "tb_91e47d21b291c1c7",
+      "question": "How many delegates from Metro Manila won a pageant title?",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "566c9200cea18c995a6c5cfb3ef59f71",
+      "table_id": "tb_09250353f86555fe",
+      "question": "What is the total intake of all 'primary' schools that have a 'dcsf number' less than 2200?",
+      "answers": [
+        "60"
+      ]
+    },
+    {
+      "id": "676e45fc03dc0b9f312ff42d35bda0d1",
+      "table_id": "tb_2e4eaaad6edfbe01",
+      "question": "In which year did the athlete win the gold medal in the 200m event at the European Junior Championships?",
+      "answers": [
+        "2011"
+      ]
+    },
+    {
+      "id": "ac4ea376af826244678bb8ef6a0e024b",
+      "table_id": "tb_787fdbd3e7f4a2ef",
+      "question": "What is the total commissioned capacity (in MW) of all power plants in Himachal Pradesh?",
+      "answers": [
+        "1251"
+      ]
+    },
+    {
+      "id": "13daefeaa77341d83862c3671bc59d42",
+      "table_id": "tb_aa706ebd8bc34f99",
+      "question": "In which year did the number of Conservative councillors increase the most compared to the previous year?",
+      "answers": [
+        "1966"
+      ]
+    },
+    {
+      "id": "f70dbcddfad0dc93b70e326d3001cb0c",
+      "table_id": "tb_ecaf80bda33c2370",
+      "question": "What is the difference in elevation (in meters) between the highest peak and the lowest peak in the table?",
+      "answers": [
+        "2851"
+      ]
+    },
+    {
+      "id": "7836545f3321d5afd884f55b7532878a",
+      "table_id": "tb_c849fb158b1d9e31",
+      "question": "Which two universities have the smallest difference in enrollment, and what is the difference?",
+      "answers": [
+        "nashville , tennessee, jackson , tennessee, 19"
+      ]
+    },
+    {
+      "id": "0a53ffc65168d29f6a0784ec6741ffb0",
+      "table_id": "tb_1491c303a8ab84be",
+      "question": "How many diesel cars are listed in the table?",
+      "answers": [
+        "111"
+      ]
+    },
+    {
+      "id": "540d28c2cbf41498a2124f3d4f025339",
+      "table_id": "tb_0c355fe1f3154d35",
+      "question": "What is the average population density of municipalities with an area greater than 700 km 2 and a human development index above 0.7?",
+      "answers": [
+        "211.19"
+      ]
+    },
+    {
+      "id": "767d183aa02457793092c2e983eeb612",
+      "table_id": "tb_0c355fe1f3154d35",
+      "question": "What is the average population density of all municipalities in the table?",
+      "answers": [
+        "150.55"
+      ]
+    },
+    {
+      "id": "4ee382645d542fe6e3f05e71925c5cb8",
+      "table_id": "tb_91ae3c5cd7c6f768",
+      "question": "What is the total number of films that participated in the festival across all years from 2012 to 2014?",
+      "answers": [
+        "1062"
+      ]
+    },
+    {
+      "id": "a9c6bb106c8d9b69f6a9d3ca47f411ba",
+      "table_id": "tb_960831113ba9aa3f",
+      "question": "Which player, who has scored the most points in a single year, also has the highest number of rebounds in the same year?",
+      "answers": [
+        "jermaine o'neal ,al harrington,tyler hansbrough"
+      ]
+    },
+    {
+      "id": "778d5867ab2d923842d759b0fafccd12",
+      "table_id": "tb_ca52cda5eaa525c2",
+      "question": "What is the average percentage change in the values from 1996 to 2004 for each region in the table?",
+      "answers": [
+        "36.22%."
+      ]
+    },
+    {
+      "id": "f19e3c32d88171eb59e66dc31967bf2d",
+      "table_id": "tb_ca52cda5eaa525c2",
+      "question": "What is the average value of the 2001 general election across all regions in Italy?",
+      "answers": [
+        "6.16"
+      ]
+    },
+    {
+      "id": "d5f9a7bbcbc5f26735c8f332d75a2c36",
+      "table_id": "tb_402d65b653718858",
+      "question": "Which region has the highest rainfall by volume (km³/year)?",
+      "answers": [
+        "huetar atlántico"
+      ]
+    },
+    {
+      "id": "0ecf1f8053cb29605b45444c598621f3",
+      "table_id": "tb_815eab13a91e35d9",
+      "question": "What is the average mintage (proof) of coins issued in the first 5 years of the 2000s?",
+      "answers": [
+        "55034.8"
+      ]
+    },
+    {
+      "id": "3122e367beb2513ff31cd9040b8f9547",
+      "table_id": "tb_5273e3b464596114",
+      "question": "Which place has the largest 'area (km 2 )', and how is the difference compared to the place with the smallest 'area (km 2 )'?",
+      "answers": [
+        "remainder of the municipality, 2197.39"
+      ]
+    },
+    {
+      "id": "3cebc683797d8ddec38b47f86d1c2eb0",
+      "table_id": "tb_b606bc969c9d4114",
+      "question": "In which year did the driver earn $411,728 in winnings?",
+      "answers": [
+        "1994"
+      ]
+    },
+    {
+      "id": "9eb17e466a9ae8c241c276e69e368046",
+      "table_id": "tb_5f22f14d5c432d2f",
+      "question": "What is the average number of performances per year between 2004 and 2013?",
+      "answers": [
+        "864.6"
+      ]
+    },
+    {
+      "id": "2b669ab729a6f80978bb96a605eebf5c",
+      "table_id": "tb_0673f154b85814e8",
+      "question": "Which high school showed the greatest increase in numerical value from 2007 to 2011?",
+      "answers": [
+        "James A. Garfield High School"
+      ]
+    },
+    {
+      "id": "63778f1c58e40f5f1d126bdcb4c30665",
+      "table_id": "tb_0673f154b85814e8",
+      "question": "What is the average score of Francisco Bravo Medical Magnet High School from 2007 to 2011?",
+      "answers": [
+        "818.4"
+      ]
+    },
+    {
+      "id": "75161f5694422778f9358fe477854946",
+      "table_id": "tb_e61d22dbab4d79bc",
+      "question": "In which year did the athlete win the most gold medals in a single South Pacific Games?",
+      "answers": [
+        "1969, 1971, 1975"
+      ]
+    },
+    {
+      "id": "577472b9c44b101799d923f48cd30454",
+      "table_id": "tb_dba4d8a04cf2dbbc",
+      "question": "How many states have a value greater than 0.3 in the 2001-05 time period?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "251b26a4fad061d606ee5854eae48f42",
+      "table_id": "tb_720fd65c0089dc1b",
+      "question": "What is the total number of employees in 2012 for employers in the 'healthcare' and 'education' industries?",
+      "answers": [
+        "113900"
+      ]
+    },
+    {
+      "id": "01029e3c959b99916ea9d73a107a87bf",
+      "table_id": "tb_a66bb11582ef83f9",
+      "question": "According to the table, which player won the championship and how many points did they win?",
+      "answers": [
+        "novak djokovic, 2000"
+      ]
+    },
+    {
+      "id": "2c2b2f4c7e4731dc5f241888ad978878",
+      "table_id": "tb_308f953035bcb389",
+      "question": "If the total number of Jews in the top 3 metro areas is approximately 2,200,000, what is the average number of Jews in each of these metro areas?",
+      "answers": [
+        "733333"
+      ]
+    },
+    {
+      "id": "e4b977fd1814a0d762ac090b2882b94f",
+      "table_id": "tb_308f953035bcb389",
+      "question": "Which metro area has the highest 'number of jews (wjc)' and what's the difference when it compares to the metro area with the lowest?",
+      "answers": [
+        "new york city, 1542000"
+      ]
+    },
+    {
+      "id": "8065c33205330460aa2d2afbc1da62b2",
+      "table_id": "tb_dc2e5519c31bf92a",
+      "question": "In the context of cheerleading competitions, the \"Average Skill Score\" is calculated as the average of the scores in the basic elements, tumbling, stunts, and tosses/pyramids categories. Which team has the highest Average Skill Score?",
+      "answers": [
+        "school of saint anthony ssa seagulls"
+      ]
+    },
+    {
+      "id": "accf35669852e1aaaf42099aaeb188bb",
+      "table_id": "tb_dc2e5519c31bf92a",
+      "question": "What is the average score in the 'tumbling' category across all teams?",
+      "answers": [
+        "52.08"
+      ]
+    },
+    {
+      "id": "412f39ec15ed20c84370029b2ff39ce5",
+      "table_id": "tb_22296dd8b2cd66f4",
+      "question": "In which year did the organization 'Transparency International' publish the highest-ranked index?",
+      "answers": [
+        "2011"
+      ]
+    },
+    {
+      "id": "9f6acb3e258123c6d0841b052d95505f",
+      "table_id": "tb_22296dd8b2cd66f4",
+      "question": "What is the average rank of the indices published by Transparency International?",
+      "answers": [
+        "28"
+      ]
+    },
+    {
+      "id": "7dcf69b8604e3dd7f98f12ad742452c4",
+      "table_id": "tb_7a5bacac64101334",
+      "question": "What is the total number of bills originally cosponsored by the legislator in the years where they sponsored more than 50 bills?",
+      "answers": [
+        "854"
+      ]
+    },
+    {
+      "id": "a79cd8ec27af6973720047fe8cd8e217",
+      "table_id": "tb_dc7adfd560ee2c5c",
+      "question": "What is the total number of jury votes received by artists who made it to the 'final'?",
+      "answers": [
+        "37"
+      ]
+    },
+    {
+      "id": "9906ab8178857b83190810e410ce4ea2",
+      "table_id": "tb_dc7adfd560ee2c5c",
+      "question": "In the context of music competitions, the “Tele Efficiency\" of an artist is defined as the ratio of total votes received to the televotes. Based on this definition, which artist had the highest Tele Efficiency in this competition?",
+      "answers": [
+        "ángeles vela"
+      ]
+    },
+    {
+      "id": "7b4144d4fe9ab8f84ad391281875782a",
+      "table_id": "tb_9d33d8927de6bbb8",
+      "question": "In which year did this athlete win both the Senior PGA Championship and Senior Players Championship titles？",
+      "answers": [
+        "1986"
+      ]
+    },
+    {
+      "id": "c1636b31680a83b5463cbc8c13e26500",
+      "table_id": "tb_5fe2c5f061d88758",
+      "question": "What is the total number of 12-inch guns on all ships?",
+      "answers": [
+        "24"
+      ]
+    },
+    {
+      "id": "432da69c8bf6e4c02ea05c70a4369a81",
+      "table_id": "tb_9416ed3debb66a6f",
+      "question": "What is the difference between the upper index kcal/nm³ of propane and the lower index kcal/nm³ of propane?",
+      "answers": [
+        "1559"
+      ]
+    },
+    {
+      "id": "eae1a64ad02ae9914eb8a1342a67b276",
+      "table_id": "tb_50bc046a3840bf13",
+      "question": "What is the total number of votes cast in the counties where Obama received more than 60% of the votes?",
+      "answers": [
+        "443589"
+      ]
+    },
+    {
+      "id": "f54fdc8f3471782a34be35f0f3e38535",
+      "table_id": "tb_552923f6597431c2",
+      "question": "How much higher is the elevation of the mountain with the highest elevation than the mountain with the lowest elevation?",
+      "answers": [
+        "1207"
+      ]
+    },
+    {
+      "id": "8e11fccdc147a157e7d7e9471759e877",
+      "table_id": "tb_afdda369c14c0620",
+      "question": "What is the average number of viewers (in millions) for all episodes that had a rating of 6.0 or higher?",
+      "answers": [
+        "11.52"
+      ]
+    },
+    {
+      "id": "43859ed558c9b8dec9c579e0c53bae1e",
+      "table_id": "tb_afdda369c14c0620",
+      "question": "What is the total number of viewers (in millions) for episodes that have a rating/share of 3.0 or higher and a rank (timeslot) of 1?",
+      "answers": [
+        "67.68"
+      ]
+    },
+    {
+      "id": "e3569f6407cc27dec6d090871fb8eba9",
+      "table_id": "tb_afdda369c14c0620",
+      "question": "How many episodes had a rating of 5.3 or higher?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "39987999e1badc7cd1a6f52f52b106cc",
+      "table_id": "tb_602ae8e346f3fa00",
+      "question": "Rating Growth is defined as the change in rating divided by the current rating, expressed as a percentage. According to this definition of Rating Growth, which centre has the highest rating growth?",
+      "answers": [
+        "tallinn"
+      ]
+    },
+    {
+      "id": "31725a5bb8447511b205abce4655d29c",
+      "table_id": "tb_b09d2ab5a03f0c73",
+      "question": "What is the total number of live births from 1950-1955 to 1975-1980?",
+      "answers": [
+        "78000"
+      ]
+    },
+    {
+      "id": "5493c5c3be6eea36c6ff32cce6255f8c",
+      "table_id": "tb_8c9ea13ece59b9d6",
+      "question": "Aircraft Fleet Capacity Change is defined as the variation in the total seating capacity of an airline's fleet over a specified period. Based on this definition, how did the total seating capacity of the airline's fleet change from 2004 to 2008?",
+      "answers": [
+        "244"
+      ]
+    },
+    {
+      "id": "9bd2405b2c4d9af26013351147098518",
+      "table_id": "tb_c9ea31ee9fe11aca",
+      "question": "Which city has the lowest GDP per capita in thousands of ID?",
+      "answers": [
+        "istanbul"
+      ]
+    },
+    {
+      "id": "2d9cd413bf7d15b7e92be8a8a9a12efb",
+      "table_id": "tb_f244627c82f6763e",
+      "question": "Which award did the individual win in 2003 for their performance in the movie \"Road to Perdition\"?",
+      "answers": [
+        "Young Artist Award"
+      ]
+    },
+    {
+      "id": "17e82bd1b98d9b57f10c9dfa4b93ead8",
+      "table_id": "tb_0e9427e4acc5f368",
+      "question": "What is the percentage change in the value of 'l (mh / km)' when the 'frequency (hz)' increases from 1 to 100k, assuming the ratio of 'g (î¼s / km)' to 'c (nf / km)' remains constant?",
+      "answers": [
+        "5.25"
+      ]
+    },
+    {
+      "id": "7dcfc5012f532ebc8d16d2622ebdb2e6",
+      "table_id": "tb_0e9427e4acc5f368",
+      "question": "How many frequency measurements have a resistance value greater than 180?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "73a54b17717bad013f15c02d5d9b870e",
+      "table_id": "tb_3a1a9e2dfa88868c",
+      "question": "What is the percentage increase in the number of passed students from 2005 to 2010?",
+      "answers": [
+        "34.73%"
+      ]
+    },
+    {
+      "id": "3fe39c5bce73bdbc9e6340b961bbefe7",
+      "table_id": "tb_362d0e15b5f4940b",
+      "question": "Which nation ranked 4th in terms of gold medals won?",
+      "answers": [
+        "united states"
+      ]
+    },
+    {
+      "id": "56af57cfe3097874ce49535911e9f039",
+      "table_id": "tb_362d0e15b5f4940b",
+      "question": "Which nation ranked 4th in the medal count ?",
+      "answers": [
+        "united states"
+      ]
+    },
+    {
+      "id": "5f02d6b560d63b1cf6b30cd39d7a208c",
+      "table_id": "tb_24c3e993b82fda0e",
+      "question": "In which city did the team win the most matches in 2001, and what was the score of their first win in that city?",
+      "answers": [
+        "nicosia (cyp), 3 - 0"
+      ]
+    },
+    {
+      "id": "f72902b09ecc9fc2500e114d8c7519c2",
+      "table_id": "tb_1a983352443a639e",
+      "question": "How many years had 3 or fewer hurricanes?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "ef1ef44158bf1967bb2671216a01b4a9",
+      "table_id": "tb_1a983352443a639e",
+      "question": "In the context of tropical storms, the Hurricane Severity Index (HSI) is calculated as the sum of the number of hurricanes and major hurricanes, divided by the total number of tropical storms, indicating the severity of the storm season. What year had the highest Hurricane Severity Index?",
+      "answers": [
+        "1860, 1866"
+      ]
+    },
+    {
+      "id": "ea5ef854f4eee8168e738c24f77b6a19",
+      "table_id": "tb_1a983352443a639e",
+      "question": "In which year did the number of tropical storms increase the most compared to the previous year?",
+      "answers": [
+        "1865"
+      ]
+    },
+    {
+      "id": "991bb7236167d5557333f1dc881d2110",
+      "table_id": "tb_a4f0c4a173d5acc2",
+      "question": "Which team did the driver participate with in the 2007 Eurocup Formula Renault 2.0 series?",
+      "answers": [
+        "sg drivers project"
+      ]
+    },
+    {
+      "id": "439db62b2f229dcaeb0119cc11f4ab08",
+      "table_id": "tb_e1a18c23fc7db560",
+      "question": "What is the average US Chart position of songs released by the artist from 1942 to 1946?",
+      "answers": [
+        "10.18"
+      ]
+    },
+    {
+      "id": "bed1537e5c13daddd4f6e6802f8c835a",
+      "table_id": "tb_e1a18c23fc7db560",
+      "question": "In which year did the song with the highest US chart position and the song with the lowest US chart position release?",
+      "answers": [
+        "1952, 1953"
+      ]
+    },
+    {
+      "id": "11350d07a1d5ec9d9456ad95693e2072",
+      "table_id": "tb_e1a18c23fc7db560",
+      "question": "What is the average US Chart position of the songs released in 1944?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "60effd85ac81cca8bbca69134e0b73a5",
+      "table_id": "tb_e1a18c23fc7db560",
+      "question": "What is the average US chart position of all songs in the table?",
+      "answers": [
+        "11.71"
+      ]
+    },
+    {
+      "id": "0b5b037022d36184f582c1aaf15969ad",
+      "table_id": "tb_0c60edfcd4fe36d8",
+      "question": "What is the average size in cents of the intervals with a just ratio that involves the number 11?",
+      "answers": [
+        "380.49"
+      ]
+    },
+    {
+      "id": "2617d273bcf353520cf20eae1c1f4259",
+      "table_id": "tb_46db41ae012cc820",
+      "question": "How many more years was the 'Empress of Austria' in service compared to the 'Cyclops'?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "be503c55c3cf1fbec022f0311349e163",
+      "table_id": "tb_46e9eeb355f11eab",
+      "question": "How much did the average issue price increase the most compared to the previous year?",
+      "answers": [
+        "445"
+      ]
+    },
+    {
+      "id": "14589564537e0fa57c15bf886ea80d23",
+      "table_id": "tb_46e9eeb355f11eab",
+      "question": "Which year has the highest average issue price, and how is the difference compared to the average issue price of the lowest years?",
+      "answers": [
+        "2010, 663"
+      ]
+    },
+    {
+      "id": "d2db16edd343270475522cf1f70b86c6",
+      "table_id": "tb_469f60273c1d3b53",
+      "question": "How many 3-pointers did Alpha Ambrose Kargbo make in the given games?",
+      "answers": [
+        "15"
+      ]
+    },
+    {
+      "id": "d494234ecc77e5ad04517a99c500b01b",
+      "table_id": "tb_6537b10ef6389c90",
+      "question": "Which player, who has won the men's singles title and also won the mixed doubles title at least twice in the same year?",
+      "answers": [
+        "jeliazko valkov, stilian makarski"
+      ]
+    },
+    {
+      "id": "0595618d0746974966d38bb82fc99faf",
+      "table_id": "tb_5720f38f67223267",
+      "question": "What is the average rating of episodes that have a viewership of at least 10 million and are ranked within the top 3 in their timeslot?",
+      "answers": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "a6b444f9bff38624cc77a5eb368f41c2",
+      "table_id": "tb_c10fb6e60d556f29",
+      "question": "What is the average increase in issue price per year from 2005 to 2010?",
+      "answers": [
+        "102"
+      ]
+    },
+    {
+      "id": "65aadc9add4b1a42f5b5071d6a16cfd6",
+      "table_id": "tb_6b45a633f314ac46",
+      "question": "How many individuals have a 'Number' value greater than 1500?",
+      "answers": [
+        "14"
+      ]
+    },
+    {
+      "id": "8963b2bbf83a74ac3f2e64e267e36a64",
+      "table_id": "tb_ff3a16fefc41b167",
+      "question": "Eurovision Song Contest Points Average is defined as the average number of points received by a country's entry in the contest. What is the Eurovision Song Contest Points Average for countries whose language is not English?",
+      "answers": [
+        "52.79"
+      ]
+    },
+    {
+      "id": "1aad7f91605843765c973d07d7f8c341",
+      "table_id": "tb_ff3a16fefc41b167",
+      "question": "How many songs are in the French language?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "285c59f7f980d49b638f546b5d11d7ef",
+      "table_id": "tb_d5f5f9a7153c40b8",
+      "question": "What is the capital of Australia, according to the table?",
+      "answers": [
+        "canberra"
+      ]
+    },
+    {
+      "id": "9ed3912eda93df5274890d914b69329e",
+      "table_id": "tb_9ce34d0e8cba08a1",
+      "question": "What is the average number of Indians admitted per year from 2000 to 2010?",
+      "answers": [
+        "26625.45"
+      ]
+    },
+    {
+      "id": "993a7fd34ef053762ab118cd5ae0a3c0",
+      "table_id": "tb_9ce34d0e8cba08a1",
+      "question": "How many Indians were admitted in 2005?",
+      "answers": [
+        "22141"
+      ]
+    },
+    {
+      "id": "07ff6fa731c9061bf28789d3352ccd5c",
+      "table_id": "tb_64b9bd1d3dac628c",
+      "question": "In the dairy industry, the Failure Rate is defined as the number of samples failed divided by the total number of samples taken. Based on this definition, which dairy producer has the lowest Failure Rate?",
+      "answers": [
+        "inner mongolia yili industrial group"
+      ]
+    },
+    {
+      "id": "c5e88a53c5cf14366e0d42de7eb6ab13",
+      "table_id": "tb_c5ed0dec61c2a2a1",
+      "question": "What is the average number of days served by the top 5 ranked governors?",
+      "answers": [
+        "3618.4"
+      ]
+    },
+    {
+      "id": "6f016ae8920e8b6c0534d39de0ddbdc9",
+      "table_id": "tb_c5ed0dec61c2a2a1",
+      "question": "Which governor served for a longer period, Calvin L. Rampton or Mike Leavitt?",
+      "answers": [
+        "Calvin L. Rampton"
+      ]
+    },
+    {
+      "id": "d4f2e8dcb5e636fd8ee662f635c1f588",
+      "table_id": "tb_cb1f9bcc20d08335",
+      "question": "How many conferences have occurrences in the year 1996?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "683bd6790af412784782f32319148ce8",
+      "table_id": "tb_e617810ec0128f8e",
+      "question": "What is the fastest 800m time among those who have participated in the World Championships and have achieved a position of 5th or higher?",
+      "answers": [
+        "1:45.61"
+      ]
+    },
+    {
+      "id": "38f99d0e172d93c9772406669a71d12e",
+      "table_id": "tb_b5c9084c44a3fbae",
+      "question": "Which place had the highest number of Prisoners of War (PoW)?",
+      "answers": [
+        "Bardia"
+      ]
+    },
+    {
+      "id": "666b1d906e698c14c9fabe3d2d383be9",
+      "table_id": "tb_dc5e9f07954d9047",
+      "question": "Which player has the highest total goals among all players in the table?",
+      "answers": [
+        "luke beckett"
+      ]
+    },
+    {
+      "id": "4f1d765413de5719e856a8856cbea802",
+      "table_id": "tb_dc5e9f07954d9047",
+      "question": "How many players have scored more than 3 goals in total?",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "8bbcb834cd1f78b5fdea62a28c9746d5",
+      "table_id": "tb_dc5e9f07954d9047",
+      "question": "What is the difference in total goals scored by the top-scoring forward (fw) and the top-scoring midfielder (mf) in the league?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "3b25f146ef2692abc071056934ba47e7",
+      "table_id": "tb_e17512f62d7ce9f8",
+      "question": "How many countries have a population of over 50 million according to the 2013 projection?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "73195d923251e56c5bfb25f8d9f98cfd",
+      "table_id": "tb_33a2b4b68c2fb397",
+      "question": "Which mountain has the highest elevation (m) among those in greece?",
+      "answers": [
+        "mount ida"
+      ]
+    },
+    {
+      "id": "afe452325ae2a67d28cd447dd37686d6",
+      "table_id": "tb_657e4fda9fdeddf7",
+      "question": "Which trainer has trained the most winners with a winning time of less than 2:02 minutes?",
+      "answers": [
+        "william i mott"
+      ]
+    },
+    {
+      "id": "0d30032f9b5ffaf48989a02191dbb9c9",
+      "table_id": "tb_e4969f44f95c94cc",
+      "question": "Medal Efficiency is calculated as the total number of gold medals won by a nation divided by its total number of medals won. Based on this definition, which nation has the highest medal efficiency?",
+      "answers": [
+        "soviet union"
+      ]
+    },
+    {
+      "id": "dd391b7413df643849f40644296aab34",
+      "table_id": "tb_677d5c0927e9b02b",
+      "question": "What is the total number of people deported from all regions listed in the table?",
+      "answers": [
+        "18533.76"
+      ]
+    },
+    {
+      "id": "5876f5eaa7677055acaf8f89e1215cd8",
+      "table_id": "tb_2db6279bd8061c88",
+      "question": "In the context of orphan demographics, \"AIDS-related orphans\" refers to the number of orphans who have lost one or both parents due to AIDS. Based on the provided data, which year has most of AIDS-related orphans among all orphans?",
+      "answers": [
+        "2001"
+      ]
+    },
+    {
+      "id": "cfc333f2e1854df6737ffb8535ee51e5",
+      "table_id": "tb_2db6279bd8061c88",
+      "question": "Which country had the highest percentage of orphans as a percentage of all children in 2001?",
+      "answers": [
+        "malawi (2001)"
+      ]
+    },
+    {
+      "id": "bb90b881cb1866965d29b1c24871be7f",
+      "table_id": "tb_2db6279bd8061c88",
+      "question": "Which country has the highest percentage of AIDS-related orphans as a percentage of total orphans in 2001, and how does it compare to the percentage of AIDS-related orphans in uganda in the same year?",
+      "answers": [
+        "botswana, 19.4"
+      ]
+    },
+    {
+      "id": "b24100d2cb5ed9ab25a7fdadf8258089",
+      "table_id": "tb_a74320d1bc9096ca",
+      "question": "What is the total number of individuals in the age groups between 10 and 35?",
+      "answers": [
+        "15153"
+      ]
+    },
+    {
+      "id": "a8454c4b7a751ca5e68091f9a3a49a58",
+      "table_id": "tb_a74320d1bc9096ca",
+      "question": "Which age group has the highest percentage of the population, and what's the difference when it compares to the age group with the lowest percentage?",
+      "answers": [
+        "22 - 35, 14.21"
+      ]
+    },
+    {
+      "id": "b706776a23c7b8fc4d8036047a48890e",
+      "table_id": "tb_abf26302b97faed7",
+      "question": "Which team is currently in 3rd position in the league?",
+      "answers": [
+        "12 de octubre"
+      ]
+    },
+    {
+      "id": "d30106ae342799d7eb4975e6b88790d0",
+      "table_id": "tb_6ba4bc4afc8c92ea",
+      "question": "How many episodes were there in total across Seasons 1, 2, and 3?",
+      "answers": [
+        "116"
+      ]
+    },
+    {
+      "id": "42761f0622ad3513894ab3472e8982bf",
+      "table_id": "tb_6ba4bc4afc8c92ea",
+      "question": "What is the average number of episodes per season for seasons that have at least 40 episodes, and premiered between October and December?",
+      "answers": [
+        "46"
+      ]
+    },
+    {
+      "id": "0150c6f2c5f3a2b3ea7326b41446cbf3",
+      "table_id": "tb_21af2714dbcaddcf",
+      "question": "What is the average value of `c_x (metre)` across all regions?",
+      "answers": [
+        "444.73"
+      ]
+    },
+    {
+      "id": "615fe8039d2c84220b9f383b5e287a50",
+      "table_id": "tb_257bce1124c15d45",
+      "question": "According to the table, what was the crude birth rate (per 1000) in 1995?",
+      "answers": [
+        "12.6"
+      ]
+    },
+    {
+      "id": "5d0f2b303e9271a48109c4d6b80206d8",
+      "table_id": "tb_257bce1124c15d45",
+      "question": "Which year had the highest crude birth rate (per 1000) in the given time period?",
+      "answers": [
+        "1980"
+      ]
+    },
+    {
+      "id": "1b9948ab23157ac39233152f4b88fba6",
+      "table_id": "tb_257bce1124c15d45",
+      "question": "How many years had a natural change of more than 150 and death of less than 350?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "a420bb044e68533fb84926d477b77a1b",
+      "table_id": "tb_9d0ce1397b9b481f",
+      "question": "Which author, who wrote a book with a narrator named Katherine Kellgren, also wrote a book that won the award in 2013?",
+      "answers": [
+        "elizabeth fama"
+      ]
+    },
+    {
+      "id": "f07268ae170e01fb4f8bb1bd2e7ed14b",
+      "table_id": "tb_b6ca2396f4bc5a29",
+      "question": "GDP per Square Kilometer is calculated as the total GDP of a country divided by its area in square kilometers. Based on this definition, which country has the highest GDP per Square Kilometer?",
+      "answers": [
+        "united kingdom"
+      ]
+    },
+    {
+      "id": "78701cee63f205291b864544107432ef",
+      "table_id": "tb_38ed7e3b13f88782",
+      "question": "What is the total increase in medals from 2009 to 2011 for the top 3 countries?",
+      "answers": [
+        "135828"
+      ]
+    },
+    {
+      "id": "5e11f9ff05e83e303176745b3b36274b",
+      "table_id": "tb_38ed7e3b13f88782",
+      "question": "Can you rank the top 3 countries that have shown the most improvement in their values from 2009 to 2011?",
+      "answers": [
+        "china, argentina, chile"
+      ]
+    },
+    {
+      "id": "ee38d1e26018264f906e82e45b85e4d8",
+      "table_id": "tb_565d308574e67177",
+      "question": "What was the ranking of guangdong in 2008?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "c195eb7689321829b33cdc40c5931ad3",
+      "table_id": "tb_528d1558fd78f61a",
+      "question": "What is the average time of all athletes in the table?",
+      "answers": [
+        "48.98"
+      ]
+    },
+    {
+      "id": "a1e8eb2edd205ca85ff3310d4a0ad0eb",
+      "table_id": "tb_be9960fd243c5762",
+      "question": "Which nation has a total of 57 medals ?",
+      "answers": [
+        "Puerto Rico"
+      ]
+    },
+    {
+      "id": "269d45d8e00d4b4d76981406ea14ce69",
+      "table_id": "tb_46ef03caaba319d1",
+      "question": "What is the difference in performance between the High-efficiency air source heat pump (ASHP) at 35 °C and the Ground source heat pump (GSHP) at 35 °C?",
+      "answers": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "3c12603df3f93729c1be1358706a887f",
+      "table_id": "tb_193469d6fd2a4d50",
+      "question": "What is the total mintage of coins issued in 2004?",
+      "answers": [
+        "75932"
+      ]
+    },
+    {
+      "id": "ba50a0e8eb4cb8d333a99027ae817059",
+      "table_id": "tb_6f9a9bf08064ee31",
+      "question": "What is the difference between the highest and lowest metabolic rates among the female animals?",
+      "answers": [
+        "1228.4."
+      ]
+    },
+    {
+      "id": "f51a77d4ffba1aedfe3cc6743ed3e054",
+      "table_id": "tb_6f9a9bf08064ee31",
+      "question": "Which animal has the highest metabolic rate among all the females?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "684c9fa318ef837c0a57761f539136a0",
+      "table_id": "tb_57edd8fe8bdf8f5e",
+      "question": "What is the difference in maximum pressure (in bar) between the ammunition type with the largest external area and the ammunition type with the smallest external area?",
+      "answers": [
+        "600"
+      ]
+    },
+    {
+      "id": "1feeafc0b774633c4b7070d7295d0b2a",
+      "table_id": "tb_719f8a99ea8da88a",
+      "question": "What is the average number of podiums achieved by a team in a single season?",
+      "answers": [
+        "1.57"
+      ]
+    },
+    {
+      "id": "876647763592d2d08384449540eb212d",
+      "table_id": "tb_a99a53b0f6a4e1c3",
+      "question": "How many more reported offenses of 'larceny - theft' were there compared to 'burglary'?",
+      "answers": [
+        "1166"
+      ]
+    },
+    {
+      "id": "b08634d7cd884455337211051bbfc115",
+      "table_id": "tb_a99a53b0f6a4e1c3",
+      "question": "How many types of violent crimes are reported in the table?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "73cc123cf088d1762671001ecd08190f",
+      "table_id": "tb_cf2ae48bac950183",
+      "question": "Which nation ranked with a total of 6 medals?",
+      "answers": [
+        "russia"
+      ]
+    },
+    {
+      "id": "7341c70da411447ef71639df09d1b994",
+      "table_id": "tb_00fb1961b653c7eb",
+      "question": "What is the average weight (kg/m) of all the ismb beams in the table?",
+      "answers": [
+        "70.63"
+      ]
+    },
+    {
+      "id": "87d27673443cdd977986ee4fe7ece98b",
+      "table_id": "tb_00fb1961b653c7eb",
+      "question": "Which beam type has the highest moment of inertia in torsion (j) among all the options?",
+      "answers": [
+        "ismb 750 173"
+      ]
+    },
+    {
+      "id": "e15204a55dd9aa141e95354c91a62bd0",
+      "table_id": "tb_d7fbe36860165d23",
+      "question": "What is the total error (in cents) of the intervals with the smallest sizes (in steps)?",
+      "answers": [
+        "36.2"
+      ]
+    },
+    {
+      "id": "9c67f976517e940f4c621cc43685f9f1",
+      "table_id": "tb_8f207a10cbbb05a4",
+      "question": "In which year did the athlete achieve a higher position in the Triple jump event at the Asian Championships compared to the World Championships?",
+      "answers": [
+        "2013"
+      ]
+    },
+    {
+      "id": "2188238068289d7a4408ca02a059bc48",
+      "table_id": "tb_25da33153db81555",
+      "question": "In which year did the athlete win a gold medal in the 100 m event?",
+      "answers": [
+        "2007"
+      ]
+    },
+    {
+      "id": "6ba14be153d5a11f0caeebe3e441125d",
+      "table_id": "tb_05c9fdb4a481b846",
+      "question": "What is the percentage increase in the total number of trailers from 1923 to 1927?",
+      "answers": [
+        "146.25%"
+      ]
+    },
+    {
+      "id": "b991baa4ea3f9da3acf4bea043fd5b4d",
+      "table_id": "tb_b864b5c67e29e637",
+      "question": "Which nation ranked 3rd in the competition ?",
+      "answers": [
+        "jamaica"
+      ]
+    },
+    {
+      "id": "f336acf7ae0825191c3faa000c143abc",
+      "table_id": "tb_18e5b06951cddc05",
+      "question": "What is the average total value per year from 2005 to 2009?",
+      "answers": [
+        "69.29"
+      ]
+    },
+    {
+      "id": "6f416284e0b161716e479a0f4b3e6772",
+      "table_id": "tb_59f36704fdfaf61f",
+      "question": "How many coins were issued between 2000 and 2005?",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "d6a015f19dd67105047cf595f64e1e81",
+      "table_id": "tb_59f36704fdfaf61f",
+      "question": "What is the percentage increase in the issue price from 2000 to 2010?",
+      "answers": [
+        "42.86%"
+      ]
+    },
+    {
+      "id": "5fff0c0fb4be0e28ec40c3b1dcbcd84b",
+      "table_id": "tb_af88baf8b25b9a0e",
+      "question": "What is the total number of locomotives at Doncaster and Pyewipe combined for the 'j17' and 'e4' classes?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "73a06f4dbbb1534fa4a19027c6802804",
+      "table_id": "tb_9cd24b5f9da10fd3",
+      "question": "What is the total cost for systems that produce at least 2000 kwh/kwp/year, and have a cost per kwp of at most $1400?",
+      "answers": [
+        "43.8"
+      ]
+    },
+    {
+      "id": "c8a0829ce6f11dd2af255ba6d1e54552",
+      "table_id": "tb_f914929d028d1cc3",
+      "question": "What is the average prominence of mountain peaks in the Democratic Republic of the Congo that have an elevation of at least 3000 meters?",
+      "answers": [
+        "2606.25"
+      ]
+    },
+    {
+      "id": "8d2fb18ef60aa6895563b87a717d89e6",
+      "table_id": "tb_baf8cf8a044b8de2",
+      "question": "what is the difference of ghent's average final score from 2010 to 2011?",
+      "answers": [
+        "0.86"
+      ]
+    },
+    {
+      "id": "0fb4f4180841f757ff71e13664a49e94",
+      "table_id": "tb_4b1f1916f7b9c9ab",
+      "question": "In which year did the athlete win their first gold medal in the 100 m hurdles event?",
+      "answers": [
+        "2010"
+      ]
+    },
+    {
+      "id": "68abb88ce95a7853db80f4df14284e88",
+      "table_id": "tb_dc41d5051380a5f4",
+      "question": "What is the total number of locomotives introduced between 1867 and 1873, considering only the '2 - 4 - 0' and '0 - 6 - 0' types?",
+      "answers": [
+        "149"
+      ]
+    },
+    {
+      "id": "d75d41fe0b3044f14eb902b0b88b3d35",
+      "table_id": "tb_cd5251e18e1192c3",
+      "question": "Ionization Energy Ratio is defined as the ratio of the ionization energy of an element at a specific level to its ionization energy at a lower level. Among the elements with available ionization energy data, which element has the highest Ionization Energy Ratio from the 21st to the 22nd level?",
+      "answers": [
+        "V"
+      ]
+    },
+    {
+      "id": "381b3da7c2758e821a32852d99d1ef92",
+      "table_id": "tb_cd5251e18e1192c3",
+      "question": "In the context of atomic energy levels, Ionization Energy (IE) represents the energy required to remove an electron from an atom. Based on the provided data, in which period did the Ionization Energy of an element first exceed 700000, if at all?",
+      "answers": [
+        "23rd"
+      ]
+    },
+    {
+      "id": "0a593de4b82e18d255d786e3fee0d85f",
+      "table_id": "tb_6b2761b4328a3324",
+      "question": "Which episode had the lowest number of US viewers (in millions)?",
+      "answers": [
+        "long live the queen"
+      ]
+    },
+    {
+      "id": "fd3ba4c9889705553735f6144bc72739",
+      "table_id": "tb_9b84de9daced2915",
+      "question": "What is the total area (in km square) of all countries/regions listed in the table?",
+      "answers": [
+        "11803923"
+      ]
+    },
+    {
+      "id": "092c7277b67f6da76a00a049f8ede3b9",
+      "table_id": "tb_7a20ddb63fe109df",
+      "question": "What is the minimum number of people that need to be added to the municipality with the smallest population in the \"la haute - côte - nord\" regional county municipality to make its population equal to the average population of all municipalities in that region?",
+      "answers": [
+        "880.38"
+      ]
+    },
+    {
+      "id": "07ff0047fb0924e84ec62261007e0902",
+      "table_id": "tb_28fd0111126c3a47",
+      "question": "If the viewership of a particular show increases by 10% from 9.2 million, what would be the new viewership in millions?",
+      "answers": [
+        "10.12"
+      ]
+    },
+    {
+      "id": "b68a92a9b123ed32ddae96e5ab1e3428",
+      "table_id": "tb_bc621693a7c9acbd",
+      "question": "What is the maximum number of years that a locomotive built in 1938 could have been in service, assuming it was withdrawn in the latest possible year?",
+      "answers": [
+        "27"
+      ]
+    },
+    {
+      "id": "ef758cb602e41211846652763d99176e",
+      "table_id": "tb_a2ba50eaf23b746c",
+      "question": "Which nation has a higher total medal count, Australia or Russia?",
+      "answers": [
+        "Australia"
+      ]
+    },
+    {
+      "id": "4af852836dd997ea05b065d0c530910b",
+      "table_id": "tb_7191343f24060d8b",
+      "question": "Can you rank the models from highest to lowest power output (hp)?",
+      "answers": [
+        "8F, 8B, 8Ab, 8Aa, 8A"
+      ]
+    },
+    {
+      "id": "a03bf2136a14c4e3380d552f794aa06c",
+      "table_id": "tb_7191343f24060d8b",
+      "question": "Which model has a greater difference between its 'Displacement (l)' and 'Weight (kg)', Model 8Ab or Model 8B?",
+      "answers": [
+        "8Ab"
+      ]
+    },
+    {
+      "id": "f4292e392fff8cf611cbe76e12ffa8eb",
+      "table_id": "tb_ead65e4d1508a85d",
+      "question": "Mach Number Threshold is defined as the maximum speed of an aircraft in terms of Mach number. Based on this definition, how many pilots in the table have exceeded a Mach Number Threshold of 5.5 during their flights?",
+      "answers": [
+        "8"
+      ]
+    },
+    {
+      "id": "e067a40ab6736ac5a004d9dc69f2d5c0",
+      "table_id": "tb_1d6e5d5ec9838f32",
+      "question": "What is the average age of the executives listed in the table?",
+      "answers": [
+        "51.44"
+      ]
+    },
+    {
+      "id": "912908fb008a8e1d4fd9e79bfc7abd07",
+      "table_id": "tb_286c777937c98f0b",
+      "question": "What is the percentage change in the 'civil liberties' score from 1972 to 1980?",
+      "answers": [
+        "-42.86%."
+      ]
+    },
+    {
+      "id": "c053c02d128201b79cbbd11c395f542a",
+      "table_id": "tb_691a61e2bb75daed",
+      "question": "How many universities are located in London?",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "2be360d4087f26926263793d52df3dbd",
+      "table_id": "tb_691a61e2bb75daed",
+      "question": "What is the total research funding (in thousands) of all the universities in London?",
+      "answers": [
+        "33496"
+      ]
+    },
+    {
+      "id": "6b91092d9b595b1b22ac8c1791a0f2b7",
+      "table_id": "tb_39792e3783f297e8",
+      "question": "How many parties have more than 10% of the total votes?",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "5269641b7bf357e871bba95905bcca7b",
+      "table_id": "tb_cb2505a3f2f55c5a",
+      "question": "How many more points did the singer with the highest 'points' score receive than the singer with the 5th highest 'points' score?",
+      "answers": [
+        "31"
+      ]
+    },
+    {
+      "id": "799372a4970b007e79a60197855c5cc7",
+      "table_id": "tb_cb2505a3f2f55c5a",
+      "question": "What is the total number of points earned by the top 5 (by place) singers?",
+      "answers": [
+        "251"
+      ]
+    },
+    {
+      "id": "3ca51f974a30120a84a22b6e72b818ba",
+      "table_id": "tb_cb2505a3f2f55c5a",
+      "question": "What is the average number of points received by the singers in this competition?",
+      "answers": [
+        "23.47"
+      ]
+    },
+    {
+      "id": "50ba63ef02d5f99c08b8a106602b0d30",
+      "table_id": "tb_b44b908e7fb71a1b",
+      "question": "How many saints were martyred in the 19th century?",
+      "answers": [
+        "7"
+      ]
+    },
+    {
+      "id": "926953d2c2640b01dd912b3f8d58a5bf",
+      "table_id": "tb_58c4c7f4027cfe9d",
+      "question": "Which staple food has the highest amount of Copper (mg) per 100g portion?",
+      "answers": [
+        "Wheat"
+      ]
+    },
+    {
+      "id": "6197fb264f5bffbbaadd753cde55c2e5",
+      "table_id": "tb_d2b5e7b83d3ab047",
+      "question": "Which nation won 30 silver medals in the Olympic Games?",
+      "answers": [
+        "Great Britain"
+      ]
+    },
+    {
+      "id": "58c12f5c85dc3306c3e383b2ae5f130c",
+      "table_id": "tb_263beac52920ee3a",
+      "question": "How much higher is the average high temperature in July compared to January across all cities?",
+      "answers": [
+        "51.93"
+      ]
+    },
+    {
+      "id": "7648f00905c0673b773a2bf6ad1d8223",
+      "table_id": "tb_f30e6169b00f91d5",
+      "question": "Which episode has the highest number of viewers?",
+      "answers": [
+        "live and let doyle"
+      ]
+    },
+    {
+      "id": "f10d21dbe9cca173c388760beaa75c80",
+      "table_id": "tb_61945d3c106d045d",
+      "question": "According to the table, how many league goals did george mclean score during his career from 1930 - 1934?",
+      "answers": [
+        "43"
+      ]
+    },
+    {
+      "id": "4fbaad0b3bacf8c4a5741ff081c032c4",
+      "table_id": "tb_387a0bcee590f849",
+      "question": "How much greater is the total number of executions (in persona and in effigie) in Córdoba compared to Valencia?",
+      "answers": [
+        "34"
+      ]
+    },
+    {
+      "id": "7982e29a97a23d0882ec57e3f0ef5106",
+      "table_id": "tb_ab9422b3857a2071",
+      "question": "Which high school has a higher total number of medals, Ayala High School or Franklin Central HS?",
+      "answers": [
+        "ayala high school"
+      ]
+    },
+    {
+      "id": "f100d3bd641b61a7b65d98cf81586752",
+      "table_id": "tb_52397c319f55b8cf",
+      "question": "What is the event in which the athlete achieved a position of 4th in 2005, and what was the corresponding venue?",
+      "answers": [
+        "Half marathon, Edmonton, Canada"
+      ]
+    },
+    {
+      "id": "9c3b3255f540891cedc76da5e251d40f",
+      "table_id": "tb_c299af7c19c48b64",
+      "question": "What is the total average viewership of the top 5 TV shows?",
+      "answers": [
+        "160"
+      ]
+    },
+    {
+      "id": "06cf0ed5987ea6984c584de1d8eda280",
+      "table_id": "tb_7dd82d7197cb7593",
+      "question": "What is the total number of years served by all mayors listed in the table?",
+      "answers": [
+        "108"
+      ]
+    },
+    {
+      "id": "04b30155112a315590a58ffe5fcd4a0b",
+      "table_id": "tb_a50daeda1ed42ee9",
+      "question": "Which nation has 4 gold medals and is ranked 4th in the table?",
+      "answers": [
+        "Chile"
+      ]
+    },
+    {
+      "id": "c804d4f121627a594222775cc3091419",
+      "table_id": "tb_67acecca49961e96",
+      "question": "What is the average percentage weight loss of the top 3 contestants who lost the most weight in kilograms?",
+      "answers": [
+        "38.07%"
+      ]
+    },
+    {
+      "id": "cb663d0399df511cd8a624ea0c85c8f0",
+      "table_id": "tb_9103c3e8837c4392",
+      "question": "How many mountains are located in Austria?",
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "id": "7921fdcc5a90b76659f95d2166580fcf",
+      "table_id": "tb_9103c3e8837c4392",
+      "question": "What is the difference in elevation (in meters) between the mountain with the highest elevation and the mountain with the lowest elevation?",
+      "answers": [
+        "2728"
+      ]
+    },
+    {
+      "id": "2aa86e06de9f21b3e8dcf82b4372dcdc",
+      "table_id": "tb_a64f72d5d2f584fe",
+      "question": "Which award has The Washboard Union won the most times, and in which year did they first win it?",
+      "answers": [
+        "BCCMA, 2015"
+      ]
+    },
+    {
+      "id": "aa9a653502bd85c8923c87279499a902",
+      "table_id": "tb_acefcc3cf4822c60",
+      "question": "If the total passengers at glasgow international Airport increase by 15% in 2008, approximately how many passengers would the airport handle in 2008?",
+      "answers": [
+        "10115086"
+      ]
+    },
+    {
+      "id": "f99e2389f5d1f9e1ea48c27d37ec0ec2",
+      "table_id": "tb_59c1e12a0118ef60",
+      "question": "In which election year did the party achieve the highest percentage of popular vote?",
+      "answers": [
+        "1958"
+      ]
+    },
+    {
+      "id": "c2d0e0b5e2f5835d65687912d1ad3d7c",
+      "table_id": "tb_59c1e12a0118ef60",
+      "question": "What is the total number of seats won by the party across all elections listed in the table?",
+      "answers": [
+        "1702"
+      ]
+    },
+    {
+      "id": "d494af84224f2aff206fa504b08926be",
+      "table_id": "tb_0f96b2a1dd0b657d",
+      "question": "What is the difference in DC values between the province of Verona and the province of Venice?",
+      "answers": [
+        "12.6"
+      ]
+    },
+    {
+      "id": "e3cdc02ff933ead57a5ddd0f4dc189c2",
+      "table_id": "tb_9429258d6baa7d51",
+      "question": "What is the total GDP of all South American countries listed in the table according to the 2011 IMF estimates?",
+      "answers": [
+        "124339"
+      ]
+    },
+    {
+      "id": "7185f1c04eafa4e732031ebb4258d7bf",
+      "table_id": "tb_873647fa12c64bc1",
+      "question": "In which year did the entity experience the largest difference between 'property taxes' and 'investment earnings'?",
+      "answers": [
+        "2005"
+      ]
+    },
+    {
+      "id": "106f3d501745fe92f5e6b513acff4a61",
+      "table_id": "tb_873647fa12c64bc1",
+      "question": "In the context of local government finance, \"Revenue Growth Rate\" is defined as the percentage change in total revenue from one year to the next. What was the revenue growth rate from 2001 to 2002, based on the provided data?",
+      "answers": [
+        "14.18%"
+      ]
+    },
+    {
+      "id": "681a7859d2c55254bfe97804f56ba3ba",
+      "table_id": "tb_873647fa12c64bc1",
+      "question": "What is the average annual increase in 'property taxes' from 2000 to 2005?",
+      "answers": [
+        "2755233.40"
+      ]
+    }
+  ]
+}

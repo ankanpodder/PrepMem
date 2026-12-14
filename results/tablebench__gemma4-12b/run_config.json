@@ -1,0 +1,39 @@
+{
+  "wtq_root": "data/WikiTableQuestions",
+  "results_dir": "/content/drive/MyDrive/prepmem_work/results",
+  "run_name": "tablebench__gemma4-12b",
+  "backend": "ollama",
+  "base_url": "http://localhost:11434",
+  "model": "gemma4:12b",
+  "api_key": "",
+  "embed_backend": "ollama",
+  "embed_model": "nomic-embed-text",
+  "temperature": 0.0,
+  "seed": 0,
+  "n_tables": 1000,
+  "q_per_table": 1000,
+  "min_q": 1,
+  "sample_seed": 0,
+  "order_seeds": [
+    0
+  ],
+  "conditions": [
+    "none",
+    "prepmem"
+  ],
+  "tau_high": 0.9,
+  "tau_low": 0.75,
+  "max_retries": 1,
+  "num_ctx": 8192,
+  "min_interval_s": 0.0,
+  "cache_path": "/content/llm_cache.sqlite",
+  "dataset": "tablebench",
+  "data_root": "/content/prepmem_data",
+  "think": false,
+  "num_predict": 2048,
+  "timeout": 600,
+  "_wtq_root_explicit": false,
+  "task": "qa",
+  "n_sample_questions": 492,
+  "n_sample_tables": 379
+}
