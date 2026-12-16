@@ -3,7 +3,6 @@
 Course project for **COMPSCI 9866 (Topics in Data Management), Western University**, by **Ankan Podder** (2026).
 
 **Report:** [`paper/PrepMem_report.pdf`](paper/PrepMem_report.pdf) (6 pages, IEEE conference format; LaTeX source in [`paper/`](paper/)).
-A longer 13-page version with more figures and case studies is kept in [`docs/extended_report/`](docs/extended_report/).
 
 ## What this is
 
